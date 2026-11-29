@@ -1,14 +1,10 @@
-# <repo-name>
+# jungly-brand
 
-<One sentence: what this repo holds and who uses it.>
+The Jungly brand system that apps, websites, stickers and content draw from. Layout: [README.md](README.md).
 
 @.claude/jungly-rules.md
 
 The line above loads the shared Jungly rules. This file holds only what is specific to this repo.
-
-## Layout
-
-<Top-level folders and what each holds.>
 
 ## Commands
 
@@ -17,4 +13,10 @@ The line above loads the shared Jungly rules. This file holds only what is speci
 
 ## Rules
 
-<Repo-specific rules, if any.>
+- This repo is public. No internal details, plans, metrics or paid-tool data. Reference images from other brands stay out: link to them instead.
+- LICENSE holds the brand usage terms: anyone may use the files unchanged to refer to Jungly, all other rights reserved.
+- Characters are built from parts, one item per slot, and plant data picks every slot. The user picks nothing.
+- The brand describes plant states (`watering: dry`), never an app's field names. Each app maps its own data.
+- Drawings carry no text, so they serve every language and both Jungly and Жунгли.
+- Every SVG starts with the copyright header comment.
+- The zhungli repos (`Zmoki/zhungli`, `Zmoki/zhungli-stickers`) are the MVP: a source to review, not the standard.

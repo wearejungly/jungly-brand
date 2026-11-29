@@ -1,13 +1,12 @@
-# jungly-template
+# jungly-brand
 
-Template for new wearejungly repos. Create a repo from it:
+How Jungly looks. Apps, websites, stickers and content build their visuals from this repo.
 
-```bash
-gh repo create wearejungly/jungly-<name> --private --template wearejungly/jungly-template --clone
-```
+| Path | What |
+|---|---|
+| `foundations/` | Line, canvas, sizes, colors and layer order shared by every drawing |
+| `characters/` | The plant characters: a constructor of parts, picked by plant data |
 
-Then delete `_tools/sync.ts` and fill in the placeholders in `README.md`, `CLAUDE.md` and `package.json`.
+## Using the files
 
-## Sync
-
-After a change to a file in `FILES` of `_tools/sync.ts` is merged, run `node _tools/sync.ts` on `main`. It opens a PR in every repo made from this template whose copy differs. `--dry` only lists them.
+You may use them unchanged to refer to Jungly. Everything else needs permission. See [LICENSE](LICENSE).

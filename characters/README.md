@@ -1,0 +1,16 @@
+# Plant characters
+
+A Jungly plant character is put together from parts, like a constructor. Each slot holds one part at a time, and the plant's data picks it.
+
+| Slot | Picked by |
+|---|---|
+| Plant shape | Species |
+| Container | Growing medium (soil, water, bark, dry mix, terrarium, aquarium, mount) |
+| Pot color | The plant itself, so it keeps one color |
+| Eyes | Light |
+| Mouth and brows | Watering |
+| Accessory | Care events (rest, lamp, greenhouse, repotting), one at a time |
+
+Every slot has a fixed anchor point, so any part fits with any other.
+
+Draft. Each slot gets its own folder with its variants as the work goes on.
