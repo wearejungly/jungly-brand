@@ -1,3 +1,3 @@
 # Foundations
 
-What every Jungly drawing shares: line, canvas, sizes, colors and layer order. Characters and illustrations follow these.
+The basics all of Jungly shares: colors, type and shape language. Apps, websites, characters and content use them.

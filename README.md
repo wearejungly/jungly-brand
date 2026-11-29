@@ -4,7 +4,7 @@ How Jungly looks. Apps, websites, stickers and content build their visuals from 
 
 | Path | What |
 |---|---|
-| `foundations/` | Line, canvas, sizes, colors and layer order shared by every drawing |
+| `foundations/` | Brand-wide basics: colors, type, shapes |
 | `characters/` | The plant characters: a constructor of parts, picked by plant data |
 
 ## Using the files
