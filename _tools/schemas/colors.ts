@@ -1,4 +1,4 @@
-// foundations/colors/colors.yml: hues with five steps, and neutrals. Text colors must pass WCAG AAA.
+// Schema for foundations/colors/colors.yml, with hues in five steps and neutrals. Text colors must pass WCAG AAA.
 import { z } from 'zod';
 import { contrast } from '../contrast.ts';
 

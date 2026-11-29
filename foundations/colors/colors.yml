@@ -1,4 +1,4 @@
-# The Jungly palette. Docs: README.md next to this file.
+# The Jungly palette. Docs are in README.md next to this file.
 # Each hue has five steps: soft, light, bright, rim, deep.
 hues:
   jungle:

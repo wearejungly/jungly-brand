@@ -23,15 +23,15 @@
     <circle cx="36" cy="50" r="1.5" fill="#1d2a22"/>
     <path d="M29.4 53.2q2.6 2.4 5.2 0" fill="none" stroke="#1d2a22" stroke-width="1.6"/>
   </g>
-  <circle cx="32" cy="44" r=".9" fill="#8c1a4f"/>
-  <circle cx="32" cy="50" r="1.1" fill="none" stroke="#8c1a4f" stroke-width=".5"/>
+  <circle cx="32" cy="44" r=".9" fill="#1d2a22" stroke="#fbf6ec" stroke-width=".5" paint-order="stroke"/>
+  <circle cx="32" cy="50" r="1.1" fill="none" stroke="#fbf6ec" stroke-width="1"/><circle cx="32" cy="50" r="1.1" fill="none" stroke="#1d2a22" stroke-width=".5"/>
 
   <g fill="#1d2a22">
     <rect x="0" y="67" width="3" height="3" rx=".6" fill="#2fae6a" opacity=".35"/><text x="4.4" y="69.4">plant zone</text>
     <rect x="33" y="67" width="3" height="3" rx=".6" fill="#ff6b4a" opacity=".35"/><text x="37.4" y="69.4">container zone</text>
     <path d="M0 73.5H3" stroke="#1d2a22" stroke-width=".3" stroke-dasharray="1 1"/><text x="4.4" y="74.4">soil line</text>
     <rect x="33" y="72" width="3" height="3" rx=".6" fill="#5fb3f0" fill-opacity=".2" stroke="#3f95d4" stroke-width=".3" stroke-dasharray="1 .8"/><text x="37.4" y="74.4">accessory box</text>
-    <circle cx="1.5" cy="78.5" r=".9" fill="#8c1a4f"/><text x="4.4" y="79.4">soil point (32, 44)</text>
-    <circle cx="34.5" cy="78.5" r="1.1" fill="none" stroke="#8c1a4f" stroke-width=".5"/><text x="37.4" y="79.4">face point (32, 50)</text>
+    <circle cx="1.5" cy="78.5" r=".9" fill="#1d2a22"/><text x="4.4" y="79.4">soil point (32, 44)</text>
+    <circle cx="34.5" cy="78.5" r="1.1" fill="none" stroke="#1d2a22" stroke-width=".5"/><text x="37.4" y="79.4">face point (32, 50)</text>
   </g>
 </svg>

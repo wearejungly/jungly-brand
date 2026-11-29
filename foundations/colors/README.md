@@ -4,21 +4,11 @@ Warm paper, dark green ink, a deep jungle green for the brand, and bright hues t
 
 ![The Jungly palette](palette.svg)
 
-Values live in [colors.yml](colors.yml). `npm run check` fails if a text color drops below WCAG AAA, and `npm run palette` redraws the image.
+Values live in [colors.yml](colors.yml). `npm run palette` redraws the image. `npm run check` fails if a text color drops below WCAG AAA or the image is out of date.
 
 ## What each hue means
 
-| Hue | Means |
-|---|---|
-| jungle | Brand color, healthy plants, leaves |
-| sky | Water, watering |
-| coral | Dry, needs care |
-| sun | Too much light or heat |
-| lilac | Too little light |
-| pink | Flowers, cheeks |
-| red | Danger only |
-
-An action takes the color of what it does. "Watered" is sky.
+In chips, icons and buttons, each hue means one thing. The meanings are in [colors.yml](colors.yml) and on the image above. An action takes the color of what it does, so "Watered" is sky.
 
 ## Steps
 
@@ -41,5 +31,6 @@ Deep text passes AAA (7:1) on its own soft step and on paper. White text on deep
 
 ## Pots and tiles
 
-- Any hue can be a pot. Its tile is the same hue's soft step.
+- Any hue except red can be a pot. Its tile is the same hue's soft step.
+- Pot colors are decoration and carry no meaning.
 - A pot's hue must differ from the plant's main color, so a green plant never gets a jungle pot.

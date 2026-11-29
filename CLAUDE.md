@@ -10,6 +10,7 @@ The line above loads the shared Jungly rules. This file holds only what is speci
 
 - `npm run check`: validate data files against `_tools/schemas/`
 - `npm run typecheck`: check all TypeScript
+- `npm run palette`: redraw `foundations/colors/palette.svg` from `colors.yml`
 
 ## Rules
 

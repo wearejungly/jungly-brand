@@ -18,7 +18,7 @@ All numbers are in units of the 64 × 64 character grid.
 - **Always ink**, on a part that stays bright in light and dark themes.
 - **Face lines are 1.6**, twice the outline. This covers the mouth, brows, and eyes drawn as lines.
 - **Eyes as dots** are filled ink circles, radius 1.5.
-- **Cheeks** are pink rim at 50% opacity.
+- **Cheeks** are pink rim at 50% opacity. On a pink pot they are pink deep at 50%, so they still show.
 
 ## Fill
 
