@@ -29,7 +29,3 @@ All numbers are in units of the 64 × 64 character grid.
 
 - No white edge around stickers. The ink outline keeps the character apart from any background, in light and dark themes.
 - No text in drawings.
-
-## Why this style
-
-We compared three styles on one monstera. A has flat fills with no outline (the MVP), B adds an ink outline to the same fills, and C is an ink line with one accent. B reads best at small sizes, like the app's plant list, and it needs no sticker edge. C was dropped because it loses pot color, which is a slot. Outline 0.8 with face lines 1.6 won over 1.4, 1.1, and 0.9 with 1.5.
