@@ -1,0 +1,31 @@
+# Character style
+
+Flat color with a thin dark outline. The face line is twice as thick, so the face reads first.
+
+![A monstera in the character style](example.svg)
+
+All numbers are in units of the 64 × 64 character grid.
+
+## Line
+
+- **The outline** is ink `#2a2118`, width 0.8, with round joins and caps.
+- **Only outer shapes get it**, such as leaves, pot, rim, flowers and trunk. Cuts in a leaf's edge, like a monstera's splits, are part of the outer shape, so they are ink 0.8 too.
+- **Inner details get no ink.** Veins, highlights and shine stay light lines or light fills.
+- **Line parts like stems** are a green line 2 on top of an ink line 3.6, so they get the same 0.8 edge.
+
+## Face
+
+- **Always ink**, on a part that stays bright in light and dark themes.
+- **Face lines are 1.6**, twice the outline. This covers the mouth, brows, and eyes drawn as lines.
+- **Eyes as dots** are filled ink circles, radius 1.5.
+- **Cheeks** are pink `#ff6f9f` at 50% opacity.
+
+## Fill
+
+- Flat color, no gradients.
+- Colors come from the Jungly palette (to be documented in `foundations/`, until then the MVP app's colors).
+
+## Background
+
+- No white edge around stickers. The ink outline keeps the character apart from any background, in light and dark themes.
+- No text in drawings.
