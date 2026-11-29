@@ -1,0 +1,58 @@
+# The Jungly palette. Docs are in README.md next to this file.
+# Each hue has five steps: soft, light, bright, rim, deep.
+hues:
+  jungle:
+    means: Brand color, healthy plants, leaves
+    soft: '#d6eee0'
+    light: '#94dcb3'
+    bright: '#2fae6a'
+    rim: '#16804b'
+    deep: '#0f4d3a'
+  sky:
+    means: Water, watering
+    soft: '#dcedfb'
+    light: '#a9d4f6'
+    bright: '#5fb3f0'
+    rim: '#3f95d4'
+    deep: '#0f4a7a'
+  coral:
+    means: Dry, needs care
+    soft: '#ffe3d6'
+    light: '#ffb39f'
+    bright: '#ff6b4a'
+    rim: '#e04f30'
+    deep: '#8a2410'
+  sun:
+    means: Too much light or heat
+    soft: '#fff0c6'
+    light: '#ffdc85'
+    bright: '#ffc23c'
+    rim: '#e8a614'
+    deep: '#6b4a00'
+  lilac:
+    means: Too little light
+    soft: '#ebe4ff'
+    light: '#d2c4ff'
+    bright: '#b59cff'
+    rim: '#957cf0'
+    deep: '#4a2fa8'
+  pink:
+    means: Flowers, cheeks
+    soft: '#ffe0ec'
+    light: '#ffbfd6'
+    bright: '#ff8fb8'
+    rim: '#e86e9c'
+    deep: '#8c1a4f'
+  red:
+    means: Danger only
+    soft: '#ffd9dc'
+    light: '#ffa8ae'
+    bright: '#f2545b'
+    rim: '#cf3a42'
+    deep: '#7a1520'
+neutral:
+  paper: '#fbf6ec'
+  sand: '#f1e8d6'
+  stone: '#dccfb8'
+  edge: '#7d7466'
+  ink: '#1d2a22'

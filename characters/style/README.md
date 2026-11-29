@@ -8,7 +8,7 @@ All numbers are in units of the 64 × 64 character grid.
 
 ## Line
 
-- **The outline** is ink `#2a2118`, width 0.8, with round joins and caps.
+- **The outline** is ink, width 0.8, with round joins and caps.
 - **Only outer shapes get it**, such as leaves, pot, rim, flowers and trunk. Cuts in a leaf's edge, like a monstera's splits, are part of the outer shape, so they are ink 0.8 too.
 - **Inner details get no ink.** Veins, highlights and shine stay light lines or light fills.
 - **Line parts like stems** are a green line 2 on top of an ink line 3.6, so they get the same 0.8 edge.
@@ -18,12 +18,12 @@ All numbers are in units of the 64 × 64 character grid.
 - **Always ink**, on a part that stays bright in light and dark themes.
 - **Face lines are 1.6**, twice the outline. This covers the mouth, brows, and eyes drawn as lines.
 - **Eyes as dots** are filled ink circles, radius 1.5.
-- **Cheeks** are pink `#ff6f9f` at 50% opacity.
+- **Cheeks** are pink rim at 50% opacity. On a pink pot they are pink deep at 50%, so they still show.
 
 ## Fill
 
 - Flat color, no gradients.
-- Colors come from the Jungly palette (to be documented in `foundations/`, until then the MVP app's colors).
+- Colors come from the [Jungly palette](../../foundations/colors/). Leaves are jungle bright and rim.
 
 ## Background
 
