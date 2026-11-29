@@ -1,7 +1,7 @@
 {
-  "name": "jungly-template",
+  "name": "jungly-brand",
   "private": true,
-  "license": "UNLICENSED",
+  "license": "SEE LICENSE IN LICENSE",
   "type": "module",
   "engines": {
     "node": ">=26"
