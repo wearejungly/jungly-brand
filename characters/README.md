@@ -13,6 +13,6 @@ A Jungly plant character is put together from parts, like a constructor. Each sl
 
 Every slot has a fixed anchor point, so any part fits with any other.
 
-Parts follow the [character style](style/).
+Parts follow the [character style](style/) and sit on the [canvas](canvas/).
 
 Draft. Each slot gets its own folder with its variants as the work goes on.
