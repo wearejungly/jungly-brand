@@ -32,6 +32,6 @@ Only the pot takes a pot color.
 ## Plant and face
 
 - On the **pot** and the **mount**, the plant sits on top.
-- In the **jar**, the plant stands in the water, and its roots show through.
+- In the **jar**, the plant stands in the water. Its stem runs down the middle as one line to y 52, and three short roots in earth light spread from there, 6 units long.
 - In the **terrarium**, the plant grows on the soil inside, and the face sits on the glass in front of it.
 - In the **aquarium**, the plant sits at the top edge, and its roots hang in the water.
