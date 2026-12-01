@@ -6,7 +6,7 @@ Every character is drawn on one 64 × 64 grid. The container sets the anchor poi
 
 ## Anchor points
 
-Each container sets two points.
+Each container sets two points, listed in [containers](../containers/).
 
 - **Soil** is where the plant's base attaches. Its line splits the grid into the plant zone above and the container zone below.
 - **Face** is the middle point between the eyes, on the container front.

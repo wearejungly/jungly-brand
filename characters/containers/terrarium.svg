@@ -1,0 +1,11 @@
+<!-- Jungly · Copyright (c) 2026 Zarema Khalilova. Use unchanged to refer to Jungly; all other rights reserved. See LICENSE. -->
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 64 64" role="img">
+  <title>Closed terrarium with a layer of soil</title>
+  <defs><clipPath id="terrarium-glass"><path d="M21 7h22a10 10 0 0 1 10 10v34a10 10 0 0 1-10 10H21a10 10 0 0 1-10-10V17a10 10 0 0 1 10-10z"/></clipPath></defs>
+  <path d="M21 7h22a10 10 0 0 1 10 10v34a10 10 0 0 1-10 10H21a10 10 0 0 1-10-10V17a10 10 0 0 1 10-10z" fill="#ffffff" fill-opacity=".55"/>
+  <g clip-path="url(#terrarium-glass)">
+    <rect x="11" y="53" width="42" height="8" fill="#d9b48c"/>
+    <path d="M11 53h42" stroke="#1d2a22" stroke-width=".8"/>
+  </g>
+  <path d="M21 7h22a10 10 0 0 1 10 10v34a10 10 0 0 1-10 10H21a10 10 0 0 1-10-10V17a10 10 0 0 1 10-10z" fill="none" stroke="#1d2a22" stroke-width=".8" stroke-linejoin="round"/>
+</svg>

@@ -1,0 +1,9 @@
+<!-- Jungly · Copyright (c) 2026 Zarema Khalilova. Use unchanged to refer to Jungly; all other rights reserved. See LICENSE. -->
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 64 64" role="img">
+  <title>Aquarium with water and a layer of soil, open at the top</title>
+  <path d="M3 22h58v35.5a3.5 3.5 0 0 1-3.5 3.5h-51A3.5 3.5 0 0 1 3 57.5z" fill="#dcedfb"/>
+  <path d="M3 27h58v27H3z" fill="#a9d4f6"/>
+  <path d="M3 54h58v3.5a3.5 3.5 0 0 1-3.5 3.5h-51A3.5 3.5 0 0 1 3 57.5z" fill="#d9b48c"/>
+  <path d="M3 54h58" stroke="#1d2a22" stroke-width=".8"/>
+  <path d="M3 22v35.5a3.5 3.5 0 0 0 3.5 3.5h51a3.5 3.5 0 0 0 3.5-3.5V22" fill="none" stroke="#1d2a22" stroke-width=".8" stroke-linejoin="round" stroke-linecap="round"/>
+</svg>

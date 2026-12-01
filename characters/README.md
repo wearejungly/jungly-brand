@@ -5,8 +5,8 @@ A Jungly plant character is put together from parts, like a constructor. Each sl
 | Slot | Picked by |
 |---|---|
 | Plant shape | Species |
-| Container | Growing medium (soil, water, bark, dry mix, terrarium, aquarium, mount) |
-| Pot color | The plant itself, so it keeps one color |
+| [Container](containers/) | Growing medium (soil, water, mount, terrarium, aquarium) |
+| Pot color | The plant itself, so it keeps one color. Only the pot takes one |
 | Eyes | Light |
 | Mouth and brows | Watering |
 | Accessory | Care events (rest, lamp, greenhouse, repotting), one at a time |
