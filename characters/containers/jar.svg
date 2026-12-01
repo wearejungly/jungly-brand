@@ -1,7 +1,7 @@
 <!-- Jungly · Copyright (c) 2026 Zarema Khalilova. Use unchanged to refer to Jungly; all other rights reserved. See LICENSE. -->
 <svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 64 64" role="img">
   <title>Jar of water, open at the top</title>
-  <path d="M20 30h24v26a4 4 0 0 1-4 4H24a4 4 0 0 1-4-4z" fill="#dcedfb"/>
-  <path d="M20 36h24v20a4 4 0 0 1-4 4H24a4 4 0 0 1-4-4z" fill="#a9d4f6"/>
+  <path d="M20 36h24v20a4 4 0 0 1-4 4H24a4 4 0 0 1-4-4z" fill="#5fb3f0" fill-opacity=".55"/>
+  <path d="M20 30h24v26a4 4 0 0 1-4 4H24a4 4 0 0 1-4-4z" fill="#dcedfb" fill-opacity=".3"/>
   <path d="M20 30v26a4 4 0 0 0 4 4h16a4 4 0 0 0 4-4V30" fill="none" stroke="#1d2a22" stroke-width=".8" stroke-linejoin="round" stroke-linecap="round"/>
 </svg>
