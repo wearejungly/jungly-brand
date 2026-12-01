@@ -8,7 +8,7 @@ Every character is drawn on one 64 × 64 grid. The container sets the anchor poi
 
 Each container sets two points, listed in [containers](../containers/).
 
-- **Soil** is where the plant's base attaches. Its line splits the grid into the plant zone above and the container zone below. The terrarium is the one exception, since its plant grows inside the glass.
+- **Soil** is where the plant's base attaches. Its line splits the grid into the plant zone above and the container zone below. The terrarium and the aquarium are the exceptions, since their plants grow inside the glass.
 - **Face** is the middle point between the eyes, on the container front.
 
 The accessory has a fixed box in the top right corner, from (48, 1) to (63, 16), outside the plant.
@@ -33,7 +33,7 @@ From back to front:
 3. Face
 4. Accessory
 
-A plant part may come in front of the container only where it leaves the face clear. On the mount the whole plant comes in front, so it stands on the cut top. In the terrarium the face sits on the glass, in front of the plant.
+A plant part may come in front of the container only where it leaves the face clear. On the mount the whole plant comes in front, so it stands on the cut top. In the terrarium and the aquarium the face sits on the glass, in front of the plant.
 
 ## Fit
 

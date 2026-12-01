@@ -28,7 +28,7 @@ terrarium:
   pot_color: false
 aquarium:
   media: [aquarium]
-  soil: [32, 22]
+  soil: [32, 54]
   face: [32, 41]
-  plant_scale: 0.48
+  plant_scale: 1
   pot_color: false
