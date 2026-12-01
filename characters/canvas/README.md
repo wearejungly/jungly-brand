@@ -33,7 +33,7 @@ From back to front:
 3. Face
 4. Accessory
 
-A plant part may come in front of the container only where it leaves the face clear. In the terrarium the face sits on the glass, in front of the plant.
+A plant part may come in front of the container only where it leaves the face clear. On the mount the whole plant comes in front, so it stands on the cut top. In the terrarium the face sits on the glass, in front of the plant.
 
 ## Fit
 
