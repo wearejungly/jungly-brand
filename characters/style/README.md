@@ -11,6 +11,7 @@ All numbers are in units of the 64 × 64 character grid.
 - **The outline** is ink, width 0.8, with round joins and caps.
 - **Only outer shapes get it**, such as leaves, pot, rim, flowers and trunk. Cuts in a leaf's edge, like a monstera's splits, are part of the outer shape, so they are ink 0.8 too.
 - **Inner details get no ink.** Veins, highlights and shine stay light lines or light fills.
+- **Soil seen through glass is its own shape**, so its top edge is ink 0.8.
 - **Line parts like stems** are a green line 2 on top of an ink line 3.6, so they get the same 0.8 edge.
 
 ## Face
@@ -23,6 +24,7 @@ All numbers are in units of the 64 × 64 character grid.
 ## Fill
 
 - Flat color, no gradients.
+- Glass and water are the only see-through fills. Their values are in [containers](../containers/).
 - Colors come from the [Jungly palette](../../foundations/colors/). Leaves are jungle bright and rim.
 
 ## Background

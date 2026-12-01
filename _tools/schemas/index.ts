@@ -1,5 +1,6 @@
 import type { z } from 'zod';
 import { colors } from './colors.ts';
+import { containers } from './containers.ts';
 
 export type Format = 'yaml' | 'json' | 'csv' | 'frontmatter';
 
@@ -8,4 +9,5 @@ export type Entry = { files: string; format: Format; schema: z.ZodType };
 
 export const entries: Entry[] = [
   { files: 'foundations/colors/colors.yml', format: 'yaml', schema: colors },
+  { files: 'characters/containers/containers.yml', format: 'yaml', schema: containers },
 ];
