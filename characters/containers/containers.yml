@@ -5,7 +5,7 @@
 pot:
   media: [soil, dry mix, bark mix, peat, sphagnum, bark, coco, mineral, leca]
   soil: [32, 44]
-  face: [32, 50]
+  face: [32, 51]
   plant_scale: 1
   pot_color: true
 jar:

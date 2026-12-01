@@ -18,6 +18,7 @@ The line above loads the shared Jungly rules. This file holds only what is speci
 - LICENSE holds the brand usage terms: anyone may use the files unchanged to refer to Jungly, all other rights reserved.
 - Characters are built from parts, one item per slot, and plant data picks every slot. The user picks nothing.
 - The brand describes plant states (`watering: dry`), never an app's field names. Each app maps its own data.
+- Face parts are named by their look. The default table in `characters/faces/faces.yml` maps plant states to them.
 - Drawings carry no text, so they serve every language and both Jungly and Жунгли.
 - Every SVG starts with the copyright header comment.
 - The zhungli repos (`Zmoki/zhungli`, `Zmoki/zhungli-stickers`) are the MVP: a source to review, not the standard.
