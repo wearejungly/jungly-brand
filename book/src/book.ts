@@ -63,8 +63,14 @@ export type CharacterProps = {
 // face table picks the face, a pot takes its pot color, the mount draws its plant in front, the jar shows a stem and
 // roots, and accessories hide below 96 px.
 export function characterParts({ plant, container = 'pot', potHue = 'coral', light = 'fine', watering = 'fine', accessory, size = 64, tile = 'theme', label }: CharacterProps) {
+  // The .astro templates aren't type-checked, so a wrong prop fails here with its name.
+  const fail = (what: string, value: unknown) => { throw new Error(`Character: unknown ${what} "${value}"`); };
+  if (!(plant in PL)) fail('plant', plant);
+  if (!(container in C)) fail('container', container);
+  if (!(potHue in P.hues)) fail('pot hue', potHue);
+  if (accessory && !ACCESSORIES.includes(accessory)) fail('accessory', accessory);
   const c = C[container];
-  const row = F.default.find((r) => r.light === light && r.watering === watering)!;
+  const row = F.default.find((r) => r.light === light && r.watering === watering) ?? fail('light and watering', `${light}/${watering}`)!;
   let box = part(`characters/containers/${container}.svg`);
   if (c.pot_color) box = box.replace('#ff6b4a', P.hues[potHue].bright).replace('#e04f30', P.hues[potHue].rim);
   const hue = (c.tile === 'pot' ? potHue : c.tile) as Hue;
@@ -132,3 +138,21 @@ export const PLANT_LIST: [CharacterProps, string, string, Hue, string][] = [
   [{ plant: 'heart', container: 'jar', watering: 'watered' }, 'Pothos cutting', 'Kitchen', 'sky', 'Watered'],
   [{ plant: 'succulent', container: 'mount', light: 'low' }, 'Air plant', 'Hallway', 'lilac', 'Too dark'],
 ];
+
+// Rule text comes straight from the READMEs, so the book never restates a rule in its own words.
+// A piece of text, bold or not. Links keep their words, code keeps its text.
+export type Piece = { bold: boolean; text: string };
+const pieces = (md: string): Piece[] =>
+  md.replace(/\[([^\]]+)\]\([^)]+\)/g, '$1').replace(/`([^`]+)`/g, '$1').split('**').map((text, i) => ({ bold: i % 2 === 1, text })).filter((p) => p.text);
+const sectionOf = (file: string, heading: string) => {
+  const md = read(file), at = md.indexOf(`\n## ${heading}\n`);
+  if (at < 0) throw new Error(`${file} has no "## ${heading}" section`);
+  const rest = md.slice(at + heading.length + 5);
+  return rest.slice(0, rest.search(/\n## |$/));
+};
+// The bullets under one or more "## heading" sections of a README.
+export const bullets = (file: string, ...headings: string[]) =>
+  headings.flatMap((h) => sectionOf(file, h).split('\n').filter((l) => l.startsWith('- ')).map((l) => pieces(l.slice(2))));
+// The first paragraph after a README's title.
+export const intro = (file: string) => pieces(read(file).split('\n\n')[1].trim());
+export const source = (file: string) => `https://github.com/wearejungly/jungly-brand/blob/main/${file}`;

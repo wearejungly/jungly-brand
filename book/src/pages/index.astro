@@ -5,9 +5,11 @@ import ofl from '../../../foundations/type/fonts/OFL.txt?url';
 import Character from '../Character.astro';
 import {
   ACCESSORIES, C, CANVAS, CONTAINER_PLANT, HUES, LIBRARY, LIGHTS, LINEUP, P, PL, PLANT_LIST, STEPS, T, THEME_VARS, TYPE_SAMPLE, WATERINGS,
-  accessoryExample, chipStyle, faceFor, part, typeStyle,
+  accessoryExample, bullets, chipStyle, faceFor, intro, part, source, typeStyle, type Piece,
 } from '../book.ts';
 const L = P.neutral, D = P.neutral_dark, H = P.hues;
+const STYLE = 'characters/style/README.md', CANVAS_MD = 'characters/canvas/README.md', COLORS_MD = 'foundations/colors/README.md';
+const TYPE_MD = 'foundations/type/README.md', ACC_MD = 'characters/accessories/README.md';
 const media = (k: string) => `${C[k].media.slice(0, 3).join(', ')}${C[k].media.length > 3 ? ' and more' : ''}`;
 ---
 <!DOCTYPE html>
@@ -23,7 +25,7 @@ const media = (k: string) => `${C[k].media.slice(0, 3).join(', ')}${C[k].media.l
   <header class="hero" style={`background:${H.jungle.deep};color:${L.paper}`}>
     <div class="in">
       <h1>Jungly brand book</h1>
-      <p style={`color:${H.jungle.light}`}>How Jungly looks: plant characters built from parts, a palette for light and dark, and Nunito. Every drawing and color on this page comes from the files in the repository.</p>
+      <p style={`color:${H.jungle.soft}`}>How Jungly looks: plant characters built from parts, a palette for light and dark, and Nunito. Every drawing and color on this page comes from the files in the repository.</p>
       <div class="lineup">{LINEUP.map((o) => <Character {...o} size={150} tile="light" />)}</div>
     </div>
   </header>
@@ -47,19 +49,15 @@ const media = (k: string) => `${C[k].media.slice(0, 3).join(', ')}${C[k].media.l
       <div class="two">
         <div>
           <h3>Style</h3>
-          <ul>
-            <li>Flat color with an ink outline, width 0.8 on the 64 grid.</li>
-            <li>Face lines are 1.6, twice the outline, so the face reads first.</li>
-            <li>Only outer shapes get ink. Veins and highlights stay light lines.</li>
-            <li>Glass and water are the only see-through fills.</li>
-            <li>No text in drawings, so they serve every language.</li>
-            <li>Characters keep their colors in both themes. Only the tile changes.</li>
-          </ul>
+          <ul>{bullets(STYLE, 'Line', 'Face', 'Fill', 'Background').map((li) => <li>{li.map((p) => p.bold ? <b>{p.text}</b> : p.text)}</li>)}</ul>
+          <p class="src"><a href={source(STYLE)}>The style rules</a></p>
         </div>
         <div>
           <h3>Canvas</h3>
-          <p>Every character sits on one 64 × 64 grid. The container sets the soil point, where the plant attaches, and the face point. The accessory has its own box in the top right.</p>
+          <p>{intro(CANVAS_MD).map((p: Piece) => p.bold ? <b>{p.text}</b> : p.text)}</p>
+          <ul>{bullets(CANVAS_MD, 'Anchor points').map((li) => <li>{li.map((p) => p.bold ? <b>{p.text}</b> : p.text)}</li>)}</ul>
           <Fragment set:html={CANVAS} />
+          <p class="src"><a href={source(CANVAS_MD)}>The canvas rules</a></p>
         </div>
       </div>
 
@@ -93,10 +91,12 @@ const media = (k: string) => `${C[k].media.slice(0, 3).join(', ')}${C[k].media.l
       </div>
 
       <h3>Accessories</h3>
-      <p>The top-right box is free space for one prop or symbol that shows a moment, like a watering can in a reminder. It never repeats the care state, holds symbols but no letters, and hides below 96 px. These are examples, not a fixed set.</p>
+      <p>{intro(ACC_MD).map((p: Piece) => p.bold ? <b>{p.text}</b> : p.text)}</p>
+      <ul>{bullets(ACC_MD, 'Rules').map((li) => <li>{li.map((p) => p.bold ? <b>{p.text}</b> : p.text)}</li>)}</ul>
       <div class="row">
         {ACCESSORIES.map((a) => <figure class="t"><Character {...accessoryExample(a)} /><figcaption><b>{a}</b></figcaption></figure>)}
       </div>
+      <p class="src"><a href={source(ACC_MD)}>The accessory rules</a></p>
     </div></section>
 
     <section class="band alt" id="colors"><div class="in">
@@ -123,12 +123,8 @@ const media = (k: string) => `${C[k].media.slice(0, 3).join(', ')}${C[k].media.l
           <div class="sws dk" style={`background:${D.night};color:${D.text}`}>{Object.entries(D).map(([k, v]) => <div class="sw"><i style={`background:${v}`}></i><span>{k} {v}</span></div>)}</div>
         </div>
       </div>
-      <ul class="cols">
-        <li>An action takes the color of what it does, so a watering button is sky.</li>
-        <li>Any hue except red and earth can be a pot. Pot colors carry no meaning.</li>
-        <li>A pot's hue differs from the plant's main color.</li>
-        <li>In dark, chips and tiles use dark soft, and buttons fill with dark deep and use night for text.</li>
-      </ul>
+      <ul class="cols">{bullets(COLORS_MD, 'Pots and tiles', 'Dark theme').map((li) => <li>{li.map((p) => p.bold ? <b>{p.text}</b> : p.text)}</li>)}</ul>
+      <p class="src"><a href={source(COLORS_MD)}>The color rules</a></p>
     </div></section>
 
     <section class="band" id="type"><div class="in">
@@ -142,10 +138,8 @@ const media = (k: string) => `${C[k].media.slice(0, 3).join(', ')}${C[k].media.l
           </div>
         ))}
       </div>
-      <ul class="cols">
-        <li>Nothing is smaller than small.</li><li>Lines of running text stay near 70 characters.</li>
-        <li>No text in all caps.</li><li>A number and its unit stay on one line.</li>
-      </ul>
+      <ul class="cols">{bullets(TYPE_MD, 'Rules').map((li) => <li>{li.map((p) => p.bold ? <b>{p.text}</b> : p.text)}</li>)}</ul>
+      <p class="src"><a href={source(TYPE_MD)}>The type rules</a></p>
     </div></section>
 
     <section class="band alt" id="in-use"><div class="in">
@@ -200,7 +194,7 @@ const media = (k: string) => `${C[k].media.slice(0, 3).join(', ')}${C[k].media.l
           </figure>
           <figure class="use">
             <div class="sq post" style={`background:${H.jungle.deep};color:${L.paper}`}>
-              <div class="m-label" style={`color:${H.jungle.light}`}>Care guide</div>
+              <div class="m-label" style={`color:${H.jungle.soft}`}>Care guide</div>
               <div class="m-display" style="margin:6px 0 16px">How often to water a monstera</div>
               <div class="end"><Character plant="split" potHue="sun" watering="watered" accessory="watering-can" size={180} tile="light" /></div>
             </div>
@@ -214,8 +208,8 @@ const media = (k: string) => `${C[k].media.slice(0, 3).join(', ')}${C[k].media.l
   <footer style={`background:${H.jungle.deep};color:${L.paper}`}>
     <div class="in">
       <h3>Using these files</h3>
-      <p style={`color:${H.jungle.light}`}>You may use them unchanged to refer to Jungly. Everything else needs permission. Nunito is under the <a href={ofl}>SIL Open Font License</a>.</p>
-      <p style={`color:${H.jungle.light}`}>Built from the repository <a href="https://github.com/wearejungly/jungly-brand">github.com/wearejungly/jungly-brand</a>.</p>
+      <p style={`color:${H.jungle.soft}`}>You may use them unchanged to refer to Jungly. Everything else needs permission. Nunito is under the <a href={ofl}>SIL Open Font License</a>.</p>
+      <p style={`color:${H.jungle.soft}`}>Built from the repository <a href="https://github.com/wearejungly/jungly-brand">github.com/wearejungly/jungly-brand</a>.</p>
     </div>
   </footer>
 </body>
@@ -280,10 +274,11 @@ nav a:hover, nav a:focus-visible { background: var(--jungle-soft); color: var(--
 .hue { display: grid; grid-template-columns: 150px minmax(0, 1fr) auto; gap: 16px; align-items: center; background: var(--surface); border-radius: 20px; padding: 14px; }
 .hn b { display: block; font-size: 20px; font-weight: 900; }
 .hn span { font-size: 15px; color: var(--muted); }
-.sws { display: grid; grid-template-columns: repeat(auto-fit, minmax(92px, 1fr)); gap: 8px; }
+.sws { display: grid; grid-template-columns: repeat(auto-fit, minmax(124px, 1fr)); gap: 8px; }
 .dk { border-radius: 14px; padding: 8px; min-width: 220px; }
 .sw i { display: block; height: 40px; border-radius: 10px; box-shadow: inset 0 0 0 1px color-mix(in srgb, currentColor 14%, transparent); }
-.sw span { display: block; font-size: 13px; font-weight: 700; margin-top: 3px; font-variant-numeric: tabular-nums; overflow-wrap: anywhere; }
+.sw span { display: block; font-size: 15px; font-weight: 700; margin-top: 3px; font-variant-numeric: tabular-nums; overflow-wrap: anywhere; }
+.src { margin-top: 14px; font-weight: 800; }
 .cols { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 4px 30px; margin-top: 22px; }
 .scale { display: grid; gap: 4px; }
 .st { display: grid; grid-template-columns: 230px minmax(0, 1fr); gap: 20px; align-items: baseline; padding: 14px 0; border-bottom: 1px solid color-mix(in srgb, var(--edge) 35%, transparent); }
