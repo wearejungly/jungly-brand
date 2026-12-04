@@ -1,0 +1,15 @@
+# Face parts and the default table that maps plant states to them. Docs are in README.md next to this file.
+# eyes and mouths list the variants, named by their look. Each has an SVG in eyes/ or mouths/.
+# default lists one face for every light and watering state.
+eyes: [dots, flat, squint, dots-worried, flat-worried, squint-worried]
+mouths: [smile, frown, open]
+default:
+  - { light: fine, watering: fine, eyes: dots, mouth: smile }
+  - { light: fine, watering: dry, eyes: dots-worried, mouth: frown }
+  - { light: fine, watering: watered, eyes: dots, mouth: open }
+  - { light: low, watering: fine, eyes: flat, mouth: smile }
+  - { light: low, watering: dry, eyes: flat-worried, mouth: frown }
+  - { light: low, watering: watered, eyes: flat, mouth: open }
+  - { light: high, watering: fine, eyes: squint, mouth: smile }
+  - { light: high, watering: dry, eyes: squint-worried, mouth: frown }
+  - { light: high, watering: watered, eyes: squint, mouth: open }

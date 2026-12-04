@@ -4,7 +4,7 @@ The growing medium picks the container. Five containers cover every medium, and 
 
 | | Container | Media | Soil | Face | Plant scale |
 |---|---|---|---|---|---|
-| <img src="pot.svg" width="96" alt=""> | Pot | Soil and every loose mix | (32, 44) | (32, 50) | 1 |
+| <img src="pot.svg" width="96" alt=""> | Pot | Soil and every loose mix | (32, 44) | (32, 51) | 1 |
 | <img src="jar.svg" width="96" alt=""> | Jar | Water | (32, 30) | (32, 47) | 0.67 |
 | <img src="mount.svg" width="96" alt=""> | Mount | Mount | (32, 31) | (32, 44) | 0.7 |
 | <img src="terrarium.svg" width="96" alt=""> | Terrarium | Closed terrarium | (32, 53) | (32, 37) | 0.65 |

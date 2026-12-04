@@ -20,7 +20,7 @@ All positions are measured from the face point.
 | Part | Position |
 |---|---|
 | Eyes | 4 left and 4 right |
-| Brows | 2.5 above |
+| Brows | 2 to 2.8 above, over the eyes |
 | Mouth | 3.5 below |
 | Cheeks | 7.4 left and right, 3 below |
 
