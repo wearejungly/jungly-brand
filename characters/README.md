@@ -9,7 +9,7 @@ A Jungly plant character is put together from parts, like a constructor. Each sl
 | Pot color | The plant itself, so it keeps one color. Only the pot takes one |
 | [Eyes and brows](faces/) | Light, with worried brows when dry |
 | [Mouth](faces/) | Watering |
-| Accessory | Care events (rest, lamp, greenhouse, repotting), one at a time |
+| [Accessory](accessories/) | Free space for whatever the moment needs, never the care state |
 
 Every slot has a fixed anchor point, so any part fits with any other.
 

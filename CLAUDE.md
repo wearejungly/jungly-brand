@@ -16,7 +16,7 @@ The line above loads the shared Jungly rules. This file holds only what is speci
 
 - This repo is public. No internal details, plans, metrics or paid-tool data. Reference images from other brands stay out: link to them instead.
 - LICENSE holds the brand usage terms: anyone may use the files unchanged to refer to Jungly, all other rights reserved.
-- Characters are built from parts, one item per slot, and plant data picks every slot. The user picks nothing.
+- Characters are built from parts, one item per slot, and plant data picks every slot except the accessory, which is free space with rules in `characters/accessories/`. The user picks nothing.
 - The brand describes plant states (`watering: dry`), never an app's field names. Each app maps its own data.
 - Plant shapes are drawn by hand with the `draw-plant` skill (`.claude/skills/draw-plant/`), not generated.
 - Face parts are named by their look. The default table in `characters/faces/faces.yml` maps plant states to them.

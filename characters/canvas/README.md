@@ -11,7 +11,7 @@ Each container sets two points, listed in [containers](../containers/).
 - **Soil** is where the plant's base attaches. Its line splits the grid into the plant zone above and the container zone below. The terrarium and the aquarium are the exceptions, since their plants grow inside the glass.
 - **Face** is the middle point between the eyes, on the container front.
 
-The accessory has a fixed box in the top right corner, from (48, 1) to (63, 16), outside the plant.
+The accessory has a fixed box in the top right corner, from (48, 1) to (63, 16). Below 96 px no [accessory](../accessories/) shows.
 
 ## Face layout
 
