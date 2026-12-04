@@ -4,4 +4,4 @@ node_modules/
 !.env.example
 .DS_Store
 book/dist/
-book/.astro/
+.astro/
