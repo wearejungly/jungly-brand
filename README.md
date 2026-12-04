@@ -6,6 +6,7 @@ How Jungly looks. Apps, websites, stickers and content build their visuals from 
 |---|---|
 | `foundations/` | Brand-wide basics: colors, type, shapes |
 | `characters/` | The plant characters: a constructor of parts, picked by plant data |
+| `in-use/` | Examples of the brand on screens, stickers and posts |
 
 ## Using the files
 
