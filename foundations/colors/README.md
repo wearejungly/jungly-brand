@@ -24,10 +24,10 @@ Deep text passes AAA (7:1) on its own soft step and on paper. White text on deep
 
 ## Neutrals
 
-- **Paper** is the background.
+- **Paper** is the background, **surface** is cards and sheets on it.
 - **Sand** and **stone** are quiet surfaces and bands.
 - **Edge** is for control borders (3:1 or more on paper).
-- **Muted** is for secondary text. It passes AAA on paper and sand.
+- **Muted** is for secondary text. It passes AAA on paper, surface and sand. It never goes on stone, where only ink passes.
 - **Ink** is for text, outlines and faces.
 
 ## Dark theme

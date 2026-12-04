@@ -67,6 +67,7 @@ hues:
     dark: { soft: '#402624', deep: '#ffa8ae' }
 neutral:
   paper: '#fbf6ec'
+  surface: '#ffffff'
   sand: '#f1e8d6'
   stone: '#dccfb8'
   edge: '#7d7466'

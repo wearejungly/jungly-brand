@@ -10,6 +10,30 @@ Jungly sets all text in Nunito, a rounded typeface that matches the characters a
 
 The font files are under the [SIL Open Font License](fonts/OFL.txt), not this repo's LICENSE.
 
+## Loading
+
+Each file holds one alphabet, so each needs its own `unicode-range`. Without the ranges, the file declared last covers all text and the other alphabet falls back to a system font.
+
+```css
+/* Cyrillic */
+@font-face {
+  font-family: Nunito;
+  font-weight: 500 900;
+  font-display: swap;
+  src: url(fonts/nunito-cyrillic.woff2) format('woff2');
+  unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
+}
+/* Latin */
+@font-face {
+  font-family: Nunito;
+  font-weight: 500 900;
+  font-display: swap;
+  src: url(fonts/nunito-latin.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329,
+    U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+```
+
 ## Scale
 
 | Step | Size | Weight | Line height | Use |
@@ -27,8 +51,8 @@ Sizes are in rem, so all text follows the reader's text size setting. 1rem is 17
 
 - Nothing is smaller than small.
 - Keep lines of running text to about 70 characters.
-- Display gets letter spacing of -0.01em. Other steps keep the font's own spacing.
+- Display gets letter spacing of -0.01em (`tracking` in type.yml). Other steps keep the font's own spacing.
 - No text in all caps.
-- Secondary text uses the muted color from the [palette](../colors/), which passes AAA in both themes.
+- Secondary text uses the muted color from the [palette](../colors/). It passes AAA on every surface except stone, so on stone use ink.
 - A number and its unit stay on one line, joined by a no-break space (3 cm, 20 °C).
 - Russian and English use the same scale.
