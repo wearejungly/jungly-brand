@@ -1,8 +1,7 @@
 <!-- Jungly · Copyright (c) 2026 Zarema Khalilova. Use unchanged to refer to Jungly; all other rights reserved. See LICENSE. -->
 <svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 64 64" role="img">
   <title>Plant shape, coleus</title>
-  <path fill="none" stroke="#1d2a22" stroke-width="3.6" stroke-linecap="round" d="M32 44V20M32 34l-9-6M32 30l9-7"/><path fill="none" stroke="#16804b" stroke-width="2" stroke-linecap="round" d="M32 44V20M32 34l-9-6M32 30l9-7"/>
-  <ellipse fill="#e86e9c" stroke="#1d2a22" stroke-width=".8" stroke-linejoin="round" cx="20" cy="26" rx="8" ry="6" transform="rotate(-25 20 26)"/><ellipse fill="#e86e9c" stroke="#1d2a22" stroke-width=".8" stroke-linejoin="round" cx="44" cy="23" rx="8" ry="6" transform="rotate(25 44 23)"/>
-  <ellipse fill="#e86e9c" stroke="#1d2a22" stroke-width=".8" stroke-linejoin="round" cx="24" cy="13" rx="6.5" ry="8.5" transform="rotate(-20 24 13)"/><ellipse fill="#e86e9c" stroke="#1d2a22" stroke-width=".8" stroke-linejoin="round" cx="40" cy="11" rx="6.5" ry="8.5" transform="rotate(20 40 11)"/>
-  <ellipse fill="#e86e9c" stroke="#1d2a22" stroke-width=".8" stroke-linejoin="round" cx="32" cy="7" rx="5" ry="6.5"/>
+  <path fill="none" stroke="#1d2a22" stroke-width="3.6" stroke-linecap="round" d="M32 44V22M32 36l-8-5M32 31l8-6"/><path fill="none" stroke="#16804b" stroke-width="2" stroke-linecap="round" d="M32 44V22M32 36l-8-5M32 31l8-6"/>
+  <ellipse fill="#e86e9c" stroke="#1d2a22" stroke-width=".8" stroke-linejoin="round" cx="18" cy="27.3" rx="8" ry="6" transform="rotate(32 18 27.3)"/><ellipse fill="#e86e9c" stroke="#1d2a22" stroke-width=".8" stroke-linejoin="round" cx="45.6" cy="20.8" rx="8" ry="6" transform="rotate(-37 45.6 20.8)"/>
+  <ellipse fill="#e86e9c" stroke="#1d2a22" stroke-width=".8" stroke-linejoin="round" cx="32" cy="14" rx="6.5" ry="8.5"/>
 </svg>

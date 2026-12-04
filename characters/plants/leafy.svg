@@ -1,7 +1,7 @@
 <!-- Jungly · Copyright (c) 2026 Zarema Khalilova. Use unchanged to refer to Jungly; all other rights reserved. See LICENSE. -->
 <svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 64 64" role="img">
   <title>Plant shape, leafy</title>
-  <path fill="none" stroke="#1d2a22" stroke-width="3.6" stroke-linecap="round" d="M32 44C31 34 27 26 21 19M32 44c1-11 5-19 12-26M32 44V22"/><path fill="none" stroke="#16804b" stroke-width="2" stroke-linecap="round" d="M32 44C31 34 27 26 21 19M32 44c1-11 5-19 12-26M32 44V22"/>
-  <path fill="#16804b" stroke="#1d2a22" stroke-width=".8" stroke-linejoin="round" d="M21 20C11 18 6 9 10 3c8 1 14 7 13 15z"/><path fill="#2fae6a" stroke="#1d2a22" stroke-width=".8" stroke-linejoin="round" d="M44 19c9-3 14-11 11-17-8 0-14 6-13 14z"/>
+  <path fill="none" stroke="#1d2a22" stroke-width="3.6" stroke-linecap="round" d="M32 44C31 37 27 30 22 25M32 44c1-8 5-15 11-20M32 44V22"/><path fill="none" stroke="#16804b" stroke-width="2" stroke-linecap="round" d="M32 44C31 37 27 30 22 25M32 44c1-8 5-15 11-20M32 44V22"/>
+  <path fill="#16804b" stroke="#1d2a22" stroke-width=".8" stroke-linejoin="round" transform="translate(1 5)" d="M21 20C11 18 6 9 10 3c8 1 14 7 13 15z"/><path fill="#2fae6a" stroke="#1d2a22" stroke-width=".8" stroke-linejoin="round" transform="translate(-1 5)" d="M44 19c9-3 14-11 11-17-8 0-14 6-13 14z"/>
   <path fill="#2fae6a" stroke="#1d2a22" stroke-width=".8" stroke-linejoin="round" d="M32 24c-8-4-10-13-5-19 3 2 5 4 5 4s2-2 5-4c5 6 3 15-5 19z"/>
 </svg>
