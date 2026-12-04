@@ -1,0 +1,10 @@
+# Accessories and the default table that picks one from the plant's care state. Docs are in README.md next to this file.
+# accessories lists the variants, named by their look. Each has an SVG next to this file.
+# default lists care states in priority order. When several apply, the first one wins.
+accessories: [moon-stars, hanging-lamp, greenhouse, trowel, bottle]
+default:
+  - { care: rest, accessory: moon-stars }
+  - { care: greenhouse, accessory: greenhouse }
+  - { care: repotting, accessory: trowel }
+  - { care: feeding, accessory: bottle }
+  - { care: lamp, accessory: hanging-lamp }
