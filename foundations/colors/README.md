@@ -31,6 +31,6 @@ Deep text passes AAA (7:1) on its own soft step and on paper. White text on deep
 
 ## Pots and tiles
 
-- Any hue except red and earth can be a pot. Its tile is the same hue's soft step.
+- Any hue except red and earth can be a pot. Its tile is the same hue's soft step. Other containers have fixed tiles, listed in [containers](../../characters/containers/).
 - Pot colors are decoration and carry no meaning.
 - A pot's hue must differ from the plant's main color, so a green plant never gets a jungle pot.

@@ -29,6 +29,18 @@ Hues come from the [palette](../../foundations/colors/).
 
 Only the pot takes a pot color.
 
+## Tiles
+
+The tile behind the character is the soft step of one hue.
+
+| Container | Tile |
+|---|---|
+| Pot | The pot color's soft step |
+| Jar, terrarium, aquarium | Sky soft |
+| Mount | Earth soft |
+
+The tile hue is also in [containers.yml](containers.yml).
+
 ## Plant and face
 
 - On the **pot**, the plant sits behind the rim.

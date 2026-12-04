@@ -2,33 +2,39 @@
 # media lists the growing media each container stands for. soil and face are [x, y] anchor points.
 # plant_scale sizes the plant around the soil point. Plants are drawn for the pot, at 1.
 # pot_color is true when the pot color slot paints the container.
+# tile is the hue whose soft step fills the tile behind the character. pot means the pot color.
 pot:
   media: [soil, dry mix, bark mix, peat, sphagnum, bark, coco, mineral, leca]
   soil: [32, 44]
   face: [32, 51]
   plant_scale: 1
   pot_color: true
+  tile: pot
 jar:
   media: [water]
   soil: [32, 30]
   face: [32, 47]
   plant_scale: 0.67
   pot_color: false
+  tile: sky
 mount:
   media: [mount]
   soil: [32, 31]
   face: [32, 44]
   plant_scale: 0.7
   pot_color: false
+  tile: earth
 terrarium:
   media: [terrarium]
   soil: [32, 53]
   face: [32, 37]
   plant_scale: 0.65
   pot_color: false
+  tile: sky
 aquarium:
   media: [aquarium]
   soil: [32, 54]
   face: [32, 45]
   plant_scale: 1
   pot_color: false
+  tile: sky
