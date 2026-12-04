@@ -1,4 +1,5 @@
-// Schema for foundations/colors/colors.yml, with hues in five steps and neutrals. Text colors must pass WCAG AAA.
+// Schema for foundations/colors/colors.yml, with hues in five steps, neutrals, and the dark theme. Text colors must
+// pass WCAG AAA in both themes.
 import { z } from 'zod';
 import { contrast } from '../contrast.ts';
 
@@ -12,11 +13,13 @@ const hue = z.object({
   bright: hex,
   rim: hex,
   deep: hex,
+  dark: z.object({ soft: hex, deep: hex }).strict(),
 }).strict();
 
 export const colors = z.object({
   hues: z.record(z.string().regex(/^[a-z]+$/), hue),
   neutral: z.object({ paper: hex, sand: hex, stone: hex, edge: hex, ink: hex }).strict(),
+  neutral_dark: z.object({ night: hex, surface: hex, raised: hex, edge: hex, text: hex }).strict(),
 }).strict().superRefine((p, ctx) => {
   const need = (a: string, b: string, min: number, path: string[], what: string) => {
     const c = contrast(a, b);
@@ -24,7 +27,12 @@ export const colors = z.object({
   };
   need(p.neutral.ink, p.neutral.paper, AAA, ['neutral', 'ink'], 'ink on paper');
   need(p.neutral.edge, p.neutral.paper, 3, ['neutral', 'edge'], 'edge on paper');
+  const d = p.neutral_dark;
+  for (const k of ['night', 'surface', 'raised'] as const) need(d.text, d[k], AAA, ['neutral_dark', 'text'], `text on ${k}`);
+  need(d.edge, d.night, 3, ['neutral_dark', 'edge'], 'edge on night');
   for (const [name, h] of Object.entries(p.hues)) {
+    need(h.dark.deep, h.dark.soft, AAA, ['hues', name, 'dark', 'deep'], 'dark deep on dark soft');
+    need(h.dark.deep, d.night, AAA, ['hues', name, 'dark', 'deep'], 'dark deep on night');
     need(h.deep, h.soft, AAA, ['hues', name, 'deep'], 'deep on soft');
     need(h.deep, p.neutral.paper, AAA, ['hues', name, 'deep'], 'deep on paper');
     need('#ffffff', h.deep, AAA, ['hues', name, 'deep'], 'white on deep');

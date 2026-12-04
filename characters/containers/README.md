@@ -31,7 +31,7 @@ Only the pot takes a pot color.
 
 ## Tiles
 
-The tile behind the character is the soft step of one hue.
+The tile behind the character is the soft step of one hue, or its dark soft in the dark theme.
 
 | Container | Tile |
 |---|---|

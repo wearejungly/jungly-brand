@@ -30,4 +30,5 @@ All numbers are in units of the 64 × 64 character grid.
 ## Background
 
 - No white edge around stickers. The ink outline keeps the character apart from any background, in light and dark themes.
+- Characters keep the same colors in both themes. Only the tile behind them changes.
 - No text in drawings.
