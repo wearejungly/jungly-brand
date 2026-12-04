@@ -8,9 +8,11 @@ The line above loads the shared Jungly rules. This file holds only what is speci
 
 ## Commands
 
-- `npm run check`: validate data files against `_tools/schemas/`
+- `npm run check`: validate data files against `_tools/schemas/`, check the palette image, and build the brand book
 - `npm run typecheck`: check all TypeScript
 - `npm run palette`: redraw `foundations/colors/palette.svg` from `colors.yml`
+- `npm run book`: check the data and build the brand book into `book/dist/` (gitignored)
+- `npm run book:dev`: serve the brand book, restarting when a brand file changes
 
 ## Rules
 
@@ -22,4 +24,5 @@ The line above loads the shared Jungly rules. This file holds only what is speci
 - Face parts are named by their look. The default table in `characters/faces/faces.yml` maps plant states to them.
 - Drawings carry no text, so they serve every language and both Jungly and Жунгли.
 - Every SVG starts with the copyright header comment.
+- The brand book in `book/` is the one part with a build step (Astro). Logic stays in `book/src/book.ts`, markup in the `.astro` files, and rule text comes from the READMEs.
 - The zhungli repos (`Zmoki/zhungli`, `Zmoki/zhungli-stickers`) are the MVP: a source to review, not the standard.
