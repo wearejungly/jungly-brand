@@ -4,7 +4,7 @@ How Jungly looks. Apps, websites, stickers and content build their visuals from 
 
 | Path | What |
 |---|---|
-| `foundations/` | Brand-wide basics: colors, type, shapes |
+| `foundations/` | Brand-wide basics: colors, type, logo |
 | `characters/` | The plant characters: a constructor of parts, picked by plant data |
 
 ## Brand book
