@@ -6,7 +6,10 @@ How Jungly looks. Apps, websites, stickers and content build their visuals from 
 |---|---|
 | `foundations/` | Brand-wide basics: colors, type, shapes |
 | `characters/` | The plant characters: a constructor of parts, picked by plant data |
-| `in-use/` | Examples of the brand on screens, stickers and posts |
+
+## Brand book
+
+`npm run book` builds the brand book, one HTML page with every part, color and type step, plus examples in use, into `_site/`. It reads the repo's own files, so it never drifts from them.
 
 ## Using the files
 
