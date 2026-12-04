@@ -1,0 +1,6 @@
+<!-- Jungly · Copyright (c) 2026 Zarema Khalilova. Use unchanged to refer to Jungly; all other rights reserved. See LICENSE. -->
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 64 64" role="img">
+  <title>Plant shape, herbs</title>
+  <path fill="none" stroke="#1d2a22" stroke-width="3.6" stroke-linecap="round" d="M24 42c0-8-2-14-6-19M32 42V18M40 42c0-8 2-14 6-19"/><path fill="none" stroke="#16804b" stroke-width="2" stroke-linecap="round" d="M24 42c0-8-2-14-6-19M32 42V18M40 42c0-8 2-14 6-19"/>
+  <ellipse fill="#2fae6a" stroke="#1d2a22" stroke-width=".8" stroke-linejoin="round" cx="18" cy="22" rx="5" ry="6.5" transform="rotate(-25 18 22)"/><ellipse fill="#16804b" stroke="#1d2a22" stroke-width=".8" stroke-linejoin="round" cx="32" cy="14" rx="5" ry="7"/><ellipse fill="#2fae6a" stroke="#1d2a22" stroke-width=".8" stroke-linejoin="round" cx="46" cy="22" rx="5" ry="6.5" transform="rotate(25 46 22)"/>
+</svg>

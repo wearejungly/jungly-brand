@@ -1,0 +1,8 @@
+<!-- Jungly · Copyright (c) 2026 Zarema Khalilova. Use unchanged to refer to Jungly; all other rights reserved. See LICENSE. -->
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 64 64" role="img">
+  <title>Plant shape, arrow</title>
+  <path fill="none" stroke="#1d2a22" stroke-width="3.6" stroke-linecap="round" d="M32 44C30.5 37 26 31.5 21 28.5M32 44V24M32 44c1.5-7 6-12.5 11-15.5"/><path fill="none" stroke="#16804b" stroke-width="2" stroke-linecap="round" d="M32 44C30.5 37 26 31.5 21 28.5M32 44V24M32 44c1.5-7 6-12.5 11-15.5"/>
+  <g transform="translate(18 24) rotate(-32) scale(1.1)"><path fill="#16804b" stroke="#1d2a22" stroke-width=".8" stroke-linejoin="round" d="M0-12c7 6 8 16 6 21L0 5l-6 4c-2-5-1-15 6-21z"/><path fill="none" stroke="#94dcb3" stroke-linecap="round" stroke-width="1" d="M0 4.5V-8.5"/></g>
+  <g transform="translate(46 24) rotate(32) scale(1.1)"><path fill="#16804b" stroke="#1d2a22" stroke-width=".8" stroke-linejoin="round" d="M0-12c7 6 8 16 6 21L0 5l-6 4c-2-5-1-15 6-21z"/><path fill="none" stroke="#94dcb3" stroke-linecap="round" stroke-width="1" d="M0 4.5V-8.5"/></g>
+  <g transform="translate(32 18) scale(1.2)"><path fill="#2fae6a" stroke="#1d2a22" stroke-width=".8" stroke-linejoin="round" d="M0-12c7 6 8 16 6 21L0 5l-6 4c-2-5-1-15 6-21z"/><path fill="none" stroke="#94dcb3" stroke-linecap="round" stroke-width="1" d="M0 4.5V-8.5"/></g>
+</svg>

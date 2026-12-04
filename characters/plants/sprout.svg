@@ -1,0 +1,7 @@
+<!-- Jungly · Copyright (c) 2026 Zarema Khalilova. Use unchanged to refer to Jungly; all other rights reserved. See LICENSE. -->
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 64 64" role="img">
+  <title>Plant shape, sprout</title>
+  <path fill="none" stroke="#1d2a22" stroke-width="3.6" stroke-linecap="round" d="M32 42V28"/><path fill="none" stroke="#16804b" stroke-width="2" stroke-linecap="round" d="M32 42V28"/>
+  <path fill="#2fae6a" stroke="#1d2a22" stroke-width=".8" stroke-linejoin="round" d="M32 29c-3-7-10-10-17-7 2 7 10 10 17 7z"/><path fill="#16804b" stroke="#1d2a22" stroke-width=".8" stroke-linejoin="round" d="M32 29c3-7 10-10 17-7-2 7-10 10-17 7z"/>
+  <path fill="#b07a4f" stroke="#1d2a22" stroke-width=".8" stroke-linejoin="round" d="M45 20.5c1.5-2.5 4.5-3 6-1.5-.5 2.5-3.5 4-6 1.5z"/>
+</svg>

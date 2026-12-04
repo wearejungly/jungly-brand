@@ -1,0 +1,22 @@
+# Plant shapes. Each has an SVG next to this file. Docs are in README.md, drawing rules in .claude/skills/draw-plant/.
+# look says what the shape shows, so an app can pick the right one for a species.
+leafy: { look: "Leaves on long stalks fanning out from the base" }
+trailing: { look: "A small tuft with vines hanging over both sides of the pot" }
+split: { look: "Big round leaves with splits" }
+heart: { look: "Heart-shaped leaves with a light midrib" }
+arrow: { look: "Arrow-shaped leaves with light veins" }
+upright: { look: "Long oval leaves standing up from the base, with light marks" }
+tree: { look: "A trunk with a round crown of leaves" }
+palm: { look: "Arching fronds with narrow leaflets along both sides" }
+dracaena: { look: "Long strap leaves arching out from a short stem" }
+prayer: { look: "Oval leaves with light side veins" }
+coleus: { look: "Colored leaves on a branching stem" }
+succulent: { look: "A low rosette of fleshy pointed leaves" }
+cactus: { look: "A column with arms and a flower on top" }
+orchid: { look: "Wide low leaves and a flower spike" }
+flowering: { look: "A mound of leaves with flowers on top" }
+herbs: { look: "Small round leaves on several thin stems" }
+flytrap: { look: "Open traps on stalks" }
+sundew: { look: "Round sticky leaves on stalks, with drops" }
+pitcher: { look: "Leaves with pitchers hanging over the pot" }
+sprout: { look: "A seedling with two leaves" }

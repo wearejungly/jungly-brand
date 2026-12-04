@@ -1,0 +1,14 @@
+# Plant shapes
+
+The plant slot holds one shape per plant, drawn by hand in the [character style](../style/). Each app maps its species to a shape. The list with what each shape shows is in [plants.yml](plants.yml).
+
+| | | | | |
+|---|---|---|---|---|
+| <img src="leafy.svg" width="96" alt=""><br>leafy | <img src="trailing.svg" width="96" alt=""><br>trailing | <img src="split.svg" width="96" alt=""><br>split | <img src="heart.svg" width="96" alt=""><br>heart | <img src="arrow.svg" width="96" alt=""><br>arrow |
+| <img src="upright.svg" width="96" alt=""><br>upright | <img src="tree.svg" width="96" alt=""><br>tree | <img src="palm.svg" width="96" alt=""><br>palm | <img src="prayer.svg" width="96" alt=""><br>prayer | <img src="coleus.svg" width="96" alt=""><br>coleus |
+| <img src="succulent.svg" width="96" alt=""><br>succulent | <img src="cactus.svg" width="96" alt=""><br>cactus | <img src="orchid.svg" width="96" alt=""><br>orchid | <img src="flowering.svg" width="96" alt=""><br>flowering | <img src="herbs.svg" width="96" alt=""><br>herbs |
+| <img src="flytrap.svg" width="96" alt=""><br>flytrap | <img src="sundew.svg" width="96" alt=""><br>sundew | <img src="pitcher.svg" width="96" alt=""><br>pitcher | <img src="sprout.svg" width="96" alt=""><br>sprout | <img src="dracaena.svg" width="96" alt=""><br>dracaena |
+
+Each shape has its base at (32, 44), the pot's soil point, and is drawn for the pot at scale 1. [Containers](../containers/) set the scale for the others.
+
+New shapes follow the drawing rules in the [draw-plant skill](../../.claude/skills/draw-plant/SKILL.md).

@@ -1,0 +1,9 @@
+<!-- Jungly · Copyright (c) 2026 Zarema Khalilova. Use unchanged to refer to Jungly; all other rights reserved. See LICENSE. -->
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 64 64" role="img">
+  <title>Plant shape, trailing</title>
+  <path fill="none" stroke="#1d2a22" stroke-width="3.6" stroke-linecap="round" d="M24 42c-6 2-10 7-11 16M40 42c6 2 9 6 10 13M32 42c0-8 2-14 6-18"/><path fill="none" stroke="#16804b" stroke-width="2" stroke-linecap="round" d="M24 42c-6 2-10 7-11 16M40 42c6 2 9 6 10 13M32 42c0-8 2-14 6-18"/>
+  <ellipse fill="#2fae6a" stroke="#1d2a22" stroke-width=".8" stroke-linejoin="round" cx="14" cy="49" rx="4.5" ry="3.2" transform="rotate(-50 14 49)"/><ellipse fill="#16804b" stroke="#1d2a22" stroke-width=".8" stroke-linejoin="round" cx="12" cy="58" rx="4.5" ry="3.2" transform="rotate(40 12 58)"/>
+  <ellipse fill="#2fae6a" stroke="#1d2a22" stroke-width=".8" stroke-linejoin="round" cx="50" cy="48" rx="4.5" ry="3.2" transform="rotate(50 50 48)"/><ellipse fill="#16804b" stroke="#1d2a22" stroke-width=".8" stroke-linejoin="round" cx="51" cy="57" rx="4.5" ry="3.2" transform="rotate(-40 51 57)"/>
+  <ellipse fill="#2fae6a" stroke="#1d2a22" stroke-width=".8" stroke-linejoin="round" cx="38" cy="25" rx="7" ry="5" transform="rotate(-35 38 25)"/><ellipse fill="#16804b" stroke="#1d2a22" stroke-width=".8" stroke-linejoin="round" cx="27" cy="31" rx="7" ry="5" transform="rotate(35 27 31)"/>
+  <ellipse fill="#94dcb3" cx="34" cy="37" rx="6" ry="4"/>
+</svg>
