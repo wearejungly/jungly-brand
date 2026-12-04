@@ -1,45 +1,61 @@
 // Draws the logo files in foundations/logo/ from the character parts and the Nunito font: npm run logo.
-// With --check it only compares, and fails if a file is out of date (npm run check runs this).
+// With --check it only compares, and fails if a file is out of date or left over (npm run check runs this).
 // The wordmarks are outlined from the font, so they look right without Nunito installed.
-import { readFileSync, writeFileSync } from 'node:fs';
+import { readFileSync, readdirSync, rmSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
+import { fileURLToPath } from 'node:url';
 import * as fontkit from 'fontkit';
 import { parse } from 'yaml';
 import { colors } from './schemas/colors.ts';
+import { containers } from './schemas/containers.ts';
 
-const ROOT = new URL('../', import.meta.url).pathname;
+const ROOT = fileURLToPath(new URL('../', import.meta.url));
 const OUT = 'foundations/logo';
 const read = (p: string) => readFileSync(join(ROOT, p), 'utf8');
 const part = (p: string) => read(p).replace(/^[\s\S]*?<\/title>/, '').replace(/<\/svg>\s*$/, '').trim();
 const P = colors.parse(parse(read('foundations/colors/colors.yml')));
 const H = P.hues, L = P.neutral, D = P.neutral_dark;
+const [fx, fy] = containers.parse(parse(read('characters/containers/containers.yml'))).pot.face;
 const f = (n: number) => +n.toFixed(2);
 
 // The symbol: the heart plant in a coral pot, smiling, on a coral light tile.
+// The pot's body is its path, the rim its rect. Cheeks sit ±7.4 and 3 below the face point (characters/canvas/).
 const HUE = 'coral';
+const pot = part('characters/containers/pot.svg')
+  .replace(/(<path[^>]*?fill=")#[0-9a-f]{6}/, `$1${H[HUE].bright}`)
+  .replace(/(<rect[^>]*?fill=")#[0-9a-f]{6}/, `$1${H[HUE].rim}`);
+const cheek = (x: number) => `<ellipse cx="${f(x)}" cy="${f(fy + 3)}" rx="1.9" ry="1.1" fill="${H.pink.rim}" opacity=".5"/>`;
 const character = [
   part('characters/plants/heart.svg'),
-  part('characters/containers/pot.svg').replace('#ff6b4a', H[HUE].bright).replace('#e04f30', H[HUE].rim),
-  `<ellipse cx="24.6" cy="54" rx="1.9" ry="1.1" fill="${H.pink.rim}" opacity=".5"/><ellipse cx="39.4" cy="54" rx="1.9" ry="1.1" fill="${H.pink.rim}" opacity=".5"/>`,
-  `<g transform="translate(32 51)">${part('characters/faces/eyes/dots.svg')}${part('characters/faces/mouths/smile.svg')}</g>`,
+  pot,
+  cheek(fx - 7.4) + cheek(fx + 7.4),
+  `<g transform="translate(${fx} ${fy})">${part('characters/faces/eyes/dots.svg')}${part('characters/faces/mouths/smile.svg')}</g>`,
 ].join('\n  ');
-const onTile = (rx: number) => `<rect width="64" height="64"${rx ? ` rx="${rx}"` : ''} fill="${H[HUE].light}"/>\n  <g transform="translate(32 33) scale(.86) translate(-32 -32)">\n  ${character}\n  </g>`;
+const onTile = (rx: number) => `<rect width="64" height="64"${rx ? ` rx="${rx}"` : ''} fill="${H[HUE].light}"/>
+  <g transform="translate(32 33) scale(.86) translate(-32 -32)">\n  ${character}\n  </g>`;
 const symbolBody = onTile(14);
 
-// A wordmark in Nunito 900, outlined. size is the font size in symbol units; returns paths, width and cap height.
-function wordmark(text: string, file: string, size: number, color: string) {
-  const font = fontkit.openSync(join(ROOT, 'foundations/type/fonts', file)) as fontkit.Font;
-  const bold = font.getVariation({ wght: 900 });
+// A wordmark in Nunito 900, outlined, at size (the font size in symbol units). Measures the letters' ink, not the
+// font's advances, so every name starts and ends exactly at its letters.
+function wordmark(text: string, file: string, size: number) {
+  const bold = (fontkit.openSync(join(ROOT, 'foundations/type/fonts', file)) as fontkit.Font).getVariation({ wght: 900 });
   const run = bold.layout(text);
   const s = size / bold.unitsPerEm, tracking = -0.02 * bold.unitsPerEm;
-  let x = 0;
-  const glyphs = run.glyphs.map((g, i) => {
-    const d = g.path.toSVG();
-    const out = `<path transform="translate(${f(x)} 0)" d="${d}"/>`;
-    x += run.positions[i].xAdvance + (i < run.glyphs.length - 1 ? tracking : 0);
+  let x = 0, minX = Infinity, maxX = -Infinity, minY = Infinity, maxY = -Infinity;
+  const paths = run.glyphs.map((g, i) => {
+    const b = g.bbox;
+    minX = Math.min(minX, x + b.minX); maxX = Math.max(maxX, x + b.maxX);
+    minY = Math.min(minY, b.minY); maxY = Math.max(maxY, b.maxY);
+    const out = `<path transform="translate(${f(x)} 0)" d="${g.path.toSVG()}"/>`;
+    x += run.positions[i].xAdvance + tracking;
     return out;
   });
-  return { width: x * s, cap: bold.capHeight * s, svg: (ox: number, baseline: number) => `<g fill="${color}" transform="translate(${f(ox)} ${f(baseline)}) scale(${f(s * 1e4) / 1e4} ${-f(s * 1e4) / 1e4})">${glyphs.join('')}</g>` };
+  return {
+    width: (maxX - minX) * s, cap: bold.capHeight * s, ascent: maxY * s, descent: -minY * s,
+    // The letters with their ink's left edge at left and their baseline at baseline.
+    svg: (left: number, baseline: number, color: string) =>
+      `<g fill="${color}" transform="translate(${f(left - minX * s)} ${f(baseline)}) scale(${f(s * 1e4) / 1e4} ${-f(s * 1e4) / 1e4})">${paths.join('')}</g>`,
+  };
 }
 
 const NAMES = [{ id: 'jungly', text: 'Jungly', file: 'nunito-latin.woff2' }, { id: 'zhungli', text: 'Жунгли', file: 'nunito-cyrillic.woff2' }];
@@ -52,19 +68,25 @@ files['symbol.svg'] = `${header('Jungly symbol: a heart-leaf plant in a coral po
 files['app-icon.svg'] = `${header('Jungly app icon: the symbol on a square tile, for stores that round the corners themselves', 64, 64)}\n  ${onTile(0)}\n</svg>\n`;
 files['symbol-plain.svg'] = `${header('Jungly symbol without its tile', 64, 64)}\n  ${character}\n</svg>\n`;
 
-// Lockups: the symbol, a gap of a quarter of it, and the wordmark sized and centered to the symbol.
-const SIZE = 46, GAP = 16, PAD = 4;
+// Lockups: the symbol, a gap of a quarter of it, and the wordmark with its capitals centered on the symbol.
+// Wordmarks alone are cropped to their letters.
+const SIZE = 46, GAP = 16;
 for (const n of NAMES) {
+  const w = wordmark(n.text, n.file, SIZE);
   for (const [suffix, ink] of [['', L.ink], ['-dark', D.text]] as const) {
-    const w = wordmark(n.text, n.file, SIZE, ink);
-    const wordW = w.width + PAD, base = 32 + w.cap / 2;
-    files[`wordmark-${n.id}${suffix}.svg`] = `${header(`${n.text} wordmark${suffix ? ' for dark backgrounds' : ''}`, wordW, 64)}\n  ${w.svg(0, base)}\n</svg>\n`;
-    files[`lockup-${n.id}${suffix}.svg`] = `${header(`${n.text} logo: the symbol and the wordmark${suffix ? ', for dark backgrounds' : ''}`, 64 + GAP + wordW, 64)}\n  ${symbolBody}\n  ${w.svg(64 + GAP, base)}\n</svg>\n`;
+    const dark = suffix ? ' for dark backgrounds' : '';
+    files[`wordmark-${n.id}${suffix}.svg`] = `${header(`${n.text} wordmark${dark}`, w.width, w.ascent + w.descent)}\n  ${w.svg(0, w.ascent, ink)}\n</svg>\n`;
+    files[`lockup-${n.id}${suffix}.svg`] = `${header(`${n.text} logo: the symbol and the wordmark${suffix ? ',' : ''}${dark}`, 64 + GAP + w.width, 64)}\n  ${symbolBody}\n  ${w.svg(64 + GAP, 32 + w.cap / 2, ink)}\n</svg>\n`;
   }
 }
 
 const check = process.argv.includes('--check');
+const leftover = readdirSync(join(ROOT, OUT)).filter((name) => name.endsWith('.svg') && !(name in files));
 let stale = 0;
+for (const name of leftover) {
+  if (check) { console.error(`${OUT}/${name} isn't made by _tools/logo.ts. Run npm run logo.`); stale++; }
+  else rmSync(join(ROOT, OUT, name));
+}
 for (const [name, svg] of Object.entries(files)) {
   const path = join(ROOT, OUT, name);
   if (check) {
@@ -74,4 +96,4 @@ for (const [name, svg] of Object.entries(files)) {
   } else writeFileSync(path, svg);
 }
 if (check) { if (stale) process.exitCode = 1; else console.log('logo: up to date'); }
-else console.log(`wrote ${Object.keys(files).length} files in ${OUT}/`);
+else console.log(`wrote ${Object.keys(files).length} files in ${OUT}/${leftover.length ? `, removed ${leftover.join(', ')}` : ''}`);
