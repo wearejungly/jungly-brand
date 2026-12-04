@@ -27,6 +27,7 @@ Deep text passes AAA (7:1) on its own soft step and on paper. White text on deep
 - **Paper** is the background.
 - **Sand** and **stone** are quiet surfaces and bands.
 - **Edge** is for control borders (3:1 or more on paper).
+- **Muted** is for secondary text. It passes AAA on paper and sand.
 - **Ink** is for text, outlines and faces.
 
 ## Dark theme
@@ -34,7 +35,7 @@ Deep text passes AAA (7:1) on its own soft step and on paper. White text on deep
 The dark theme keeps every hue and swaps only what sits behind and on top of text.
 
 - **Night** is the page, **surface** and **raised** are cards and sheets on it.
-- **Text** is for text and icons, **edge** for control borders (3:1 or more on night).
+- **Text** is for text and icons, **muted** for secondary text, **edge** for control borders (3:1 or more on night). Text and muted pass AAA on night, surface and raised.
 - Each hue has a **dark soft** for chips and tiles and a **dark deep** for text on it. Dark deep passes AAA on dark soft and on night.
 - Buttons fill with dark deep and use night for their text.
 - Light, bright and rim stay the same, so characters look the same in both themes.

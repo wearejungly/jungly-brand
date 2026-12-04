@@ -70,10 +70,12 @@ neutral:
   sand: '#f1e8d6'
   stone: '#dccfb8'
   edge: '#7d7466'
+  muted: '#4f4b43'
   ink: '#1d2a22'
 neutral_dark:
   night: '#131a16'
   surface: '#212723'
   raised: '#2d322e'
   edge: '#747670'
+  muted: '#c6c1b7'
   text: '#f3eee4'
