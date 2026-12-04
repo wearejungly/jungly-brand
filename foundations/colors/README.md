@@ -20,7 +20,7 @@ In chips, icons and buttons, each hue means one thing. The meanings are in [colo
 | rim | Pot rims, darker parts |
 | deep | Text, icons, buttons with white text |
 
-Deep text passes AAA (7:1) on its own soft step and on paper. White text on deep passes too.
+Deep text passes AAA (7:1) on its own soft step and on paper. White text on deep passes too. The dark theme has its own soft and deep, below.
 
 ## Neutrals
 
@@ -28,6 +28,16 @@ Deep text passes AAA (7:1) on its own soft step and on paper. White text on deep
 - **Sand** and **stone** are quiet surfaces and bands.
 - **Edge** is for control borders (3:1 or more on paper).
 - **Ink** is for text, outlines and faces.
+
+## Dark theme
+
+The dark theme keeps every hue and swaps only what sits behind and on top of text.
+
+- **Night** is the page, **surface** and **raised** are cards and sheets on it.
+- **Text** is for text and icons, **edge** for control borders (3:1 or more on night).
+- Each hue has a **dark soft** for chips and tiles and a **dark deep** for text on it. Dark deep passes AAA on dark soft and on night.
+- Buttons fill with dark deep and use night for their text.
+- Light, bright and rim stay the same, so characters look the same in both themes.
 
 ## Pots and tiles
 
