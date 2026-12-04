@@ -9,7 +9,10 @@ How Jungly looks. Apps, websites, stickers and content build their visuals from 
 
 ## Brand book
 
-`npm run book` builds the brand book, one HTML page with every part, color and type step, plus examples in use, into `_site/`. It reads the repo's own files, so it never drifts from them.
+The brand book is one HTML page with every part, color and type step, plus examples in use. It lives in `book/`, built with [Astro](https://astro.build) from the repo's own files, so it never drifts from them.
+
+- `npm run book` checks the data and builds the page into `book/dist/`, ready to publish or deploy.
+- `npm run book:dev` serves it with live reload while you work on it.
 
 ## Using the files
 

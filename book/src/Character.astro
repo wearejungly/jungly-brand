@@ -1,0 +1,22 @@
+---
+// One character on its tile. characterParts in book.ts decides the parts; this only lays them out in layer order.
+import { characterParts, type CharacterProps } from './book.ts';
+const c = characterParts(Astro.props as CharacterProps);
+const [fx, fy] = c.face;
+---
+<svg class="ch" width={c.size} height={c.size} viewBox="0 0 64 64" role="img" aria-label={c.label} style={`background:${c.bg};border-radius:${c.radius}px`}>
+  {c.plantInFront && <Fragment set:html={c.box} />}
+  <g transform={c.plantAt} set:html={c.plant} />
+  {c.roots && (
+    <>
+      <path fill="none" stroke="#1d2a22" stroke-width="3.6" stroke-linecap="round" d="M32 30V52" />
+      <path fill="none" stroke="#16804b" stroke-width="2" stroke-linecap="round" d="M32 30V52" />
+      <path fill="none" stroke="#d9b48c" stroke-width="1.4" stroke-linecap="round" d="M32 52c-2 3-4 5-7 6M32 52c1 3 3 5 6 6M32 52v6.5" />
+    </>
+  )}
+  {!c.plantInFront && <Fragment set:html={c.box} />}
+  <ellipse cx={fx - 7.4} cy={fy + 3} rx="1.9" ry="1.1" fill={c.cheek} opacity=".5" />
+  <ellipse cx={fx + 7.4} cy={fy + 3} rx="1.9" ry="1.1" fill={c.cheek} opacity=".5" />
+  <g transform={`translate(${fx} ${fy})`} set:html={c.eyes + c.mouth} />
+  {c.accessory && <g transform="translate(48 1)" set:html={c.accessory} />}
+</svg>

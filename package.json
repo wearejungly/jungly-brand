@@ -10,10 +10,12 @@
     "check": "node _tools/check.ts && node _tools/palette.ts --check",
     "typecheck": "tsc",
     "palette": "node _tools/palette.ts",
-    "book": "node _tools/book.ts"
+    "book": "node _tools/check.ts && astro build --root book",
+    "book:dev": "astro dev --root book"
   },
   "devDependencies": {
     "@types/node": "^26.6.11",
+    "astro": "^7.4.14",
     "csv-parse": "^7.0.3",
     "typescript": "^7.0.2",
     "yaml": "^2.9.1",

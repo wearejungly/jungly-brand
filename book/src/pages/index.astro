@@ -1,0 +1,319 @@
+---
+// The brand book: one page. Data and logic live in ../book.ts; the rules text here is a short summary, and the
+// READMEs next to each part stay the source of truth.
+import ofl from '../../../foundations/type/fonts/OFL.txt?url';
+import Character from '../Character.astro';
+import {
+  ACCESSORIES, C, CANVAS, CONTAINER_PLANT, HUES, LIBRARY, LIGHTS, LINEUP, P, PL, PLANT_LIST, STEPS, T, THEME_VARS, TYPE_SAMPLE, WATERINGS,
+  accessoryExample, chipStyle, faceFor, part, typeStyle,
+} from '../book.ts';
+const L = P.neutral, D = P.neutral_dark, H = P.hues;
+const media = (k: string) => `${C[k].media.slice(0, 3).join(', ')}${C[k].media.length > 3 ? ' and more' : ''}`;
+---
+<!DOCTYPE html>
+<!-- Jungly · Copyright (c) 2026 Zarema Khalilova. Use unchanged to refer to Jungly; all other rights reserved. See LICENSE. -->
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Jungly brand book</title>
+  <style is:inline set:html={THEME_VARS}></style>
+</head>
+<body>
+  <header class="hero" style={`background:${H.jungle.deep};color:${L.paper}`}>
+    <div class="in">
+      <h1>Jungly brand book</h1>
+      <p style={`color:${H.jungle.light}`}>How Jungly looks: plant characters built from parts, a palette for light and dark, and Nunito. Every drawing and color on this page comes from the files in the repository.</p>
+      <div class="lineup">{LINEUP.map((o) => <Character {...o} size={150} tile="light" />)}</div>
+    </div>
+  </header>
+
+  <nav aria-label="Sections"><div class="in"><a href="#characters">Characters</a><a href="#colors">Colors</a><a href="#type">Type</a><a href="#in-use">In use</a></div></nav>
+
+  <main>
+    <section class="band" id="characters"><div class="in">
+      <h2>Characters</h2>
+      <p class="lede">A character is put together like a constructor: one part per slot, each part fitting every other. Plant data picks every part except the accessory, so a character always tells the truth about its plant.</p>
+      <div class="build">
+        <figure class="t"><svg class="ch part" viewBox="0 0 64 64" set:html={part('characters/plants/split.svg')} /><figcaption><b>Plant shape</b><span>picked by species</span></figcaption></figure>
+        <span class="op">+</span>
+        <figure class="t"><svg class="ch part" viewBox="0 0 64 64" set:html={part('characters/containers/pot.svg')} /><figcaption><b>Container</b><span>picked by medium</span></figcaption></figure>
+        <span class="op">+</span>
+        <figure class="t"><svg class="ch part" viewBox="0 0 64 64"><g transform="translate(32 32) scale(2.2)" set:html={part('characters/faces/eyes/dots.svg') + part('characters/faces/mouths/open.svg')} /></svg><figcaption><b>Face</b><span>picked by light and watering</span></figcaption></figure>
+        <span class="op">=</span>
+        <figure class="t"><Character plant="split" potHue="coral" watering="watered" size={120} /><figcaption><b>Character</b><span>one part per slot</span></figcaption></figure>
+      </div>
+
+      <div class="two">
+        <div>
+          <h3>Style</h3>
+          <ul>
+            <li>Flat color with an ink outline, width 0.8 on the 64 grid.</li>
+            <li>Face lines are 1.6, twice the outline, so the face reads first.</li>
+            <li>Only outer shapes get ink. Veins and highlights stay light lines.</li>
+            <li>Glass and water are the only see-through fills.</li>
+            <li>No text in drawings, so they serve every language.</li>
+            <li>Characters keep their colors in both themes. Only the tile changes.</li>
+          </ul>
+        </div>
+        <div>
+          <h3>Canvas</h3>
+          <p>Every character sits on one 64 × 64 grid. The container sets the soil point, where the plant attaches, and the face point. The accessory has its own box in the top right.</p>
+          <Fragment set:html={CANVAS} />
+        </div>
+      </div>
+
+      <h3>Containers</h3>
+      <p>The growing medium picks the container. The pot takes the plant's own pot color; the others have fixed tiles.</p>
+      <div class="row">
+        {Object.keys(C).map((k) => (
+          <figure class="t"><Character plant={CONTAINER_PLANT[k] ?? 'heart'} container={k} size={120} /><figcaption><b>{k[0].toUpperCase() + k.slice(1)}</b><span>{media(k)}</span></figcaption></figure>
+        ))}
+      </div>
+
+      <h3>Faces</h3>
+      <p>Light picks the eyes, watering picks the mouth, and a dry plant also gets worried brows. Parts are named by their look, and this default table maps plant states to them.</p>
+      <div class="fg">
+        <span></span>
+        {WATERINGS.map(([, name]) => <b class="fh">{name}</b>)}
+        {LIGHTS.map(([l, name]) => (
+          <>
+            <b class="fh">{name}</b>
+            {WATERINGS.map(([w]) => (
+              <figure class="t"><Character plant="leafy" light={l} watering={w} size={104} /><figcaption><span>{faceFor(l, w).eyes} + {faceFor(l, w).mouth}</span></figcaption></figure>
+            ))}
+          </>
+        ))}
+      </div>
+
+      <h3>Plant shapes</h3>
+      <p>{Object.keys(PL).length} hand-drawn shapes. Each app maps its species to a shape, and new ones follow the draw-plant skill: few big pieces, the plant's character first, checked at list size.</p>
+      <div class="lib">
+        {LIBRARY.map((x) => <figure class="t" title={x.look}><Character plant={x.name} potHue={x.potHue} size={96} /><figcaption><b>{x.name}</b></figcaption></figure>)}
+      </div>
+
+      <h3>Accessories</h3>
+      <p>The top-right box is free space for one prop or symbol that shows a moment, like a watering can in a reminder. It never repeats the care state, holds symbols but no letters, and hides below 96 px. These are examples, not a fixed set.</p>
+      <div class="row">
+        {ACCESSORIES.map((a) => <figure class="t"><Character {...accessoryExample(a)} /><figcaption><b>{a}</b></figcaption></figure>)}
+      </div>
+    </div></section>
+
+    <section class="band alt" id="colors"><div class="in">
+      <h2>Colors</h2>
+      <p class="lede">Warm paper, dark green ink, a deep jungle green for the brand, and bright hues that each mean one thing in chips, icons and buttons. Every text color passes WCAG AAA, and a check fails the build if one doesn't.</p>
+      <div class="chips big">
+        <span class="chip" style={chipStyle('sky')}>Watered</span><span class="chip" style={chipStyle('coral')}>Dry</span><span class="chip" style={chipStyle('sun')}>Too bright</span>
+        <span class="chip" style={chipStyle('lilac')}>Too dark</span><span class="chip" style={chipStyle('jungle')}>Healthy</span><span class="chip" style={chipStyle('red')}>Toxic to cats</span>
+      </div>
+      <div class="hues">
+        {HUES.map((h) => (
+          <div class="hue">
+            <div class="hn"><b>{h}</b><span>{H[h].means}</span></div>
+            <div class="sws">{STEPS.map((s) => <div class="sw"><i style={`background:${H[h][s]}`}></i><span>{s} {H[h][s]}</span></div>)}</div>
+            <div class="sws dk" style={`background:${D.night};color:${D.text}`}>
+              <div class="sw"><i style={`background:${H[h].dark.soft}`}></i><span>dark soft {H[h].dark.soft}</span></div>
+              <div class="sw"><i style={`background:${H[h].dark.deep}`}></i><span>dark deep {H[h].dark.deep}</span></div>
+            </div>
+          </div>
+        ))}
+        <div class="hue">
+          <div class="hn"><b>neutral</b><span>Grounds, text and borders</span></div>
+          <div class="sws">{Object.entries(L).map(([k, v]) => <div class="sw"><i style={`background:${v}`}></i><span>{k} {v}</span></div>)}</div>
+          <div class="sws dk" style={`background:${D.night};color:${D.text}`}>{Object.entries(D).map(([k, v]) => <div class="sw"><i style={`background:${v}`}></i><span>{k} {v}</span></div>)}</div>
+        </div>
+      </div>
+      <ul class="cols">
+        <li>An action takes the color of what it does, so a watering button is sky.</li>
+        <li>Any hue except red and earth can be a pot. Pot colors carry no meaning.</li>
+        <li>A pot's hue differs from the plant's main color.</li>
+        <li>In dark, chips and tiles use dark soft, and buttons fill with dark deep and use night for text.</li>
+      </ul>
+    </div></section>
+
+    <section class="band" id="type"><div class="in">
+      <h2>Type</h2>
+      <p class="lede">Nunito sets everything, a rounded typeface that matches the characters and covers Latin and Cyrillic. Sizes are in rem, so text follows the reader's own text size.</p>
+      <div class="scale">
+        {T.scale.map((s) => (
+          <div class="st">
+            <div class="meta"><b>{s.name}</b><span>{s.px} px · {s.weight} · line {s.line}</span><span>{s.use}</span></div>
+            <div style={typeStyle(s)}>{TYPE_SAMPLE[s.name] ?? s.name}</div>
+          </div>
+        ))}
+      </div>
+      <ul class="cols">
+        <li>Nothing is smaller than small.</li><li>Lines of running text stay near 70 characters.</li>
+        <li>No text in all caps.</li><li>A number and its unit stay on one line.</li>
+      </ul>
+    </div></section>
+
+    <section class="band alt" id="in-use"><div class="in">
+      <h2>In use</h2>
+      <p class="lede">The parts together on screens, a sticker and a post. Each mockup keeps its own theme, whatever this page shows.</p>
+      <div class="uses">
+        <figure class="use">
+          <div class="phone" style={`background:${L.paper};color:${L.ink}`}>
+            <div class="m-display">My plants</div>
+            <div class="m-small" style={`color:${L.muted};margin:2px 0 14px`}>4 plants, 1 needs water today</div>
+            {PLANT_LIST.map(([o, name, spot, hue, status]) => (
+              <div class="m-row" style={`background:${L.surface}`}>
+                <Character {...o} size={72} tile="light" />
+                <div><div class="m-heading">{name}</div><div class="m-small" style={`color:${L.muted}`}>{spot}</div><div class="chips"><span class="chip" style={chipStyle(hue, 'light')}>{status}</span></div></div>
+              </div>
+            ))}
+          </div>
+          <figcaption><b>Plant list, light</b><span>Each container brings its own tile. Chips take the color of their meaning. Secondary lines are muted.</span></figcaption>
+        </figure>
+
+        <figure class="use">
+          <div class="phone" style={`background:${D.night};color:${D.text}`}>
+            <div class="center"><Character plant="split" potHue="coral" light="high" size={200} tile="dark" /></div>
+            <div class="m-title">Monstera</div>
+            <div class="m-small" style={`color:${D.muted};margin-bottom:10px`}>Living room window</div>
+            <div class="chips"><span class="chip" style={chipStyle('sun', 'dark')}>Too bright</span><span class="chip" style={chipStyle('sky', 'dark')}>Watered 3 days ago</span></div>
+            <div class="m-sheet" style={`background:${D.surface}`}><div class="m-heading">Light</div><div class="m-body">Monstera likes bright light without direct sun. Move it a step back from the window.</div></div>
+            <div class="m-btns"><span class="m-btn" style={`background:${H.sun.dark.deep};color:${D.night}`}>Moved it</span><span class="m-btn" style={`border:2px solid ${D.edge};color:${D.text}`}>Later</span></div>
+          </div>
+          <figcaption><b>Plant card, dark</b><span>The character keeps its colors and only the tile turns dark. The button fills with dark deep.</span></figcaption>
+        </figure>
+
+        <figure class="use">
+          <div class="phone" style={`background:linear-gradient(${H.sky.soft},${H.jungle.soft});color:${L.ink}`}>
+            <div class="m-clock">9:41</div>
+            <div class="m-small" style="text-align:center;margin-bottom:26px">Saturday, 5 December</div>
+            <div class="m-note" style={`background:${L.surface}`}>
+              <Character plant="prayer" potHue="lilac" watering="dry" accessory="watering-can" size={112} tile="light" />
+              <div><div class="m-label" style={`color:${L.muted}`}>Jungly · now</div><div class="m-heading">Time to water Calathea</div><div class="m-small">The top of the soil is dry.</div></div>
+            </div>
+          </div>
+          <figcaption><b>Reminder</b><span>The watering can marks a moment, not a care state. At 112 px the accessory shows.</span></figcaption>
+        </figure>
+
+        <div class="sqs">
+          <figure class="use">
+            <div class="sq" style="background:#cfdcc8">
+              <div class="m-bubble" style={`color:${L.ink}`}>Watered them all!</div>
+              <Character plant="heart" potHue="pink" watering="watered" accessory="hearts" size={200} tile="none" />
+            </div>
+            <figcaption><b>Sticker</b><span>No tile, so the ink outline carries the character on any chat.</span></figcaption>
+          </figure>
+          <figure class="use">
+            <div class="sq post" style={`background:${H.jungle.deep};color:${L.paper}`}>
+              <div class="m-label" style={`color:${H.jungle.light}`}>Care guide</div>
+              <div class="m-display" style="margin:6px 0 16px">How often to water a monstera</div>
+              <div class="end"><Character plant="split" potHue="sun" watering="watered" accessory="watering-can" size={180} tile="light" /></div>
+            </div>
+            <figcaption><b>Social post</b><span>One display title and one character on the deep brand green.</span></figcaption>
+          </figure>
+        </div>
+      </div>
+    </div></section>
+  </main>
+
+  <footer style={`background:${H.jungle.deep};color:${L.paper}`}>
+    <div class="in">
+      <h3>Using these files</h3>
+      <p style={`color:${H.jungle.light}`}>You may use them unchanged to refer to Jungly. Everything else needs permission. Nunito is under the <a href={ofl}>SIL Open Font License</a>.</p>
+      <p style={`color:${H.jungle.light}`}>Built from the repository <a href="https://github.com/wearejungly/jungly-brand">github.com/wearejungly/jungly-brand</a>.</p>
+    </div>
+  </footer>
+</body>
+</html>
+
+<style is:global>
+/* VOICE everyday, warm and plain
+   IDEA the brand's own sticker sheet and app screens, laid out as a field guide
+   PICTURE a lineup of live characters on the deep jungle band, then every part drawn from the repo
+   COLOUR paper and night grounds, deep jungle for the brand band, hues only where they mean something
+   TYPE Nunito 900 for titles, Nunito 600 for text
+   LAYOUT bands that run full width, content up to 1240px, stacking below 600px */
+@font-face { font-family: Nunito; font-weight: 500 900; font-display: swap; src: url('../../../foundations/type/fonts/nunito-cyrillic.woff2') format('woff2'); unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116; }
+@font-face { font-family: Nunito; font-weight: 500 900; font-display: swap; src: url('../../../foundations/type/fonts/nunito-latin.woff2') format('woff2'); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+:root { color-scheme: light dark; }
+:root[data-theme=light] { color-scheme: light; }
+:root[data-theme=dark] { color-scheme: dark; }
+* { box-sizing: border-box; min-width: 0; }
+html { scroll-padding-top: 72px; }
+body { margin: 0; background: var(--bg); color: var(--ink); font: 600 17px/1.5 Nunito, ui-rounded, -apple-system, BlinkMacSystemFont, 'SF Pro Rounded', 'Segoe UI', Roboto, sans-serif; overflow-x: clip; }
+h1, h2, h3 { font-weight: 900; line-height: 1.1; letter-spacing: -.01em; margin: 0; }
+h2 { font-size: clamp(30px, 4vw, 40px); margin-bottom: 10px; }
+h3 { font-size: 24px; margin: 44px 0 6px; }
+p { margin: 0 0 14px; max-width: 70ch; }
+ul { margin: 0; padding-left: 20px; }
+li { margin: 4px 0; }
+a { color: inherit; }
+.in { max-width: 1240px; margin: 0 auto; }
+.band { padding: clamp(32px, 5vw, 72px) max(5vw, 16px); }
+.alt { background: var(--band); }
+.lede { font-size: 19px; color: var(--muted); }
+nav { position: sticky; top: 0; z-index: 5; background: var(--bg); padding: 8px max(5vw, 16px); border-bottom: 1px solid color-mix(in srgb, var(--edge) 40%, transparent); }
+nav .in { display: flex; gap: 6px; overflow-x: auto; }
+nav a { flex: none; font-weight: 800; text-decoration: none; padding: 8px 14px; border-radius: 99px; min-height: 44px; display: flex; align-items: center; }
+nav a:first-child { margin-left: -14px; }
+nav a:hover, nav a:focus-visible { background: var(--jungle-soft); color: var(--jungle-deep); }
+.hero { padding: clamp(36px, 6vw, 80px) max(5vw, 16px); }
+.hero h1 { font-size: clamp(40px, 6vw, 60px); line-height: 1.05; text-wrap: balance; }
+.hero p { font-size: 19px; max-width: 56ch; margin: 14px 0 28px; }
+.lineup { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 14px; }
+.lineup .ch { width: 100%; height: auto; }
+.ch { display: block; flex: none; max-width: 100%; height: auto; }
+.part { width: 120px; height: 120px; background: var(--band); border-radius: 22px; }
+.t { margin: 0; display: flex; flex-direction: column; gap: 6px; }
+.t figcaption b { display: block; font-weight: 900; }
+.t figcaption span { display: block; font-size: 15px; color: var(--muted); }
+.build { display: flex; flex-wrap: wrap; align-items: center; gap: 14px; margin: 24px 0 8px; }
+.op { font: 900 34px/1 Nunito; color: var(--muted); }
+.two { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 40px; align-items: start; }
+.canvas { width: 100%; max-width: 340px; height: auto; display: block; }
+.row { display: flex; flex-wrap: wrap; gap: 18px; }
+.fg { display: grid; grid-template-columns: auto repeat(3, minmax(0, 1fr)); gap: 12px 16px; align-items: center; max-width: 560px; }
+.fh { font-size: 15px; max-width: 8em; }
+.fg .ch { width: 100%; max-width: 104px; }
+.lib { display: grid; grid-template-columns: repeat(auto-fill, minmax(110px, 1fr)); gap: 14px; }
+.lib .ch { width: 100%; max-width: 110px; }
+.chips { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 6px; }
+.chip { font: 800 15px/1.3 Nunito; padding: 4px 11px; border-radius: 99px; }
+.big { margin: 8px 0 22px; }
+.big .chip { font-size: 16px; padding: 6px 14px; }
+.hues { display: grid; gap: 14px; }
+.hue { display: grid; grid-template-columns: 150px minmax(0, 1fr) auto; gap: 16px; align-items: center; background: var(--surface); border-radius: 20px; padding: 14px; }
+.hn b { display: block; font-size: 20px; font-weight: 900; }
+.hn span { font-size: 15px; color: var(--muted); }
+.sws { display: grid; grid-template-columns: repeat(auto-fit, minmax(92px, 1fr)); gap: 8px; }
+.dk { border-radius: 14px; padding: 8px; min-width: 220px; }
+.sw i { display: block; height: 40px; border-radius: 10px; box-shadow: inset 0 0 0 1px color-mix(in srgb, currentColor 14%, transparent); }
+.sw span { display: block; font-size: 13px; font-weight: 700; margin-top: 3px; font-variant-numeric: tabular-nums; overflow-wrap: anywhere; }
+.cols { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 4px 30px; margin-top: 22px; }
+.scale { display: grid; gap: 4px; }
+.st { display: grid; grid-template-columns: 230px minmax(0, 1fr); gap: 20px; align-items: baseline; padding: 14px 0; border-bottom: 1px solid color-mix(in srgb, var(--edge) 35%, transparent); }
+.meta b { display: block; font-weight: 900; }
+.meta span { display: block; font-size: 15px; color: var(--muted); }
+.uses { display: flex; flex-wrap: wrap; gap: 22px; align-items: flex-start; }
+.use { margin: 0; display: flex; flex-direction: column; gap: 8px; width: min(360px, 100%); }
+.use figcaption b { display: block; font-weight: 900; }
+.use figcaption span { font-size: 15px; color: var(--muted); }
+.sqs { display: flex; flex-direction: column; gap: 22px; width: min(360px, 100%); }
+.phone { width: 100%; height: 740px; border-radius: 36px; padding: 26px 20px; display: flex; flex-direction: column; overflow: hidden; }
+.sq { width: 100%; aspect-ratio: 1; border-radius: 24px; display: flex; flex-direction: column; align-items: center; justify-content: center; }
+.post { align-items: flex-start; padding: 30px; }
+.end { align-self: flex-end; }
+.center { display: grid; place-items: center; margin: 4px 0 14px; }
+.m-clock { font: 800 64px/1 Nunito; text-align: center; margin: 40px 0 4px; }
+.m-display { font: 900 34px/1.1 Nunito; letter-spacing: -.01em; }
+.m-title { font: 900 24px/1.2 Nunito; }
+.m-heading { font: 900 20px/1.25 Nunito; }
+.m-body { font: 600 17px/1.5 Nunito; }
+.m-label { font: 800 16px/1.3 Nunito; }
+.m-small { font: 600 15px/1.45 Nunito; }
+.m-row { display: flex; gap: 14px; align-items: center; border-radius: 22px; padding: 12px; margin-bottom: 10px; }
+.m-sheet { border-radius: 20px; padding: 14px 16px; margin-top: 14px; }
+.m-btns { display: flex; gap: 10px; margin-top: 14px; }
+.m-btn { font: 800 16px/1.3 Nunito; padding: 12px 22px; border-radius: 99px; }
+.m-note { display: flex; gap: 14px; align-items: center; border-radius: 26px; padding: 14px; }
+.m-bubble { align-self: flex-end; margin: 0 26px 6px 0; background: #fff; font: 600 17px/1.4 Nunito; padding: 8px 14px; border-radius: 18px 18px 4px 18px; }
+footer { padding: 36px max(5vw, 16px); }
+footer h3 { margin-top: 0; }
+@media (max-width: 900px) { .two { grid-template-columns: minmax(0, 1fr); } .hue { grid-template-columns: minmax(0, 1fr); } .dk { min-width: 0; } }
+@media (max-width: 600px) { .lineup { grid-template-columns: repeat(3, minmax(0, 1fr)); } .st { grid-template-columns: minmax(0, 1fr); gap: 4px; } .op { font-size: 24px; } .part, .build .ch { width: 84px; height: 84px; } .fg { gap: 8px; } }
+</style>
