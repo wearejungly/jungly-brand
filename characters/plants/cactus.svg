@@ -1,0 +1,6 @@
+<!-- Jungly · Copyright (c) 2026 Zarema Khalilova. Use unchanged to refer to Jungly; all other rights reserved. See LICENSE. -->
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 64 64" role="img">
+  <title>Plant shape, cactus</title>
+  <path fill="#2fae6a" stroke="#1d2a22" stroke-width=".8" stroke-linejoin="round" d="M27 41V14a5 5 0 0 1 10 0v27z"/><path fill="#16804b" stroke="#1d2a22" stroke-width=".8" stroke-linejoin="round" d="M27 30h-5a4 4 0 0 1-4-4v-8a3 3 0 0 1 6 0v6h3zM37 25h4v-7a3 3 0 0 1 6 0v8a4 4 0 0 1-4 4h-6z"/>
+  <circle fill="#ff8fb8" stroke="#1d2a22" stroke-width=".8" stroke-linejoin="round" cx="32" cy="9" r="3"/>
+</svg>

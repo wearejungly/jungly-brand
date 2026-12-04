@@ -1,0 +1,8 @@
+<!-- Jungly · Copyright (c) 2026 Zarema Khalilova. Use unchanged to refer to Jungly; all other rights reserved. See LICENSE. -->
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 64 64" role="img">
+  <title>Plant shape, upright</title>
+  <g><ellipse fill="#16804b" stroke="#1d2a22" stroke-width=".8" stroke-linejoin="round" cx="32" cy="22" rx="5" ry="13" transform="rotate(-42 32 44)"/><ellipse fill="#2fae6a" stroke="#1d2a22" stroke-width=".8" stroke-linejoin="round" cx="32" cy="20" rx="5.5" ry="14" transform="rotate(-20 32 44)"/>
+  <ellipse fill="#16804b" stroke="#1d2a22" stroke-width=".8" stroke-linejoin="round" cx="32" cy="22" rx="5" ry="13" transform="rotate(42 32 44)"/><ellipse fill="#2fae6a" stroke="#1d2a22" stroke-width=".8" stroke-linejoin="round" cx="32" cy="20" rx="5.5" ry="14" transform="rotate(20 32 44)"/>
+  <ellipse fill="#2fae6a" stroke="#1d2a22" stroke-width=".8" stroke-linejoin="round" cx="32" cy="17" rx="6" ry="15"/>
+  <ellipse fill="#94dcb3" cx="32" cy="18" rx="2.2" ry="10"/><ellipse fill="#94dcb3" cx="32" cy="22" rx="2" ry="8" transform="rotate(-20 32 44)"/><ellipse fill="#94dcb3" cx="32" cy="22" rx="2" ry="8" transform="rotate(20 32 44)"/></g>
+</svg>

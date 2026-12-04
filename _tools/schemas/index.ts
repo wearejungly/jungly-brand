@@ -2,6 +2,7 @@ import type { z } from 'zod';
 import { colors } from './colors.ts';
 import { containers } from './containers.ts';
 import { faces } from './faces.ts';
+import { plants } from './plants.ts';
 
 export type Format = 'yaml' | 'json' | 'csv' | 'frontmatter';
 
@@ -12,4 +13,5 @@ export const entries: Entry[] = [
   { files: 'foundations/colors/colors.yml', format: 'yaml', schema: colors },
   { files: 'characters/containers/containers.yml', format: 'yaml', schema: containers },
   { files: 'characters/faces/faces.yml', format: 'yaml', schema: faces },
+  { files: 'characters/plants/plants.yml', format: 'yaml', schema: plants },
 ];
