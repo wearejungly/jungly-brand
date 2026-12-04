@@ -156,3 +156,7 @@ export const bullets = (file: string, ...headings: string[]) =>
 // The first paragraph after a README's title.
 export const intro = (file: string) => pieces(read(file).split('\n\n')[1].trim());
 export const source = (file: string) => `https://github.com/wearejungly/jungly-brand/blob/main/${file}`;
+
+// A logo file from foundations/logo/, inline, without its comments and fixed size.
+export const logo = (file: string) =>
+  read(`foundations/logo/${file}.svg`).replace(/<!--[\s\S]*?-->\s*/g, '').replace(/ width="[\d.]+" height="[\d.]+"/, '');

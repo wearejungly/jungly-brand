@@ -8,9 +8,10 @@ The line above loads the shared Jungly rules. This file holds only what is speci
 
 ## Commands
 
-- `npm run check`: validate data files against `_tools/schemas/`, check the palette image, and build the brand book
+- `npm run check`: validate data files against `_tools/schemas/`, check the palette image and logo files, and build the brand book
 - `npm run typecheck`: check all TypeScript
 - `npm run palette`: redraw `foundations/colors/palette.svg` from `colors.yml`
+- `npm run logo`: redraw `foundations/logo/` from the character parts, palette and font
 - `npm run book`: check the data and build the brand book into `book/dist/` (gitignored)
 - `npm run book:dev`: serve the brand book, restarting when a brand file changes
 
