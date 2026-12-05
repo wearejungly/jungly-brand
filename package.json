@@ -1,11 +1,22 @@
 {
   "name": "@wearejungly/brand",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "The Jungly brand: colors, type, logo and plant characters.",
+  "keywords": [
+    "jungly",
+    "brand",
+    "design-tokens",
+    "svg",
+    "plants"
+  ],
   "license": "SEE LICENSE IN LICENSE",
   "repository": {
     "type": "git",
     "url": "git+https://github.com/wearejungly/jungly-brand.git"
+  },
+  "homepage": "https://github.com/wearejungly/jungly-brand#readme",
+  "bugs": {
+    "url": "https://github.com/wearejungly/jungly-brand/issues"
   },
   "type": "module",
   "exports": {
