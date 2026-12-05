@@ -33,7 +33,7 @@ Rules for every repo in the wearejungly org. They live in `.claude/jungly-rules.
 - Write scripts in TypeScript. No new Python scripts. Shell is fine for one-liners.
 - Run TypeScript with Node LTS directly (`node script.ts`), no `tsx` or build step. Use only syntax Node can strip: no `enum`, no `namespace`, no parameter properties (`"erasableSyntaxOnly": true` in `tsconfig.json`).
 - Package manager is npm.
-- Prettier formats every file with the shared `prettier.config.ts`. Run `npm run format` before committing; CI fails on unformatted files. Repos with `.astro` files also install `prettier-plugin-astro`, or Prettier skips them without a warning. Files that must stay as captured (raw snapshots, copies of sources) go in `.prettierignore`.
+- Prettier formats every file with the shared `prettier.config.ts`. Run `npm run format` before committing; CI fails on unformatted files. Repos with `.astro` files also install `prettier-plugin-astro`, and repos with `.svelte` files install `prettier-plugin-svelte`, or Prettier skips those files without a warning. Files that must stay as captured (raw snapshots, copies of sources) go in `.prettierignore`.
 - oxlint checks all code, with type-aware rules, using the shared `.oxlintrc.json`. Warnings fail CI too. Turn a rule off for one line with an `// oxlint-disable-next-line <rule> -- <reason>` comment, never for a whole repo. Vendored, minified or generated code goes in `.oxlintignore`.
 - Code that supports the work (schemas, checks, scripts) lives in `_tools/`. Folders without `_` hold the work itself.
 - Keep secrets out of git: `.env` (gitignored) locally, GitHub secrets in CI.

@@ -16,5 +16,5 @@ export default {
   singleQuote: true,
   // YAML and Markdown front matter keep double quotes, as the data files and the yaml package write them.
   overrides: [{ files: '*.{yml,yaml,md}', options: { singleQuote: false } }],
-  plugins: installed('prettier-plugin-astro') ? ['prettier-plugin-astro'] : [],
+  plugins: ['prettier-plugin-astro', 'prettier-plugin-svelte'].filter(installed),
 } satisfies Config;
