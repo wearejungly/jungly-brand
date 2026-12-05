@@ -9,12 +9,17 @@ permissions:
 jobs:
   check:
     runs-on: ubuntu-latest
+    env:
+      # Set in repos that install private @wearejungly packages; the others skip the login step.
+      NPM_TOKEN: ${{ secrets.NPM_TOKEN }}
     steps:
       - uses: actions/checkout@v7
       - uses: actions/setup-node@v7
         with:
           node-version: lts/*
           cache: npm
+      - if: ${{ env.NPM_TOKEN != '' }}
+        run: echo "//registry.npmjs.org/:_authToken=${NPM_TOKEN}" >> ~/.npmrc
       - id: install
         run: npm ci
       - run: npm run typecheck
