@@ -8,15 +8,20 @@ const REPO = fileURLToPath(new URL('..', import.meta.url));
 
 // The page reads the brand files directly, so Vite doesn't know about them. In dev, when one changes, regenerate
 // lib/brand.ts and the CSS from it and restart the server, so the open page shows the new colors or drawings.
-// The generator only writes files that changed, so its own CSS output doesn't loop.
+// The CSS the generator writes is skipped, so one edit restarts once. A file with an error is logged, not fatal.
 const watchBrandFiles = {
   name: 'watch-brand-files',
   configureServer(server) {
     const dirs = ['foundations', 'characters'].map((d) => REPO + d);
     server.watcher.add(dirs);
     server.watcher.on('change', (file) => {
-      if (!dirs.some((d) => file.startsWith(d))) return;
-      execFileSync('node', [REPO + '_tools/generate.ts'], { stdio: 'inherit' });
+      if (!dirs.some((d) => file.startsWith(d)) || file.endsWith('.css')) return;
+      try {
+        execFileSync('node', [REPO + '_tools/generate.ts'], { stdio: 'inherit' });
+      } catch {
+        server.config.logger.error('Brand files have an error (above). Fix it and save again.');
+        return;
+      }
       server.restart();
     });
   },

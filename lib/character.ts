@@ -23,11 +23,11 @@ export type CharacterProps = {
 };
 
 const INK = BRAND.colors.neutral.ink;
+const fail = (what: string, value: unknown): never => { throw new Error(`character: unknown ${what} "${value}"`); };
 const esc = (s: string) => s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/"/g, '&quot;');
 
 /** The character's drawing on the 64 × 64 canvas, without the <svg> element or the tile. */
 export function characterLayers({ plant, container = 'pot', potHue = 'coral', light = 'fine', watering = 'fine', accessory, size = 64 }: CharacterProps): string {
-  const fail = (what: string, value: unknown): never => { throw new Error(`character: unknown ${what} "${value}"`); };
   const p = BRAND.plants[plant] ?? fail('plant', plant);
   const c = BRAND.containers[container] ?? fail('container', container);
   const pot = BRAND.colors.hues[potHue] ?? fail('pot hue', potHue);
@@ -58,21 +58,34 @@ export function characterLayers({ plant, container = 'pot', potHue = 'coral', li
   ].filter(Boolean).join('\n');
 }
 
-/** The tile color for a character, or none. */
-export function tileColor({ container = 'pot', potHue = 'coral', tile = 'theme' }: CharacterProps): string {
+/** The hue of a character's tile: the pot color for a pot, the container's own tile hue otherwise. */
+export function tileHue({ container = 'pot', potHue = 'coral' }: CharacterProps): Hue {
+  const c = BRAND.containers[container] ?? fail('container', container);
+  const hue = (c.tile === 'pot' ? potHue : c.tile) as Hue;
+  if (!BRAND.colors.hues[hue]) fail('pot hue', hue);
+  return hue;
+}
+
+/** The tile color as a CSS value, or none. theme gives the tokens.css variable with the light color as fallback. */
+export function tileColor(props: CharacterProps): string {
+  const { tile = 'theme' } = props;
   if (tile === 'none') return 'none';
-  const c = BRAND.containers[container];
-  const hue = c?.tile === 'pot' ? potHue : (c?.tile ?? potHue);
-  const h = BRAND.colors.hues[hue];
-  return tile === 'light' ? h.soft : tile === 'dark' ? h.dark.soft : `var(--${hue}-soft)`;
+  const hue = tileHue(props), h = BRAND.colors.hues[hue];
+  return tile === 'light' ? h.soft : tile === 'dark' ? h.dark.soft : `var(--${hue}-soft, ${h.soft})`;
 }
 
 /** A whole character as an <svg> string, on its tile. */
 export function character(props: CharacterProps): string {
-  const { plant, container = 'pot', size = 64, label, className } = props;
-  const bg = tileColor(props);
-  const tile = bg === 'none' ? '' : `<rect width="64" height="64" rx="11.5" style="fill:${bg}"/>\n`;
+  const { plant, container = 'pot', size = 64, label, className, tile = 'theme' } = props;
+  // The tile's color is an attribute, so it shows under a strict Content-Security-Policy and outside a page. A theme
+  // tile starts light, and tokens.css switches it with the theme through data-tile.
+  let rect = '';
+  if (tile !== 'none') {
+    const hue = tileHue(props), h = BRAND.colors.hues[hue];
+    const theme = tile === 'theme' ? ` data-tile="${hue}"` : '';
+    rect = `<rect width="64" height="64" rx="11.5" fill="${tile === 'dark' ? h.dark.soft : h.soft}"${theme}/>\n`;
+  }
   return `<svg xmlns="http://www.w3.org/2000/svg" width="${size}" height="${size}" viewBox="0 0 64 64" role="img" aria-label="${esc(label ?? `${plant} in a ${container}`)}"${className ? ` class="${esc(className)}"` : ''}>
-${tile}${characterLayers(props)}
+${rect}${characterLayers(props)}
 </svg>`;
 }

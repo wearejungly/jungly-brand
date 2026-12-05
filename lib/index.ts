@@ -3,7 +3,7 @@
 import { BRAND } from './brand.ts';
 
 export { BRAND, type Accessory, type ContainerName, type Hue, type PlantShape } from './brand.ts';
-export { character, characterLayers, tileColor, type CharacterProps } from './character.ts';
+export { character, characterLayers, tileColor, tileHue, type CharacterProps } from './character.ts';
 export type * from './types.ts';
 
 export const colors = BRAND.colors;

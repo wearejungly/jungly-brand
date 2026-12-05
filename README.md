@@ -24,7 +24,7 @@ import { character, colors } from '@wearejungly/brand';
 el.innerHTML = character({ plant: 'split', potHue: 'coral', watering: 'dry', size: 96 });
 ```
 
-- `character()` returns an SVG string. Plant data picks the props: see [characters/](characters/). `characterLayers()` returns the drawing without the `<svg>` element, to place it inside your own.
+- `character()` returns an SVG string. Plant data picks the props: see [characters/](characters/). Its tile follows the theme when the page loads `tokens.css` and stays light elsewhere. `characterLayers()` returns the drawing without the `<svg>` element, to place it inside your own.
 - `tokens.css` sets `--bg`, `--surface`, `--raised`, `--ink`, `--muted`, `--edge`, each hue's `--<hue>-soft` and `--<hue>-deep` (both follow the theme) and `--<hue>-light`, `-bright`, `-rim`, plus `--font` and `--type-<step>` for `font:`.
 - Files are under `@wearejungly/brand/foundations/…` and `@wearejungly/brand/characters/…`, for example the logo at `foundations/logo/lockup-jungly.svg`.
 

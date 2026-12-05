@@ -4,7 +4,7 @@ Jungly sets all text in Nunito, a rounded typeface that matches the characters a
 
 ## Typeface
 
-- **Nunito**, weights 600 to 900, in [fonts/](fonts/) as two files split by alphabet: `nunito-latin.woff2` and `nunito-cyrillic.woff2`.
+- **Nunito**, weights 500 to 900, in [fonts/](fonts/) as two files split by alphabet: `nunito-latin.woff2` and `nunito-cyrillic.woff2`.
 - If it doesn't load, the system's rounded font comes next. The full fallback list is in [type.yml](type.yml).
 - Body text is 600, bold in running text is 800, headings are 900.
 

@@ -8,9 +8,6 @@
     "url": "git+https://github.com/wearejungly/jungly-brand.git"
   },
   "type": "module",
-  "engines": {
-    "node": ">=26"
-  },
   "exports": {
     ".": {
       "types": "./dist/index.d.ts",
