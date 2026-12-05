@@ -38,8 +38,8 @@ const media = (k: string) => `${C[k].media.slice(0, 3).join(', ')}${C[k].media.l
       <h2>Logo</h2>
       <p class="lede">{intro(LOGO_MD).map((p: Piece) => p.bold ? <b>{p.text}</b> : p.text)}</p>
       <div class="logos">
-        <div class="lk" style={`background:${L.paper}`}><Fragment set:html={logo('lockup-jungly')} /><Fragment set:html={logo('lockup-zhungli')} /></div>
-        <div class="lk" style={`background:${D.night}`}><Fragment set:html={logo('lockup-jungly-dark')} /><Fragment set:html={logo('lockup-zhungli-dark')} /></div>
+        <div class="lk" style={`background:${L.paper}`}><Fragment set:html={logo('lockup-jungly')} /><Fragment set:html={logo('lockup-jungly-ru')} /></div>
+        <div class="lk" style={`background:${D.night}`}><Fragment set:html={logo('lockup-jungly-dark')} /><Fragment set:html={logo('lockup-jungly-ru-dark')} /></div>
       </div>
       <div class="sizes">{[128, 64, 32, 24].map((px) => <div style={`width:${px}px`}><Fragment set:html={logo('symbol')} /><span>{px} px</span></div>)}</div>
       <ul class="cols">{bullets(LOGO_MD, 'Rules').map((li) => <li>{li.map((p) => p.bold ? <b>{p.text}</b> : p.text)}</li>)}</ul>

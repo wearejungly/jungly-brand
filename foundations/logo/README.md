@@ -4,7 +4,7 @@ One symbol for both apps, with a wordmark per market: Jungly for the global app,
 
 ![Jungly logo](lockup-jungly.svg)
 
-![Жунгли logo](lockup-zhungli.svg)
+![Жунгли logo](lockup-jungly-ru.svg)
 
 ## Parts
 
@@ -16,7 +16,7 @@ All files are drawn by `npm run logo` from the character parts, the palette and 
 
 | File | Use |
 |---|---|
-| `lockup-jungly.svg`, `lockup-zhungli.svg` | the default, on light backgrounds |
+| `lockup-jungly.svg`, `lockup-jungly-ru.svg` | the default, on light backgrounds |
 | `lockup-*-dark.svg` | on dark backgrounds |
 | `symbol.svg` | where the name is already nearby: avatars, favicons, small spaces |
 | `app-icon.svg` | app stores, which round the corners themselves |
