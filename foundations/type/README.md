@@ -4,7 +4,7 @@ Jungly sets all text in Nunito, a rounded typeface that matches the characters a
 
 ## Typeface
 
-- **Nunito**, weights 500 to 900, in [fonts/](fonts/) as two files split by alphabet: `nunito-latin.woff2` and `nunito-cyrillic.woff2`.
+- **Nunito**, weights 600 to 900, in [fonts/](fonts/) as two files split by alphabet: `nunito-latin.woff2` and `nunito-cyrillic.woff2`.
 - If it doesn't load, the system's rounded font comes next. The full fallback list is in [type.yml](type.yml).
 - Body text is 600, bold in running text is 800, headings are 900.
 
@@ -12,27 +12,7 @@ The font files are under the [SIL Open Font License](fonts/OFL.txt), not this re
 
 ## Loading
 
-Each file holds one alphabet, so each needs its own `unicode-range`. Without the ranges, the file declared last covers all text and the other alphabet falls back to a system font.
-
-```css
-/* Cyrillic */
-@font-face {
-  font-family: Nunito;
-  font-weight: 500 900;
-  font-display: swap;
-  src: url(fonts/nunito-cyrillic.woff2) format('woff2');
-  unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
-}
-/* Latin */
-@font-face {
-  font-family: Nunito;
-  font-weight: 500 900;
-  font-display: swap;
-  src: url(fonts/nunito-latin.woff2) format('woff2');
-  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329,
-    U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
-}
-```
+Use [fonts.css](fonts.css), generated from the `files` in [type.yml](type.yml). Each file holds one alphabet, so each needs its own `unicode-range`. Without the ranges, the file declared last covers all text and the other alphabet falls back to a system font.
 
 ## Scale
 

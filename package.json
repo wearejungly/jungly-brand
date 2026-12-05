@@ -1,18 +1,44 @@
 {
-  "name": "jungly-brand",
-  "private": true,
+  "name": "@wearejungly/brand",
+  "version": "0.1.0",
+  "description": "The Jungly brand: colors, type, logo and plant characters.",
   "license": "SEE LICENSE IN LICENSE",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/wearejungly/jungly-brand.git"
+  },
   "type": "module",
   "engines": {
     "node": ">=26"
   },
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
+    },
+    "./tokens.css": "./foundations/tokens.css",
+    "./fonts.css": "./foundations/type/fonts.css",
+    "./foundations/*": "./foundations/*",
+    "./characters/*": "./characters/*"
+  },
+  "files": [
+    "dist",
+    "foundations",
+    "characters"
+  ],
+  "sideEffects": [
+    "*.css"
+  ],
   "scripts": {
-    "check": "node _tools/check.ts && node _tools/palette.ts --check && node _tools/logo.ts --check && astro build --root book --silent",
+    "check": "node _tools/check.ts && node _tools/generate.ts --check && node _tools/palette.ts --check && node _tools/logo.ts --check && astro build --root book --silent",
     "typecheck": "tsc",
+    "generate": "node _tools/generate.ts",
+    "build": "rm -rf dist && tsc -p lib",
+    "prepack": "npm run build",
     "palette": "node _tools/palette.ts",
-    "book": "node _tools/check.ts && astro build --root book",
-    "book:dev": "cd book && astro dev",
-    "logo": "node _tools/logo.ts"
+    "logo": "node _tools/logo.ts",
+    "book": "node _tools/generate.ts && node _tools/check.ts && astro build --root book",
+    "book:dev": "cd book && astro dev"
   },
   "devDependencies": {
     "@types/fontkit": "^2.0.9",

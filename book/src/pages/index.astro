@@ -1,10 +1,12 @@
 ---
 // The brand book: one page. Data and logic live in ../book.ts; the rules text here is a short summary, and the
 // READMEs next to each part stay the source of truth.
+import '../../../foundations/tokens.css';
+import '../../../foundations/type/fonts.css';
 import ofl from '../../../foundations/type/fonts/OFL.txt?url';
 import Character from '../Character.astro';
 import {
-  ACCESSORIES, C, CANVAS, CONTAINER_PLANT, HUES, LIBRARY, LIGHTS, LINEUP, P, PL, PLANT_LIST, STEPS, T, THEME_VARS, TYPE_SAMPLE, WATERINGS,
+  ACCESSORIES, C, CANVAS, CONTAINER_PLANT, HUES, LIBRARY, LIGHTS, LINEUP, P, PL, PLANT_LIST, STEPS, T, TYPE_SAMPLE, WATERINGS,
   accessoryExample, bullets, logo, chipStyle, faceFor, intro, part, source, typeStyle, type Piece,
 } from '../book.ts';
 const L = P.neutral, D = P.neutral_dark, H = P.hues;
@@ -19,7 +21,6 @@ const media = (k: string) => `${C[k].media.slice(0, 3).join(', ')}${C[k].media.l
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>Jungly brand book</title>
-  <style is:inline set:html={THEME_VARS}></style>
 </head>
 <body>
   <header class="hero" style={`background:${H.jungle.deep};color:${L.paper}`}>
@@ -236,8 +237,6 @@ const media = (k: string) => `${C[k].media.slice(0, 3).join(', ')}${C[k].media.l
    COLOUR paper and night grounds, deep jungle for the brand band, hues only where they mean something
    TYPE Nunito 900 for titles, Nunito 600 for text
    LAYOUT bands that run full width, content up to 1240px, stacking below 600px */
-@font-face { font-family: Nunito; font-weight: 500 900; font-display: swap; src: url('../../../foundations/type/fonts/nunito-cyrillic.woff2') format('woff2'); unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116; }
-@font-face { font-family: Nunito; font-weight: 500 900; font-display: swap; src: url('../../../foundations/type/fonts/nunito-latin.woff2') format('woff2'); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
 :root { color-scheme: light dark; }
 :root[data-theme=light] { color-scheme: light; }
 :root[data-theme=dark] { color-scheme: dark; }
@@ -253,7 +252,7 @@ li { margin: 4px 0; }
 a { color: inherit; }
 .in { max-width: 1240px; margin: 0 auto; }
 .band { padding: clamp(32px, 5vw, 72px) max(5vw, 16px); }
-.alt { background: var(--band); }
+.alt { background: var(--raised); }
 .lede { font-size: 19px; color: var(--muted); }
 nav { position: sticky; top: 0; z-index: 5; background: var(--bg); padding: 8px max(5vw, 16px); border-bottom: 1px solid color-mix(in srgb, var(--edge) 40%, transparent); }
 nav .in { display: flex; gap: 6px; overflow-x: auto; }
@@ -266,7 +265,7 @@ nav a:hover, nav a:focus-visible { background: var(--jungle-soft); color: var(--
 .lineup { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 14px; }
 .lineup .ch { width: 100%; height: auto; }
 .ch { display: block; flex: none; max-width: 100%; height: auto; }
-.part { width: 120px; height: 120px; background: var(--band); border-radius: 22px; }
+.part { width: 120px; height: 120px; background: var(--raised); border-radius: 22px; }
 .t { margin: 0; display: flex; flex-direction: column; gap: 6px; }
 .t figcaption b { display: block; font-weight: 900; }
 .t figcaption span { display: block; font-size: 15px; color: var(--muted); }

@@ -8,7 +8,9 @@ The line above loads the shared Jungly rules. This file holds only what is speci
 
 ## Commands
 
-- `npm run check`: validate data files against `_tools/schemas/`, check the palette image and logo files, and build the brand book
+- `npm run check`: validate data files against `_tools/schemas/`, check that generated files are up to date, and build the brand book
+- `npm run generate`: regenerate `lib/brand.ts`, `foundations/tokens.css` and `foundations/type/fonts.css` from the YAML and SVG files
+- `npm run build`: compile `lib/` into `dist/` for the npm package (runs before `npm pack` and `npm publish`)
 - `npm run typecheck`: check all TypeScript
 - `npm run palette`: redraw `foundations/colors/palette.svg` from `colors.yml`
 - `npm run logo`: redraw `foundations/logo/` from the character parts, palette and font
@@ -25,5 +27,7 @@ The line above loads the shared Jungly rules. This file holds only what is speci
 - Face parts are named by their look. The default table in `characters/faces/faces.yml` maps plant states to them.
 - Drawings carry no text, so they serve every language and both Jungly and Жунгли.
 - Every SVG starts with the copyright header comment.
-- The brand book in `book/` is the one part with a build step (Astro). Logic stays in `book/src/book.ts`, markup in the `.astro` files, and rule text comes from the READMEs.
+- `lib/` is the `@wearejungly/brand` package. The character builder lives there and only there: the brand book, the logo script and apps all draw with it.
+- The brand book in `book/` is built with Astro. Logic stays in `book/src/book.ts`, markup in the `.astro` files, and rule text comes from the READMEs.
+- A change people using the package will notice gets a line in CHANGELOG.md and a version bump in the same PR.
 - The zhungli repos (`Zmoki/zhungli`, `Zmoki/zhungli-stickers`) are the MVP: a source to review, not the standard.

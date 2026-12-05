@@ -5,32 +5,16 @@ import { readFileSync, readdirSync, rmSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import * as fontkit from 'fontkit';
-import { parse } from 'yaml';
-import { colors } from './schemas/colors.ts';
-import { containers } from './schemas/containers.ts';
+import { BRAND, characterLayers } from '../lib/index.ts';
 
 const ROOT = fileURLToPath(new URL('../', import.meta.url));
 const OUT = 'foundations/logo';
-const read = (p: string) => readFileSync(join(ROOT, p), 'utf8');
-const part = (p: string) => read(p).replace(/^[\s\S]*?<\/title>/, '').replace(/<\/svg>\s*$/, '').trim();
-const P = colors.parse(parse(read('foundations/colors/colors.yml')));
-const H = P.hues, L = P.neutral, D = P.neutral_dark;
-const [fx, fy] = containers.parse(parse(read('characters/containers/containers.yml'))).pot.face;
+const H = BRAND.colors.hues, L = BRAND.colors.neutral, D = BRAND.colors.neutral_dark;
 const f = (n: number) => +n.toFixed(2);
 
-// The symbol: the heart plant in a coral pot, smiling, on a coral light tile.
-// The pot's body is its path, the rim its rect. Cheeks sit ±7.4 and 3 below the face point (characters/canvas/).
+// The symbol: the heart plant in a coral pot, smiling, on a coral light tile, drawn by the character builder.
 const HUE = 'coral';
-const pot = part('characters/containers/pot.svg')
-  .replace(/(<path[^>]*?fill=")#[0-9a-f]{6}/, `$1${H[HUE].bright}`)
-  .replace(/(<rect[^>]*?fill=")#[0-9a-f]{6}/, `$1${H[HUE].rim}`);
-const cheek = (x: number) => `<ellipse cx="${f(x)}" cy="${f(fy + 3)}" rx="1.9" ry="1.1" fill="${H.pink.rim}" opacity=".5"/>`;
-const character = [
-  part('characters/plants/heart.svg'),
-  pot,
-  cheek(fx - 7.4) + cheek(fx + 7.4),
-  `<g transform="translate(${fx} ${fy})">${part('characters/faces/eyes/dots.svg')}${part('characters/faces/mouths/smile.svg')}</g>`,
-].join('\n  ');
+const character = characterLayers({ plant: 'heart', potHue: HUE }).replaceAll('\n', '\n  ');
 const onTile = (rx: number) => `<rect width="64" height="64"${rx ? ` rx="${rx}"` : ''} fill="${H[HUE].light}"/>
   <g transform="translate(32 33) scale(.86) translate(-32 -32)">\n  ${character}\n  </g>`;
 const symbolBody = onTile(14);
