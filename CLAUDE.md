@@ -25,7 +25,7 @@ The line above loads the shared Jungly rules. This file holds only what is speci
 - The brand describes plant states (`watering: dry`), never an app's field names. Each app maps its own data.
 - Plant shapes are drawn by hand with the `draw-plant` skill (`.claude/skills/draw-plant/`), not generated.
 - Face parts are named by their look. The default table in `characters/faces/faces.yml` maps plant states to them.
-- Drawings carry no text, so they serve every language and both Jungly and Жунгли.
+- Drawings carry no text, so they serve every language and every market.
 - Every SVG starts with the copyright header comment.
 - `lib/` is the `@wearejungly/brand` package. The character builder lives there and only there: the brand book, the logo script and apps all draw with it.
 - The brand book in `book/` is built with Astro. Logic stays in `book/src/book.ts`, markup in the `.astro` files, and rule text comes from the READMEs.

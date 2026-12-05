@@ -1,10 +1,8 @@
 # Logo
 
-One symbol for both apps, with a wordmark per market: Jungly for the global app, Жунгли for Russia.
+One symbol and one wordmark, Jungly, in every market, Russia included.
 
 ![Jungly logo](lockup-jungly.svg)
-
-![Жунгли logo](lockup-zhungli.svg)
 
 ## Parts
 
@@ -16,16 +14,17 @@ All files are drawn by `npm run logo` from the character parts, the palette and 
 
 | File | Use |
 |---|---|
-| `lockup-jungly.svg`, `lockup-zhungli.svg` | the default, on light backgrounds |
-| `lockup-*-dark.svg` | on dark backgrounds |
+| `lockup-jungly.svg` | the default, on light backgrounds |
+| `lockup-jungly-dark.svg` | on dark backgrounds |
 | `symbol.svg` | where the name is already nearby: avatars, favicons, small spaces |
 | `app-icon.svg` | app stores, which round the corners themselves |
 | `symbol-plain.svg` | the character alone, without its tile |
-| `wordmark-*.svg` | the name alone, where the symbol is already shown |
+| `wordmark-jungly*.svg` | the name alone, where the symbol is already shown |
+| `*-zhungli*.svg` | the old Russian name Жунгли, not for use |
 
 ## Rules
 
-- Use the wordmark for the market: Jungly everywhere except Russia, Жунгли in Russia. Never both side by side.
+- Use the Jungly wordmark in every market.
 - Keep clear space around the logo of at least a quarter of the symbol's height on every side.
 - Smallest sizes: the symbol 24 px, the lockup 32 px tall.
 - Backgrounds: paper, surface, sand and stone in light; night and surface in dark. Not on coral or pink, where the tile disappears, and not on busy photos.
