@@ -1,0 +1,6 @@
+// Synced from jungly-template: change it there.
+{
+  "$schema": "./node_modules/oxlint/configuration_schema.json",
+  "categories": { "correctness": "error" },
+  "ignorePatterns": ["build/**", "dist/**"]
+}

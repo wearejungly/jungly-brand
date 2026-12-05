@@ -7,7 +7,15 @@ import type { z } from 'zod';
 import { entries, type Entry } from './schemas/index.ts';
 
 const DATA = '**/*.{yml,yaml,json,csv,md}';
-const IGNORE = ['node_modules/**', '.git/**', '.github/**', '.claude/**', '**/package.json', '**/package-lock.json', '**/tsconfig.json'];
+const IGNORE = [
+  'node_modules/**',
+  '.git/**',
+  '.github/**',
+  '.claude/**',
+  '**/package.json',
+  '**/package-lock.json',
+  '**/tsconfig.json',
+];
 const FRONTMATTER = /^---\n([\s\S]*?)\n---(\n|$)/;
 
 const problems: string[] = [];
@@ -41,14 +49,21 @@ function checkFile(file: string, text: string, entry: Entry) {
   }
   if (entry.format === 'json') {
     let data: unknown;
-    try { data = JSON.parse(text); } catch (e) { return report(file, undefined, [], (e as Error).message); }
+    try {
+      data = JSON.parse(text);
+    } catch (e) {
+      return report(file, undefined, [], (e as Error).message);
+    }
     const result = entry.schema.safeParse(data);
     if (!result.success) for (const i of result.error.issues) report(file, undefined, i.path, i.message);
     return;
   }
   let rows: { record: unknown; info: { lines: number } }[];
-  try { rows = parseCsv(text, { columns: true, skip_empty_lines: true, info: true }); }
-  catch (e) { return report(file, undefined, [], (e as Error).message); }
+  try {
+    rows = parseCsv(text, { columns: true, skip_empty_lines: true, info: true });
+  } catch (e) {
+    return report(file, undefined, [], (e as Error).message);
+  }
   for (const { record, info } of rows) {
     const result = entry.schema.safeParse(record);
     if (!result.success) for (const i of result.error.issues) report(file, info.lines, i.path, i.message);
