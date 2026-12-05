@@ -8,7 +8,9 @@ import { entries, type Entry } from './schemas/index.ts';
 
 const DATA = '**/*.{yml,yaml,json,csv,md}';
 const IGNORE = [
-  'node_modules/**',
+  '**/node_modules/**',
+  '**/build/**',
+  '**/dist/**',
   '.git/**',
   '.github/**',
   '.claude/**',
