@@ -1,5 +1,6 @@
 // Schema for foundations/type/type.yml. Sizes match 1rem = 17 px, weights stay in the font's 500 to 900 range and
 // agree with the weights map, and the scale runs from largest to smallest.
+import { existsSync } from 'node:fs';
 import { z } from 'zod';
 
 const weight = z.number().int().min(500).max(900);
@@ -8,6 +9,10 @@ export const typeScale = z.object({
   family: z.string().min(1),
   fallback: z.array(z.string().min(1)).min(1),
   weights: z.object({ body: weight, bold: weight, heading: weight }).strict(),
+  files: z.array(z.object({
+    file: z.string().regex(/^[a-z-]+\.woff2$/).refine((f) => existsSync(new URL(`../../foundations/type/fonts/${f}`, import.meta.url)), { message: 'no such file in foundations/type/fonts/' }),
+    range: z.string().regex(/^U\+[0-9A-F]{4}(-[0-9A-F]{4})?(, U\+[0-9A-F]{4}(-[0-9A-F]{4})?)*$/, 'a unicode-range like U+0000-00FF, U+0131'),
+  }).strict()).min(1),
   scale: z.array(z.object({
     name: z.string().regex(/^[a-z]+$/),
     rem: z.number().positive(),
