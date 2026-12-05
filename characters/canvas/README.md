@@ -17,12 +17,12 @@ The accessory has a fixed box in the top right corner, from (48, 1) to (63, 16).
 
 All positions are measured from the face point.
 
-| Part | Position |
-|---|---|
-| Eyes | 4 left and 4 right |
-| Brows | 2 to 2.8 above, over the eyes |
-| Mouth | 3.5 below |
-| Cheeks | 7.4 left and right, 3 below |
+| Part   | Position                      |
+| ------ | ----------------------------- |
+| Eyes   | 4 left and 4 right            |
+| Brows  | 2 to 2.8 above, over the eyes |
+| Mouth  | 3.5 below                     |
+| Cheeks | 7.4 left and right, 3 below   |
 
 ## Layers
 

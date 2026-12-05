@@ -11,25 +11,52 @@ const p = colors.parse(parse(await readFile(SRC, 'utf8')));
 const esc = (s: string) => s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
 const STEPS = ['soft', 'light', 'bright', 'rim', 'deep'] as const;
 // Labels are 15 px, the type scale's smallest size.
-const NAME = 92, COL = 150, GAP = 8, SW = 44, ROW = 78, TOP = 30, PAD = 16, MEANS = 290;
+const NAME = 92,
+  COL = 150,
+  GAP = 8,
+  SW = 44,
+  ROW = 78,
+  TOP = 30,
+  PAD = 16,
+  MEANS = 290;
 const rows: { name: string; means: string; fills: string[]; labels: string[] }[] = [
-  ...Object.entries(p.hues).map(([name, h]) => ({ name, means: h.means, fills: STEPS.map((s) => h[s]), labels: STEPS.map((s) => h[s]) })),
-  { name: 'neutral', means: '', fills: Object.values(p.neutral), labels: Object.entries(p.neutral).map(([k, v]) => `${k} ${v}`) },
+  ...Object.entries(p.hues).map(([name, h]) => ({
+    name,
+    means: h.means,
+    fills: STEPS.map((s) => h[s]),
+    labels: STEPS.map((s) => h[s]),
+  })),
+  {
+    name: 'neutral',
+    means: '',
+    fills: Object.values(p.neutral),
+    labels: Object.entries(p.neutral).map(([k, v]) => `${k} ${v}`),
+  },
 ];
 const meansX = PAD + NAME + 5 * COL + 5 * GAP;
 const widest = Math.max(...rows.map((r) => r.fills.length), Object.keys(p.neutral_dark).length);
 const width = Math.max(meansX + MEANS, PAD + NAME + widest * (COL + GAP)) + PAD;
 // The dark theme sits below, on its own night panel: each hue's dark soft and dark deep, then the dark neutrals.
 const darkRows: { name: string; fills: string[]; labels: string[] }[] = [
-  ...Object.entries(p.hues).map(([name, h]) => ({ name, fills: [h.dark.soft, h.dark.deep], labels: [h.dark.soft, h.dark.deep] })),
-  { name: 'neutral', fills: Object.values(p.neutral_dark), labels: Object.entries(p.neutral_dark).map(([k, v]) => `${k} ${v}`) },
+  ...Object.entries(p.hues).map(([name, h]) => ({
+    name,
+    fills: [h.dark.soft, h.dark.deep],
+    labels: [h.dark.soft, h.dark.deep],
+  })),
+  {
+    name: 'neutral',
+    fills: Object.values(p.neutral_dark),
+    labels: Object.entries(p.neutral_dark).map(([k, v]) => `${k} ${v}`),
+  },
 ];
 const darkTop = PAD + TOP + rows.length * ROW + 10;
 const darkHeight = PAD + TOP + darkRows.length * ROW;
 const height = darkTop + darkHeight + PAD;
 const ink = p.neutral.ink;
 
-let body = [...STEPS, 'means'].map((s, i) => `<text x="${PAD + NAME + i * (COL + GAP)}" y="${PAD + 14}">${s}</text>`).join('');
+let body = [...STEPS, 'means']
+  .map((s, i) => `<text x="${PAD + NAME + i * (COL + GAP)}" y="${PAD + 14}">${s}</text>`)
+  .join('');
 rows.forEach(({ name, means, fills, labels }, r) => {
   const y = PAD + TOP + r * ROW;
   body += `<text x="${PAD}" y="${y + 28}" font-size="17" font-weight="900">${name}</text>`;
@@ -43,7 +70,9 @@ rows.forEach(({ name, means, fills, labels }, r) => {
 
 const dt = p.neutral_dark.text;
 let dark = `<rect y="${darkTop}" width="${width}" height="${darkHeight + PAD}" rx="20" fill="${p.neutral_dark.night}"/>`;
-dark += ['dark soft', 'dark deep'].map((t, i) => `<text x="${PAD + NAME + i * (COL + GAP)}" y="${darkTop + PAD + 14}" fill="${dt}">${t}</text>`).join('');
+dark += ['dark soft', 'dark deep']
+  .map((t, i) => `<text x="${PAD + NAME + i * (COL + GAP)}" y="${darkTop + PAD + 14}" fill="${dt}">${t}</text>`)
+  .join('');
 darkRows.forEach(({ name, fills, labels }, r) => {
   const y = darkTop + PAD + TOP + r * ROW;
   dark += `<text x="${PAD}" y="${y + 28}" font-size="17" font-weight="900" fill="${dt}">${name}</text>`;

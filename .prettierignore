@@ -1,0 +1,5 @@
+package-lock.json
+# Written by _tools/generate.ts; its --check compares them byte for byte.
+lib/brand.ts
+foundations/tokens.css
+foundations/type/fonts.css

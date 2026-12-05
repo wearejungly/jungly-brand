@@ -46,7 +46,10 @@
     "palette": "node _tools/palette.ts",
     "logo": "node _tools/logo.ts",
     "book": "node _tools/generate.ts && node _tools/check.ts && astro build --root book",
-    "book:dev": "cd book && astro dev"
+    "book:dev": "cd book && astro dev",
+    "lint": "oxlint --type-aware --deny-warnings --ignore-path .oxlintignore",
+    "format": "prettier --write .",
+    "format:check": "prettier --check ."
   },
   "devDependencies": {
     "@types/fontkit": "^2.0.9",
@@ -54,6 +57,10 @@
     "astro": "^7.4.14",
     "csv-parse": "^7.0.3",
     "fontkit": "^3.0.0",
+    "oxlint": "1.96.0",
+    "oxlint-tsgolint": "7.0.2009",
+    "prettier": "3.10.2",
+    "prettier-plugin-astro": "1.1.2",
     "typescript": "^7.0.2",
     "yaml": "^2.9.1",
     "zod": "^4.6.7"

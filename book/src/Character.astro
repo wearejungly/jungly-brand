@@ -2,4 +2,5 @@
 // One character, drawn by the package's character builder (lib/character.ts).
 import { character, type CharacterProps } from './book.ts';
 ---
+
 <Fragment set:html={character({ ...(Astro.props as CharacterProps), className: 'ch' })} />

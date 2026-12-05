@@ -3,7 +3,7 @@
 name: release
 on:
   push:
-    tags: ['v*']
+    tags: ["v*"]
 permissions:
   contents: read
   id-token: write

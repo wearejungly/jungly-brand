@@ -17,7 +17,15 @@ export type Colors = {
   neutral_dark: { night: string; surface: string; raised: string; edge: string; muted: string; text: string };
 };
 
-export type TypeStep = { name: string; rem: number; px: number; weight: number; line: number; tracking?: number; use: string };
+export type TypeStep = {
+  name: string;
+  rem: number;
+  px: number;
+  weight: number;
+  line: number;
+  tracking?: number;
+  use: string;
+};
 
 export type TypeScale = {
   family: string;

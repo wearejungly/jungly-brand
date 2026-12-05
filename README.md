@@ -2,11 +2,11 @@
 
 How Jungly looks. Apps, websites, stickers and content build their visuals from this repo.
 
-| Path | What |
-|---|---|
-| `foundations/` | Brand-wide basics: colors, type, logo |
-| `characters/` | The plant characters: a constructor of parts, picked by plant data |
-| `lib/` | The package code: the character builder and the generated brand data |
+| Path           | What                                                                 |
+| -------------- | -------------------------------------------------------------------- |
+| `foundations/` | Brand-wide basics: colors, type, logo                                |
+| `characters/`  | The plant characters: a constructor of parts, picked by plant data   |
+| `lib/`         | The package code: the character builder and the generated brand data |
 
 ## In code
 
@@ -17,11 +17,11 @@ npm install @wearejungly/brand
 ```
 
 ```js
-import '@wearejungly/brand/tokens.css'; // colors and type as CSS variables, light and dark
-import '@wearejungly/brand/fonts.css'; // Nunito
-import { character, colors } from '@wearejungly/brand';
+import "@wearejungly/brand/tokens.css"; // colors and type as CSS variables, light and dark
+import "@wearejungly/brand/fonts.css"; // Nunito
+import { character, colors } from "@wearejungly/brand";
 
-el.innerHTML = character({ plant: 'split', potHue: 'coral', watering: 'dry', size: 96 });
+el.innerHTML = character({ plant: "split", potHue: "coral", watering: "dry", size: 96 });
 ```
 
 - `character()` returns an SVG string. Plant data picks the props: see [characters/](characters/). Its tile follows the theme when the page loads `tokens.css` and stays light elsewhere. `characterLayers()` returns the drawing without the `<svg>` element, to place it inside your own.

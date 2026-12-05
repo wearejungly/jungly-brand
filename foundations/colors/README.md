@@ -12,13 +12,13 @@ In chips, icons and buttons, each hue means one thing. The meanings are in [colo
 
 ## Steps
 
-| Step | Use |
-|---|---|
-| soft | Tiles, chips, backgrounds |
-| light | Veins, highlights |
-| bright | Leaves, pots, fills |
-| rim | Pot rims, darker parts |
-| deep | Text, icons, buttons with white text |
+| Step   | Use                                  |
+| ------ | ------------------------------------ |
+| soft   | Tiles, chips, backgrounds            |
+| light  | Veins, highlights                    |
+| bright | Leaves, pots, fills                  |
+| rim    | Pot rims, darker parts               |
+| deep   | Text, icons, buttons with white text |
 
 Deep text passes AAA (7:1) on its own soft step and on paper. White text on deep passes too. The dark theme has its own soft and deep, below.
 

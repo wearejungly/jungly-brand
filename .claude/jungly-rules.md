@@ -33,6 +33,8 @@ Rules for every repo in the wearejungly org. They live in `.claude/jungly-rules.
 - Write scripts in TypeScript. No new Python scripts. Shell is fine for one-liners.
 - Run TypeScript with Node LTS directly (`node script.ts`), no `tsx` or build step. Use only syntax Node can strip: no `enum`, no `namespace`, no parameter properties (`"erasableSyntaxOnly": true` in `tsconfig.json`).
 - Package manager is npm.
+- Prettier formats every file with the shared `prettier.config.ts`. Run `npm run format` before committing; CI fails on unformatted files. Repos with `.astro` files also install `prettier-plugin-astro`, or Prettier skips them without a warning. Files that must stay as captured (raw snapshots, copies of sources) go in `.prettierignore`.
+- oxlint checks all code, with type-aware rules, using the shared `.oxlintrc.json`. Warnings fail CI too. Turn a rule off for one line with an `// oxlint-disable-next-line <rule> -- <reason>` comment, never for a whole repo. Vendored, minified or generated code goes in `.oxlintignore`.
 - Code that supports the work (schemas, checks, scripts) lives in `_tools/`. Folders without `_` hold the work itself.
 - Keep secrets out of git: `.env` (gitignored) locally, GitHub secrets in CI.
 - Every structured data file (YAML, CSV, JSON, Markdown front matter) has a Zod schema in `_tools/schemas/`, listed in `_tools/schemas/index.ts`. `npm run check` validates them, and CI runs it with `npm run typecheck` on every PR.
@@ -49,7 +51,7 @@ Rules for every repo in the wearejungly org. They live in `.claude/jungly-rules.
 
 ## Markets
 
-- Jungly (global) and Жунгли (Russia only) are separate apps with their own rules, payments and prices. Never assume one setup fits both.
+- Jungly (in Russian, Жунгли) has two builds, global and Russia, each with its own rules, payments and prices. Never assume one setup fits both.
 - Personal data of Russian users stays in Russia (152-ФЗ).
 
 ## Files every repo has
