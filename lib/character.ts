@@ -23,7 +23,7 @@ export type CharacterProps = {
 };
 
 const INK = BRAND.colors.neutral.ink;
-const fail = (what: string, value: unknown): never => { throw new Error(`character: unknown ${what} "${value}"`); };
+const fail = (what: string, value: unknown): never => { throw new Error(`character: unknown ${what} "${String(value)}"`); };
 const esc = (s: string) => s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/"/g, '&quot;');
 
 /** The character's drawing on the 64 × 64 canvas, without the <svg> element or the tile. */
