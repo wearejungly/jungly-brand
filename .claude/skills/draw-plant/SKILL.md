@@ -33,16 +33,16 @@ Write down 2 or 3 features that set it apart from the shapes next to it in the l
 
 **Leaf proportions.** Width as a share of length.
 
-| Leaf | Width | Notes |
-|---|---|---|
-| Oval | 0.38 | |
-| Round | 0.5 | |
-| Heart | 0.46 | two lobes at the base |
-| Arrow | 0.42 | two pointed lobes at the back |
-| Split | 0.5 | cuts from the edge |
-| Strap | 0.13 | long, blunt tip |
-| Sword | 0.15 | long, sharp tip |
-| Fleshy | 0.34 | thick, pointed |
+| Leaf   | Width | Notes                         |
+| ------ | ----- | ----------------------------- |
+| Oval   | 0.38  |                               |
+| Round  | 0.5   |                               |
+| Heart  | 0.46  | two lobes at the base         |
+| Arrow  | 0.42  | two pointed lobes at the back |
+| Split  | 0.5   | cuts from the edge            |
+| Strap  | 0.13  | long, blunt tip               |
+| Sword  | 0.15  | long, sharp tip               |
+| Fleshy | 0.34  | thick, pointed                |
 
 **Pairings that don't work.** Wide leaves standing up in a tight fan read as a blob. Strap or sword leaves in a round tree crown read as sparks.
 

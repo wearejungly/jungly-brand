@@ -2,13 +2,13 @@
 
 The growing medium picks the container. Five containers cover every medium, and each sets the soil and face points on the [canvas](../canvas/).
 
-| | Container | Media | Soil | Face | Plant scale |
-|---|---|---|---|---|---|
-| <img src="pot.svg" width="96" alt=""> | Pot | Soil and every loose mix | (32, 44) | (32, 51) | 1 |
-| <img src="jar.svg" width="96" alt=""> | Jar | Water | (32, 30) | (32, 47) | 0.67 |
-| <img src="mount.svg" width="96" alt=""> | Mount | Mount | (32, 31) | (32, 44) | 0.7 |
-| <img src="terrarium.svg" width="96" alt=""> | Terrarium | Closed terrarium | (32, 53) | (32, 37) | 0.65 |
-| <img src="aquarium.svg" width="96" alt=""> | Aquarium | Aquarium | (32, 54) | (32, 45) | 1 |
+|                                             | Container | Media                    | Soil     | Face     | Plant scale |
+| ------------------------------------------- | --------- | ------------------------ | -------- | -------- | ----------- |
+| <img src="pot.svg" width="96" alt="">       | Pot       | Soil and every loose mix | (32, 44) | (32, 51) | 1           |
+| <img src="jar.svg" width="96" alt="">       | Jar       | Water                    | (32, 30) | (32, 47) | 0.67        |
+| <img src="mount.svg" width="96" alt="">     | Mount     | Mount                    | (32, 31) | (32, 44) | 0.7         |
+| <img src="terrarium.svg" width="96" alt=""> | Terrarium | Closed terrarium         | (32, 53) | (32, 37) | 0.65        |
+| <img src="aquarium.svg" width="96" alt="">  | Aquarium  | Aquarium                 | (32, 54) | (32, 45) | 1           |
 
 Points, scales and the full list of media are in [containers.yml](containers.yml).
 
@@ -33,11 +33,11 @@ Only the pot takes a pot color.
 
 The tile behind the character is the soft step of one hue, or its dark soft in the dark theme.
 
-| Container | Tile |
-|---|---|
-| Pot | The pot color's soft step |
-| Jar, terrarium, aquarium | Sky soft |
-| Mount | Earth soft |
+| Container                | Tile                      |
+| ------------------------ | ------------------------- |
+| Pot                      | The pot color's soft step |
+| Jar, terrarium, aquarium | Sky soft                  |
+| Mount                    | Earth soft                |
 
 The tile hue is also in [containers.yml](containers.yml).
 

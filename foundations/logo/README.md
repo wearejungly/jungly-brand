@@ -14,14 +14,14 @@ One symbol for both apps, with a wordmark per market: Jungly for the global app,
 
 All files are drawn by `npm run logo` from the character parts, the palette and the font files. Don't edit them by hand.
 
-| File | Use |
-|---|---|
-| `lockup-jungly.svg`, `lockup-jungly-ru.svg` | the default, on light backgrounds |
-| `lockup-*-dark.svg` | on dark backgrounds |
-| `symbol.svg` | where the name is already nearby: avatars, favicons, small spaces |
-| `app-icon.svg` | app stores, which round the corners themselves |
-| `symbol-plain.svg` | the character alone, without its tile |
-| `wordmark-*.svg` | the name alone, where the symbol is already shown |
+| File                                        | Use                                                               |
+| ------------------------------------------- | ----------------------------------------------------------------- |
+| `lockup-jungly.svg`, `lockup-jungly-ru.svg` | the default, on light backgrounds                                 |
+| `lockup-*-dark.svg`                         | on dark backgrounds                                               |
+| `symbol.svg`                                | where the name is already nearby: avatars, favicons, small spaces |
+| `app-icon.svg`                              | app stores, which round the corners themselves                    |
+| `symbol-plain.svg`                          | the character alone, without its tile                             |
+| `wordmark-*.svg`                            | the name alone, where the symbol is already shown                 |
 
 ## Rules
 

@@ -12,7 +12,10 @@ declare const __REPO__: string;
 const ROOT = __REPO__;
 export const read = (p: string) => readFileSync(join(ROOT, p), 'utf8');
 // The inside of an SVG part, without its header, <svg> and <title>.
-export const part = (p: string) => read(p).replace(/^[\s\S]*?<\/title>/, '').replace(/<\/svg>\s*$/, '');
+export const part = (p: string) =>
+  read(p)
+    .replace(/^[\s\S]*?<\/title>/, '')
+    .replace(/<\/svg>\s*$/, '');
 
 export const P = BRAND.colors;
 export const C = BRAND.containers;
@@ -20,7 +23,9 @@ export const F = BRAND.faces;
 export const T = BRAND.type;
 export const PL = BRAND.plants;
 export const ACCESSORIES = Object.keys(BRAND.accessories) as NonNullable<CharacterProps['accessory']>[];
-export const CANVAS = read('characters/canvas/canvas.svg').replace(/^<!--[\s\S]*?-->\s*/, '').replace(/width="\d+" height="\d+"/, 'class="canvas"');
+export const CANVAS = read('characters/canvas/canvas.svg')
+  .replace(/^<!--[\s\S]*?-->\s*/, '')
+  .replace(/width="\d+" height="\d+"/, 'class="canvas"');
 
 export const HUES = Object.keys(P.hues) as Hue[];
 export const STEPS = ['soft', 'light', 'bright', 'rim', 'deep'] as const;
@@ -29,7 +34,12 @@ export type Theme = 'theme' | 'light' | 'dark';
 // A chip's colors: follow the page theme, or stay fixed inside a light or dark mockup.
 export function chipStyle(h: Hue, mode: Theme = 'theme') {
   const x = P.hues[h];
-  const [bg, fg] = mode === 'theme' ? [`var(--${h}-soft)`, `var(--${h}-deep)`] : mode === 'light' ? [x.soft, x.deep] : [x.dark.soft, x.dark.deep];
+  const [bg, fg] =
+    mode === 'theme'
+      ? [`var(--${h}-soft)`, `var(--${h}-deep)`]
+      : mode === 'light'
+        ? [x.soft, x.deep]
+        : [x.dark.soft, x.dark.deep];
   return `background:${bg};color:${fg}`;
 }
 
@@ -43,15 +53,28 @@ export const LINEUP: CharacterProps[] = [
   { plant: 'heart', container: 'aquarium' },
 ];
 export const CONTAINER_PLANT: Record<string, string> = { mount: 'succulent', terrarium: 'prayer' };
-export const LIGHTS = [['fine', 'Light fine'], ['low', 'Too little light'], ['high', 'Too much light']] as const;
-export const WATERINGS = [['fine', 'Watering fine'], ['dry', 'Dry'], ['watered', 'Just watered']] as const;
-export const faceFor = (light: string, watering: string) => F.default.find((r) => r.light === light && r.watering === watering)!;
+export const LIGHTS = [
+  ['fine', 'Light fine'],
+  ['low', 'Too little light'],
+  ['high', 'Too much light'],
+] as const;
+export const WATERINGS = [
+  ['fine', 'Watering fine'],
+  ['dry', 'Dry'],
+  ['watered', 'Just watered'],
+] as const;
+export const faceFor = (light: string, watering: string) =>
+  F.default.find((r) => r.light === light && r.watering === watering)!;
 
 // The plant library on varied pots, never a pot hue that matches the plant's main color.
 const POTS: Hue[] = ['coral', 'sky', 'sun', 'lilac', 'pink'];
 export const LIBRARY = Object.entries(PL).map(([name, v], i) => {
   const pot = POTS[i % POTS.length];
-  return { name: name as CharacterProps['plant'], look: v.look, potHue: name === 'coleus' && pot === 'pink' ? 'sky' as Hue : pot };
+  return {
+    name: name as CharacterProps['plant'],
+    look: v.look,
+    potHue: name === 'coleus' && pot === 'pink' ? ('sky' as Hue) : pot,
+  };
 });
 
 // Each accessory example on a plant whose face fits the moment.
@@ -60,7 +83,11 @@ const ACCESSORY_PLANT: Record<string, CharacterProps> = {
   question: { plant: 'leafy', potHue: 'sky' },
   hearts: { plant: 'heart', potHue: 'pink', watering: 'watered' },
 };
-export const accessoryExample = (a: NonNullable<CharacterProps['accessory']>): CharacterProps => ({ ...(ACCESSORY_PLANT[a] ?? { plant: 'leafy', potHue: 'sun' }), accessory: a, size: 140 });
+export const accessoryExample = (a: NonNullable<CharacterProps['accessory']>): CharacterProps => ({
+  ...(ACCESSORY_PLANT[a] ?? { plant: 'leafy', potHue: 'sun' }),
+  accessory: a,
+  size: 140,
+});
 
 export const TYPE_SAMPLE: Record<string, string> = {
   display: 'Монстера дома',
@@ -84,20 +111,33 @@ export const PLANT_LIST: [CharacterProps, string, string, Hue, string][] = [
 // A piece of text, bold or not. Links keep their words, code keeps its text.
 export type Piece = { bold: boolean; text: string };
 const pieces = (md: string): Piece[] =>
-  md.replace(/\[([^\]]+)\]\([^)]+\)/g, '$1').replace(/`([^`]+)`/g, '$1').split('**').map((text, i) => ({ bold: i % 2 === 1, text })).filter((p) => p.text);
+  md
+    .replace(/\[([^\]]+)\]\([^)]+\)/g, '$1')
+    .replace(/`([^`]+)`/g, '$1')
+    .split('**')
+    .map((text, i) => ({ bold: i % 2 === 1, text }))
+    .filter((p) => p.text);
 const sectionOf = (file: string, heading: string) => {
-  const md = read(file), at = md.indexOf(`\n## ${heading}\n`);
+  const md = read(file),
+    at = md.indexOf(`\n## ${heading}\n`);
   if (at < 0) throw new Error(`${file} has no "## ${heading}" section`);
   const rest = md.slice(at + heading.length + 5);
   return rest.slice(0, rest.search(/\n## |$/));
 };
 // The bullets under one or more "## heading" sections of a README.
 export const bullets = (file: string, ...headings: string[]) =>
-  headings.flatMap((h) => sectionOf(file, h).split('\n').filter((l) => l.startsWith('- ')).map((l) => pieces(l.slice(2))));
+  headings.flatMap((h) =>
+    sectionOf(file, h)
+      .split('\n')
+      .filter((l) => l.startsWith('- '))
+      .map((l) => pieces(l.slice(2))),
+  );
 // The first paragraph after a README's title.
 export const intro = (file: string) => pieces(read(file).split('\n\n')[1].trim());
 export const source = (file: string) => `https://github.com/wearejungly/jungly-brand/blob/main/${file}`;
 
 // A logo file from foundations/logo/, inline, without its comments and fixed size.
 export const logo = (file: string) =>
-  read(`foundations/logo/${file}.svg`).replace(/<!--[\s\S]*?-->\s*/g, '').replace(/ width="[\d.]+" height="[\d.]+"/, '');
+  read(`foundations/logo/${file}.svg`)
+    .replace(/<!--[\s\S]*?-->\s*/g, '')
+    .replace(/ width="[\d.]+" height="[\d.]+"/, '');

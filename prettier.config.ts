@@ -14,5 +14,7 @@ const installed = (pkg: string) => {
 export default {
   printWidth: 120,
   singleQuote: true,
+  // YAML and Markdown front matter keep double quotes, as the data files and the yaml package write them.
+  overrides: [{ files: '*.{yml,yaml,md}', options: { singleQuote: false } }],
   plugins: installed('prettier-plugin-astro') ? ['prettier-plugin-astro'] : [],
 } satisfies Config;

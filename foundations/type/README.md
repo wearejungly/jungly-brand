@@ -16,14 +16,14 @@ Use [fonts.css](fonts.css), generated from the `files` in [type.yml](type.yml). 
 
 ## Scale
 
-| Step | Size | Weight | Line height | Use |
-|---|---|---|---|---|
-| display | 2rem (34 px) | 900 | 1.1 | One big title per screen |
-| title | 1.412rem (24 px) | 900 | 1.2 | Screen and card titles |
-| heading | 1.176rem (20 px) | 900 | 1.25 | Section headings |
-| body | 1rem (17 px) | 600 | 1.5 | Running text |
-| label | 0.941rem (16 px) | 800 | 1.3 | Buttons, chips, tabs |
-| small | 0.882rem (15 px) | 600 | 1.45 | Secondary text, the smallest size |
+| Step    | Size             | Weight | Line height | Use                               |
+| ------- | ---------------- | ------ | ----------- | --------------------------------- |
+| display | 2rem (34 px)     | 900    | 1.1         | One big title per screen          |
+| title   | 1.412rem (24 px) | 900    | 1.2         | Screen and card titles            |
+| heading | 1.176rem (20 px) | 900    | 1.25        | Section headings                  |
+| body    | 1rem (17 px)     | 600    | 1.5         | Running text                      |
+| label   | 0.941rem (16 px) | 800    | 1.3         | Buttons, chips, tabs              |
+| small   | 0.882rem (15 px) | 600    | 1.45        | Secondary text, the smallest size |
 
 Sizes are in rem, so all text follows the reader's text size setting. 1rem is 17 px by default, the iOS body size. The scale is also in [type.yml](type.yml).
 

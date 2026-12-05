@@ -3,80 +3,80 @@
 hues:
   jungle:
     means: Brand color, healthy plants, leaves
-    soft: '#d6eee0'
-    light: '#94dcb3'
-    bright: '#2fae6a'
-    rim: '#16804b'
-    deep: '#0f4d3a'
-    dark: { soft: '#193827', deep: '#94dcb3' }
+    soft: "#d6eee0"
+    light: "#94dcb3"
+    bright: "#2fae6a"
+    rim: "#16804b"
+    deep: "#0f4d3a"
+    dark: { soft: "#193827", deep: "#94dcb3" }
   sky:
     means: Water, watering
-    soft: '#dcedfb'
-    light: '#a9d4f6'
-    bright: '#5fb3f0'
-    rim: '#3f95d4'
-    deep: '#0f4a7a'
-    dark: { soft: '#223942', deep: '#a9d4f6' }
+    soft: "#dcedfb"
+    light: "#a9d4f6"
+    bright: "#5fb3f0"
+    rim: "#3f95d4"
+    deep: "#0f4a7a"
+    dark: { soft: "#223942", deep: "#a9d4f6" }
   coral:
     means: Dry, needs care
-    soft: '#ffe3d6'
-    light: '#ffb39f'
-    bright: '#ff6b4a'
-    rim: '#e04f30'
-    deep: '#8a2410'
-    dark: { soft: '#422a20', deep: '#ffb39f' }
+    soft: "#ffe3d6"
+    light: "#ffb39f"
+    bright: "#ff6b4a"
+    rim: "#e04f30"
+    deep: "#8a2410"
+    dark: { soft: "#422a20", deep: "#ffb39f" }
   sun:
     means: Too much light or heat
-    soft: '#fff0c6'
-    light: '#ffdc85'
-    bright: '#ffc23c'
-    rim: '#e8a614'
-    deep: '#6b4a00'
-    dark: { soft: '#423c1e', deep: '#ffdc85' }
+    soft: "#fff0c6"
+    light: "#ffdc85"
+    bright: "#ffc23c"
+    rim: "#e8a614"
+    deep: "#6b4a00"
+    dark: { soft: "#423c1e", deep: "#ffdc85" }
   lilac:
     means: Too little light
-    soft: '#ebe4ff'
-    light: '#d2c4ff'
-    bright: '#b59cff'
-    rim: '#957cf0'
-    deep: '#4a2fa8'
-    dark: { soft: '#333445', deep: '#d2c4ff' }
+    soft: "#ebe4ff"
+    light: "#d2c4ff"
+    bright: "#b59cff"
+    rim: "#957cf0"
+    deep: "#4a2fa8"
+    dark: { soft: "#333445", deep: "#d2c4ff" }
   pink:
     means: Flowers, cheeks
-    soft: '#ffe0ec'
-    light: '#ffbfd6'
-    bright: '#ff8fb8'
-    rim: '#e86e9c'
-    deep: '#8c1a4f'
-    dark: { soft: '#423136', deep: '#ffbfd6' }
+    soft: "#ffe0ec"
+    light: "#ffbfd6"
+    bright: "#ff8fb8"
+    rim: "#e86e9c"
+    deep: "#8c1a4f"
+    dark: { soft: "#423136", deep: "#ffbfd6" }
   earth:
     means: Soil, wood, growing media
-    soft: '#f5ddc6'
-    light: '#d9b48c'
-    bright: '#b07a4f'
-    rim: '#8a5a3c'
-    deep: '#5a3418'
-    dark: { soft: '#322d21', deep: '#dfbf9d' }
+    soft: "#f5ddc6"
+    light: "#d9b48c"
+    bright: "#b07a4f"
+    rim: "#8a5a3c"
+    deep: "#5a3418"
+    dark: { soft: "#322d21", deep: "#dfbf9d" }
   red:
     means: Danger only
-    soft: '#ffd9dc'
-    light: '#ffa8ae'
-    bright: '#f2545b'
-    rim: '#cf3a42'
-    deep: '#7a1520'
-    dark: { soft: '#402624', deep: '#ffa8ae' }
+    soft: "#ffd9dc"
+    light: "#ffa8ae"
+    bright: "#f2545b"
+    rim: "#cf3a42"
+    deep: "#7a1520"
+    dark: { soft: "#402624", deep: "#ffa8ae" }
 neutral:
-  paper: '#fbf6ec'
-  surface: '#ffffff'
-  sand: '#f1e8d6'
-  stone: '#dccfb8'
-  edge: '#7d7466'
-  muted: '#4f4b43'
-  ink: '#1d2a22'
+  paper: "#fbf6ec"
+  surface: "#ffffff"
+  sand: "#f1e8d6"
+  stone: "#dccfb8"
+  edge: "#7d7466"
+  muted: "#4f4b43"
+  ink: "#1d2a22"
 neutral_dark:
-  night: '#131a16'
-  surface: '#212723'
-  raised: '#2d322e'
-  edge: '#747670'
-  muted: '#c6c1b7'
-  text: '#f3eee4'
+  night: "#131a16"
+  surface: "#212723"
+  raised: "#2d322e"
+  edge: "#747670"
+  muted: "#c6c1b7"
+  text: "#f3eee4"

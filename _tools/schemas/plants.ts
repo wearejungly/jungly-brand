@@ -4,10 +4,12 @@ import { z } from 'zod';
 
 const DIR = new URL('../../characters/plants/', import.meta.url);
 
-export const plants = z.record(z.string().regex(/^[a-z]+(-[a-z]+)*$/), z.object({ look: z.string().min(1) }).strict())
+export const plants = z
+  .record(z.string().regex(/^[a-z]+(-[a-z]+)*$/), z.object({ look: z.string().min(1) }).strict())
   .superRefine((all, ctx) => {
     for (const name of Object.keys(all)) {
-      if (!existsSync(new URL(`${name}.svg`, DIR))) ctx.addIssue({ code: 'custom', path: [name], message: `missing characters/plants/${name}.svg` });
+      if (!existsSync(new URL(`${name}.svg`, DIR)))
+        ctx.addIssue({ code: 'custom', path: [name], message: `missing characters/plants/${name}.svg` });
     }
     for (const file of readdirSync(DIR).filter((f) => f.endsWith('.svg'))) {
       const name = file.slice(0, -4);
