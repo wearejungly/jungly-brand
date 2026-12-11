@@ -277,10 +277,7 @@ const media = (k: string) => `${C[k].media.slice(0, 3).join(', ')}${C[k].media.l
       <section class="band alt" id="colors">
         <div class="in">
           <h2>Colors</h2>
-          <p class="lede">
-            Warm paper, dark green ink, a deep jungle green for the brand, and bright hues that each mean one thing in
-            chips, icons and buttons. Every text color passes WCAG AAA, and a check fails the build if one doesn't.
-          </p>
+          <p class="lede">{intro(COLORS_MD).map((p: Piece) => (p.bold ? <b>{p.text}</b> : p.text))}</p>
           <div class="chips big">
             <span class="chip" style={chipStyle('sky')}>
               Watered
@@ -519,7 +516,7 @@ const media = (k: string) => `${C[k].media.slice(0, 3).join(', ')}${C[k].media.l
                 </div>
                 <figcaption>
                   <b>Sticker</b>
-                  <span>No tile, so the ink outline carries the character on any chat.</span>
+                  <span>No tile, so on a light chat the ink outline carries the character.</span>
                 </figcaption>
               </figure>
               <figure class="use">

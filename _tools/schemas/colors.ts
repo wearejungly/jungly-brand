@@ -33,8 +33,7 @@ export const colors = z
     for (const k of ['paper', 'surface', 'sand', 'stone'] as const)
       need(p.neutral.ink, p.neutral[k], AAA, ['neutral', 'ink'], `ink on ${k}`);
     need(p.neutral.edge, p.neutral.paper, 3, ['neutral', 'edge'], 'edge on paper');
-    // Muted is never used on stone, so it is checked only where it may appear.
-    for (const k of ['paper', 'surface', 'sand'] as const)
+    for (const k of ['paper', 'surface', 'sand', 'stone'] as const)
       need(p.neutral.muted, p.neutral[k], AAA, ['neutral', 'muted'], `muted on ${k}`);
     const d = p.neutral_dark;
     for (const k of ['night', 'surface', 'raised'] as const) {

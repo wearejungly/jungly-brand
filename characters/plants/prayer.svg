@@ -1,8 +1,8 @@
 <!-- Jungly · Copyright (c) 2026 Zarema Khalilova. Use unchanged to refer to Jungly; all other rights reserved. See LICENSE. -->
 <svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 64 64" role="img">
   <title>Plant shape, prayer</title>
-  <ellipse fill="#16804b" stroke="#1d2a22" stroke-width=".8" stroke-linejoin="round" cx="32" cy="22" rx="7" ry="13" transform="rotate(-38 32 44)"/><ellipse fill="#16804b" stroke="#1d2a22" stroke-width=".8" stroke-linejoin="round" cx="32" cy="22" rx="7" ry="13" transform="rotate(38 32 44)"/>
-  <ellipse fill="#2fae6a" stroke="#1d2a22" stroke-width=".8" stroke-linejoin="round" cx="32" cy="18" rx="8" ry="15"/>
+  <ellipse fill="#16804b" stroke="#2a2118" stroke-width=".8" stroke-linejoin="round" cx="32" cy="22" rx="7" ry="13" transform="rotate(-38 32 44)"/><ellipse fill="#16804b" stroke="#2a2118" stroke-width=".8" stroke-linejoin="round" cx="32" cy="22" rx="7" ry="13" transform="rotate(38 32 44)"/>
+  <ellipse fill="#2fae6a" stroke="#2a2118" stroke-width=".8" stroke-linejoin="round" cx="32" cy="18" rx="8" ry="15"/>
   <path fill="none" stroke="#94dcb3" stroke-width="1.2" stroke-linecap="round" d="M32 4v28M32 10l-5 3M32 10l5 3M32 17l-6 3M32 17l6 3M32 24l-5 3M32 24l5 3"/>
   <path fill="none" stroke="#94dcb3" stroke-width="1.2" stroke-linecap="round" transform="rotate(-38 32 44)" d="M32 11v22"/><path fill="none" stroke="#94dcb3" stroke-width="1.2" stroke-linecap="round" transform="rotate(38 32 44)" d="M32 11v22"/>
 </svg>

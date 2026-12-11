@@ -3,7 +3,7 @@
   <title>Aquarium with water and a layer of soil, open at the top</title>
   <path d="M3 33h58v21H3z" fill="#5fb3f0" fill-opacity=".55"/>
   <path d="M3 54h58v3.5a3.5 3.5 0 0 1-3.5 3.5h-51A3.5 3.5 0 0 1 3 57.5z" fill="#d9b48c"/>
-  <path d="M3 54h58" stroke="#1d2a22" stroke-width=".8" stroke-linecap="round"/>
+  <path d="M3 54h58" stroke="#2a2118" stroke-width=".8" stroke-linecap="round"/>
   <path d="M3 28h58v29.5a3.5 3.5 0 0 1-3.5 3.5h-51A3.5 3.5 0 0 1 3 57.5z" fill="#dcedfb" fill-opacity=".3"/>
-  <path d="M3 28v29.5a3.5 3.5 0 0 0 3.5 3.5h51a3.5 3.5 0 0 0 3.5-3.5V28" fill="none" stroke="#1d2a22" stroke-width=".8" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M3 28v29.5a3.5 3.5 0 0 0 3.5 3.5h51a3.5 3.5 0 0 0 3.5-3.5V28" fill="none" stroke="#2a2118" stroke-width=".8" stroke-linejoin="round" stroke-linecap="round"/>
 </svg>

@@ -3,35 +3,35 @@
   <title>The 64 × 64 character grid with the plant and container zones, the soil and face points, and the accessory box</title>
   <rect x="0" y="0" width="64" height="44" fill="#2fae6a" opacity=".1"/>
   <rect x="0" y="44" width="64" height="20" fill="#ff6b4a" opacity=".1"/>
-  <g stroke="#1d2a22" stroke-opacity=".14" stroke-width=".15">
+  <g stroke="#2a2118" stroke-opacity=".14" stroke-width=".15">
     <path d="M8 0V64M16 0V64M24 0V64M40 0V64M48 0V64M56 0V64M0 8H64M0 16H64M0 24H64M0 40H64M0 48H64M0 56H64"/>
   </g>
-  <path d="M0 0H64V64H0zM32 0V64M0 32H64" fill="none" stroke="#1d2a22" stroke-opacity=".28" stroke-width=".3"/>
-  <path d="M0 44H64" stroke="#1d2a22" stroke-width=".3" stroke-dasharray="1 1"/>
+  <path d="M0 0H64V64H0zM32 0V64M0 32H64" fill="none" stroke="#2a2118" stroke-opacity=".28" stroke-width=".3"/>
+  <path d="M0 44H64" stroke="#2a2118" stroke-width=".3" stroke-dasharray="1 1"/>
   <rect x="48" y="1" width="15" height="15" rx="2" fill="#5fb3f0" fill-opacity=".2" stroke="#3f95d4" stroke-width=".3" stroke-dasharray="1 .8"/>
   <g stroke-linecap="round" stroke-linejoin="round">
-    <path d="M30 44c-1-8-3-12-6-15M34 44c2-6 5-9 9-11" fill="none" stroke="#1d2a22" stroke-width="3.6"/>
+    <path d="M30 44c-1-8-3-12-6-15M34 44c2-6 5-9 9-11" fill="none" stroke="#2a2118" stroke-width="3.6"/>
     <path d="M30 44c-1-8-3-12-6-15M34 44c2-6 5-9 9-11" fill="none" stroke="#16804b" stroke-width="2"/>
-    <path d="M24 4c11 0 18 8 17 17-1 8-8 12-15 12-9 0-16-6-16-15C10 10 16 4 24 4z" fill="#2fae6a" stroke="#1d2a22" stroke-width=".8"/>
-    <path d="M45 22c7 0 11 5 10 11-1 5-5 8-10 8-6 0-10-4-10-10 0-5 4-9 10-9z" fill="#16804b" stroke="#1d2a22" stroke-width=".8"/>
-    <path d="M12 14l7 3M11 22l8 0M15 29l6-4M37 10l-6 5M40 19l-7 1M43 26l4 2M54 29l-5 1M51 37l-4-3" fill="none" stroke="#1d2a22" stroke-width=".8"/>
-    <path d="M18.5 44h27l-2.6 14.2a2.6 2.6 0 0 1-2.6 2.1H23.7a2.6 2.6 0 0 1-2.6-2.1z" fill="#ff6b4a" stroke="#1d2a22" stroke-width=".8"/>
-    <rect x="16" y="40.5" width="32" height="6" rx="3" fill="#e04f30" stroke="#1d2a22" stroke-width=".8"/>
+    <path d="M24 4c11 0 18 8 17 17-1 8-8 12-15 12-9 0-16-6-16-15C10 10 16 4 24 4z" fill="#2fae6a" stroke="#2a2118" stroke-width=".8"/>
+    <path d="M45 22c7 0 11 5 10 11-1 5-5 8-10 8-6 0-10-4-10-10 0-5 4-9 10-9z" fill="#16804b" stroke="#2a2118" stroke-width=".8"/>
+    <path d="M12 14l7 3M11 22l8 0M15 29l6-4M37 10l-6 5M40 19l-7 1M43 26l4 2M54 29l-5 1M51 37l-4-3" fill="none" stroke="#2a2118" stroke-width=".8"/>
+    <path d="M18.5 44h27l-2.6 14.2a2.6 2.6 0 0 1-2.6 2.1H23.7a2.6 2.6 0 0 1-2.6-2.1z" fill="#ff6b4a" stroke="#2a2118" stroke-width=".8"/>
+    <rect x="16" y="40.5" width="32" height="6" rx="3" fill="#e04f30" stroke="#2a2118" stroke-width=".8"/>
     <ellipse cx="24.6" cy="53" rx="1.9" ry="1.1" fill="#e86e9c" opacity=".5"/>
     <ellipse cx="39.4" cy="53" rx="1.9" ry="1.1" fill="#e86e9c" opacity=".5"/>
-    <circle cx="28" cy="50" r="1.5" fill="#1d2a22"/>
-    <circle cx="36" cy="50" r="1.5" fill="#1d2a22"/>
-    <path d="M29.4 53.2q2.6 2.4 5.2 0" fill="none" stroke="#1d2a22" stroke-width="1.6"/>
+    <circle cx="28" cy="50" r="1.5" fill="#2a2118"/>
+    <circle cx="36" cy="50" r="1.5" fill="#2a2118"/>
+    <path d="M29.4 53.2q2.6 2.4 5.2 0" fill="none" stroke="#2a2118" stroke-width="1.6"/>
   </g>
-  <circle cx="32" cy="44" r=".9" fill="#1d2a22" stroke="#fbf6ec" stroke-width=".5" paint-order="stroke"/>
-  <circle cx="32" cy="50" r="1.1" fill="none" stroke="#fbf6ec" stroke-width="1"/><circle cx="32" cy="50" r="1.1" fill="none" stroke="#1d2a22" stroke-width=".5"/>
+  <circle cx="32" cy="44" r=".9" fill="#2a2118" stroke="#fff4e2" stroke-width=".5" paint-order="stroke"/>
+  <circle cx="32" cy="50" r="1.1" fill="none" stroke="#fff4e2" stroke-width="1"/><circle cx="32" cy="50" r="1.1" fill="none" stroke="#2a2118" stroke-width=".5"/>
 
-  <g fill="#1d2a22">
+  <g fill="#2a2118">
     <rect x="0" y="67" width="3" height="3" rx=".6" fill="#2fae6a" opacity=".35"/><text x="4.4" y="69.4">plant zone</text>
     <rect x="33" y="67" width="3" height="3" rx=".6" fill="#ff6b4a" opacity=".35"/><text x="37.4" y="69.4">container zone</text>
-    <path d="M0 73.5H3" stroke="#1d2a22" stroke-width=".3" stroke-dasharray="1 1"/><text x="4.4" y="74.4">soil line</text>
+    <path d="M0 73.5H3" stroke="#2a2118" stroke-width=".3" stroke-dasharray="1 1"/><text x="4.4" y="74.4">soil line</text>
     <rect x="33" y="72" width="3" height="3" rx=".6" fill="#5fb3f0" fill-opacity=".2" stroke="#3f95d4" stroke-width=".3" stroke-dasharray="1 .8"/><text x="37.4" y="74.4">accessory box</text>
-    <circle cx="1.5" cy="78.5" r=".9" fill="#1d2a22"/><text x="4.4" y="79.4">soil point (32, 44)</text>
-    <circle cx="34.5" cy="78.5" r="1.1" fill="none" stroke="#1d2a22" stroke-width=".5"/><text x="37.4" y="79.4">face point (32, 50)</text>
+    <circle cx="1.5" cy="78.5" r=".9" fill="#2a2118"/><text x="4.4" y="79.4">soil point (32, 44)</text>
+    <circle cx="34.5" cy="78.5" r="1.1" fill="none" stroke="#2a2118" stroke-width=".5"/><text x="37.4" y="79.4">face point (32, 50)</text>
   </g>
 </svg>

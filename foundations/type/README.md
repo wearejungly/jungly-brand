@@ -33,6 +33,6 @@ Sizes are in rem, so all text follows the reader's text size setting. 1rem is 17
 - Keep lines of running text to about 70 characters.
 - Display gets letter spacing of -0.01em (`tracking` in type.yml). Other steps keep the font's own spacing.
 - No text in all caps.
-- Secondary text uses the muted color from the [palette](../colors/). It passes AAA on every surface except stone, so on stone use ink.
+- Secondary text uses the muted color from the [palette](../colors/). It passes AAA on every surface.
 - A number and its unit stay on one line, joined by a no-break space (3 cm, 20 °C).
 - Russian and English use the same scale.
