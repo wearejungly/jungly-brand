@@ -1,6 +1,6 @@
 # Colors
 
-Warm paper, dark green ink, a deep jungle green for the brand, and bright hues that each mean one thing.
+Warm cream paper, dark brown ink, a deep jungle green for the brand, and bright hues that each mean one thing.
 
 ![The Jungly palette](palette.svg)
 
@@ -32,7 +32,7 @@ Deep text passes AAA (7:1) on its own soft step and on paper. White text on deep
 
 ## Dark theme
 
-The dark theme keeps every hue and swaps only what sits behind and on top of text.
+The dark theme keeps every hue and swaps only what sits behind and on top of text. Its ground is plum, not black.
 
 - **Night** is the page, **surface** and **raised** are cards and sheets on it.
 - **Text** is for text and icons, **muted** for secondary text, **edge** for control borders (3:1 or more on night). Text and muted pass AAA on night, surface and raised.

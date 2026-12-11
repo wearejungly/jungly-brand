@@ -8,7 +8,7 @@ hues:
     bright: "#2fae6a"
     rim: "#16804b"
     deep: "#0f4d3a"
-    dark: { soft: "#193827", deep: "#94dcb3" }
+    dark: { soft: "#1b412d", deep: "#94dcb3" }
   sky:
     means: Water, watering
     soft: "#dcedfb"
@@ -16,7 +16,7 @@ hues:
     bright: "#5fb3f0"
     rim: "#3f95d4"
     deep: "#0f4a7a"
-    dark: { soft: "#223942", deep: "#a9d4f6" }
+    dark: { soft: "#22344a", deep: "#a9d4f6" }
   coral:
     means: Dry, needs care
     soft: "#ffe3d6"
@@ -24,7 +24,7 @@ hues:
     bright: "#ff6b4a"
     rim: "#e04f30"
     deep: "#8a2410"
-    dark: { soft: "#422a20", deep: "#ffb39f" }
+    dark: { soft: "#463024", deep: "#ffb39f" }
   sun:
     means: Too much light or heat
     soft: "#fff0c6"
@@ -32,7 +32,7 @@ hues:
     bright: "#ffc23c"
     rim: "#e8a614"
     deep: "#6b4a00"
-    dark: { soft: "#423c1e", deep: "#ffdc85" }
+    dark: { soft: "#4a3d1c", deep: "#ffdc85" }
   lilac:
     means: Too little light
     soft: "#ebe4ff"
@@ -40,7 +40,7 @@ hues:
     bright: "#b59cff"
     rim: "#957cf0"
     deep: "#4a2fa8"
-    dark: { soft: "#333445", deep: "#d2c4ff" }
+    dark: { soft: "#342d52", deep: "#d2c4ff" }
   pink:
     means: Flowers, cheeks
     soft: "#ffe0ec"
@@ -48,7 +48,7 @@ hues:
     bright: "#ff8fb8"
     rim: "#e86e9c"
     deep: "#8c1a4f"
-    dark: { soft: "#423136", deep: "#ffbfd6" }
+    dark: { soft: "#4b2a42", deep: "#ffbfd6" }
   earth:
     means: Soil, wood, growing media
     soft: "#f5ddc6"
@@ -56,7 +56,7 @@ hues:
     bright: "#b07a4f"
     rim: "#8a5a3c"
     deep: "#5a3418"
-    dark: { soft: "#322d21", deep: "#dfbf9d" }
+    dark: { soft: "#3f3226", deep: "#dfbf9d" }
   red:
     means: Danger only
     soft: "#ffd9dc"
@@ -64,19 +64,19 @@ hues:
     bright: "#f2545b"
     rim: "#cf3a42"
     deep: "#7a1520"
-    dark: { soft: "#402624", deep: "#ffa8ae" }
+    dark: { soft: "#472832", deep: "#ffa8ae" }
 neutral:
-  paper: "#fbf6ec"
+  paper: "#fff4e2"
   surface: "#ffffff"
-  sand: "#f1e8d6"
-  stone: "#dccfb8"
-  edge: "#7d7466"
-  muted: "#4f4b43"
-  ink: "#1d2a22"
+  sand: "#f7e6c8"
+  stone: "#ecd6b0"
+  edge: "#857a6e"
+  muted: "#4a3b2e"
+  ink: "#2a2118"
 neutral_dark:
-  night: "#131a16"
-  surface: "#212723"
-  raised: "#2d322e"
-  edge: "#747670"
-  muted: "#c6c1b7"
-  text: "#f3eee4"
+  night: "#1a1524"
+  surface: "#2a2338"
+  raised: "#352c47"
+  edge: "#a69cb2"
+  muted: "#efe5d8"
+  text: "#fff6ea"

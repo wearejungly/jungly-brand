@@ -1,5 +1,5 @@
 <!-- Jungly · Copyright (c) 2026 Zarema Khalilova. Use unchanged to refer to Jungly; all other rights reserved. See LICENSE. -->
 <svg xmlns="http://www.w3.org/2000/svg" width="160" height="96" viewBox="-10 -5 20 12" role="img">
   <title>Eyes, dots with worried brows</title>
-  <circle cx="-4" cy="0" r="1.5" fill="#1d2a22"/><circle cx="4" cy="0" r="1.5" fill="#1d2a22"/><path d="M-6.4 -2l3.2-.8M6.4 -2l-3.2-.8" fill="none" stroke="#1d2a22" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="-4" cy="0" r="1.5" fill="#2a2118"/><circle cx="4" cy="0" r="1.5" fill="#2a2118"/><path d="M-6.4 -2l3.2-.8M6.4 -2l-3.2-.8" fill="none" stroke="#2a2118" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
 </svg>

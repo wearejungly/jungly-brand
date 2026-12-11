@@ -1,9 +1,9 @@
 <!-- Jungly · Copyright (c) 2026 Zarema Khalilova. Use unchanged to refer to Jungly; all other rights reserved. See LICENSE. -->
 <svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 64 64" role="img">
   <title>Plant shape, pitcher</title>
-  <path fill="none" stroke="#1d2a22" stroke-width="3.6" stroke-linecap="round" d="M32 44V28M14 32c-3 3-4 6-3 10M50 32c3 3 4 6 3 10"/><path fill="none" stroke="#16804b" stroke-width="2" stroke-linecap="round" d="M32 44V28M14 32c-3 3-4 6-3 10M50 32c3 3 4 6 3 10"/>
-  <ellipse fill="#2fae6a" stroke="#1d2a22" stroke-width=".8" stroke-linejoin="round" cx="22" cy="29" rx="11" ry="4.2" transform="rotate(-18 22 29)"/><ellipse fill="#16804b" stroke="#1d2a22" stroke-width=".8" stroke-linejoin="round" cx="42" cy="29" rx="11" ry="4.2" transform="rotate(18 42 29)"/>
-  <ellipse fill="#2fae6a" stroke="#1d2a22" stroke-width=".8" stroke-linejoin="round" cx="32" cy="20" rx="4" ry="9"/>
-  <path fill="#e86e9c" stroke="#1d2a22" stroke-width=".8" stroke-linejoin="round" d="M9 42c-2 5-1 11 3 13 4-2 5-8 3-13z"/><ellipse fill="#16804b" stroke="#1d2a22" stroke-width=".8" stroke-linejoin="round" cx="12" cy="41" rx="4" ry="1.6"/>
-  <path fill="#e86e9c" stroke="#1d2a22" stroke-width=".8" stroke-linejoin="round" d="M49 42c-2 5-1 11 3 13 4-2 5-8 3-13z"/><ellipse fill="#16804b" stroke="#1d2a22" stroke-width=".8" stroke-linejoin="round" cx="52" cy="41" rx="4" ry="1.6"/>
+  <path fill="none" stroke="#2a2118" stroke-width="3.6" stroke-linecap="round" d="M32 44V28M14 32c-3 3-4 6-3 10M50 32c3 3 4 6 3 10"/><path fill="none" stroke="#16804b" stroke-width="2" stroke-linecap="round" d="M32 44V28M14 32c-3 3-4 6-3 10M50 32c3 3 4 6 3 10"/>
+  <ellipse fill="#2fae6a" stroke="#2a2118" stroke-width=".8" stroke-linejoin="round" cx="22" cy="29" rx="11" ry="4.2" transform="rotate(-18 22 29)"/><ellipse fill="#16804b" stroke="#2a2118" stroke-width=".8" stroke-linejoin="round" cx="42" cy="29" rx="11" ry="4.2" transform="rotate(18 42 29)"/>
+  <ellipse fill="#2fae6a" stroke="#2a2118" stroke-width=".8" stroke-linejoin="round" cx="32" cy="20" rx="4" ry="9"/>
+  <path fill="#e86e9c" stroke="#2a2118" stroke-width=".8" stroke-linejoin="round" d="M9 42c-2 5-1 11 3 13 4-2 5-8 3-13z"/><ellipse fill="#16804b" stroke="#2a2118" stroke-width=".8" stroke-linejoin="round" cx="12" cy="41" rx="4" ry="1.6"/>
+  <path fill="#e86e9c" stroke="#2a2118" stroke-width=".8" stroke-linejoin="round" d="M49 42c-2 5-1 11 3 13 4-2 5-8 3-13z"/><ellipse fill="#16804b" stroke="#2a2118" stroke-width=".8" stroke-linejoin="round" cx="52" cy="41" rx="4" ry="1.6"/>
 </svg>

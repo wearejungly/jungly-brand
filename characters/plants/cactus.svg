@@ -1,6 +1,6 @@
 <!-- Jungly · Copyright (c) 2026 Zarema Khalilova. Use unchanged to refer to Jungly; all other rights reserved. See LICENSE. -->
 <svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 64 64" role="img">
   <title>Plant shape, cactus</title>
-  <path fill="#2fae6a" stroke="#1d2a22" stroke-width=".8" stroke-linejoin="round" d="M27.5 41V18a4.5 4.5 0 0 1 9 0v23z"/><path fill="#16804b" stroke="#1d2a22" stroke-width=".8" stroke-linejoin="round" d="M27.5 32h-4.5a3.5 3.5 0 0 1-3.5-3.5v-6.5a2.6 2.6 0 0 1 5.2 0v5h2.8zM36.5 28h3.5v-6a2.6 2.6 0 0 1 5.2 0v7a3.5 3.5 0 0 1-3.5 3.5h-5.2z"/>
-  <circle fill="#ff8fb8" stroke="#1d2a22" stroke-width=".8" stroke-linejoin="round" cx="32" cy="13.5" r="2.7"/>
+  <path fill="#2fae6a" stroke="#2a2118" stroke-width=".8" stroke-linejoin="round" d="M27.5 41V18a4.5 4.5 0 0 1 9 0v23z"/><path fill="#16804b" stroke="#2a2118" stroke-width=".8" stroke-linejoin="round" d="M27.5 32h-4.5a3.5 3.5 0 0 1-3.5-3.5v-6.5a2.6 2.6 0 0 1 5.2 0v5h2.8zM36.5 28h3.5v-6a2.6 2.6 0 0 1 5.2 0v7a3.5 3.5 0 0 1-3.5 3.5h-5.2z"/>
+  <circle fill="#ff8fb8" stroke="#2a2118" stroke-width=".8" stroke-linejoin="round" cx="32" cy="13.5" r="2.7"/>
 </svg>
