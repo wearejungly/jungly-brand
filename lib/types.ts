@@ -40,7 +40,7 @@ export type Shadow = { y: number; blur: number; light: string; dark: string };
 
 // Sizes are px at the default text size.
 export type UI = {
-  radius: { card: number; bubble: number };
+  radius: { card: number; bubble: number; field: number };
   space: { section: number; cards: number; card: number; buttons: number; rows: number; chips: number };
   border: number;
   floor: number;

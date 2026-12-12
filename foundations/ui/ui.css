@@ -195,8 +195,71 @@
   cursor: default;
 }
 
+/* Field: where people type or pick. An input, select or textarea, or a box around an icon and an input (search).
+   As tall as a button, so a field and its button line up in a row. */
+.j-field {
+  box-sizing: border-box;
+  display: block;
+  width: 100%;
+  min-width: 0;
+  min-height: var(--button);
+  padding: 10px 14px;
+  border: var(--border) solid var(--edge);
+  border-radius: var(--radius-field);
+  background: var(--surface);
+  color: var(--ink);
+  font: var(--type-body);
+}
+textarea.j-field {
+  resize: vertical;
+}
+.j-field:not(input, select, textarea) {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding-block: 0;
+  color: var(--muted);
+}
+.j-field:not(input, select, textarea) input {
+  flex: 1;
+  min-width: 0;
+  min-height: var(--target);
+  padding: 0;
+  border: 0;
+  background: none;
+  color: var(--ink);
+  font: inherit;
+  outline: none;
+}
+.j-field::placeholder,
+.j-field input::placeholder {
+  color: var(--muted);
+  opacity: 1;
+}
+.j-field:disabled {
+  opacity: 0.45;
+}
+/* A field's name, above it. Also names a group of chips. */
+.j-label {
+  display: block;
+  margin: 0 0 6px;
+  color: var(--ink);
+  font: var(--type-label);
+}
+/* Hint: a short muted line under what it explains. Right under a field it keeps a label's gap; elsewhere its
+   layout sets the space. */
+.j-hint {
+  margin: 0;
+  color: var(--muted);
+  font: var(--type-small);
+}
+.j-field + .j-hint {
+  margin-top: 6px;
+}
+
 .j-tag svg,
 .j-chip svg,
+.j-field svg,
 .j-button svg {
   flex: none;
   width: 18px;
@@ -206,7 +269,8 @@
   width: 20px;
   height: 20px;
 }
-:is(.j-button, .j-tag, .j-chip):focus-visible {
+:is(.j-button, .j-tag, .j-chip, .j-field):focus-visible,
+.j-field:not(input, select, textarea):focus-within {
   outline: 3px solid var(--ink);
   outline-offset: 3px;
 }

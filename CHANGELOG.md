@@ -2,6 +2,11 @@
 
 Changes to the `@wearejungly/brand` package. Versions follow [semver](https://semver.org): removing or renaming a token, part or export is a major change.
 
+## 0.5.0
+
+- New parts in `ui.css`: text fields (`.j-field`), labels (`.j-label`) and hints (`.j-hint`). Focus rings on fields are 3px ink, like the other parts.
+- New `--radius-field` token.
+
 ## 0.4.0
 
 - New UI foundations in `foundations/ui/`: radius, space, shadows, glass, the blobs behind the page and the plant's quote bubble, as CSS variables in `tokens.css`.

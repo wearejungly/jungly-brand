@@ -1,8 +1,8 @@
 # The Jungly UI: shape, space, depth, glass and the ground. Docs are in README.md next to this file.
 # Sizes are px at the default text size.
-radius: { card: 26, bubble: 20 }
+radius: { card: 26, bubble: 20, field: 14 }
 space: { section: 36, cards: 24, card: 20, buttons: 14, rows: 12, chips: 10 }
-# Control borders, the button floor, the smallest tap target and a button's height.
+# Control borders, the button floor, the smallest tap target and a button's height (a text field's too).
 border: 2
 floor: 4
 target: 44
