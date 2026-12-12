@@ -1,7 +1,7 @@
 /*! Jungly · Copyright (c) 2026 Zarema Khalilova. Use unchanged to refer to Jungly; all other rights reserved. See LICENSE. */
 /* The Jungly UI parts, framework-free. Needs tokens.css. Rules are in README.md next to this file.
    data-hue="<hue>" gives a button or chip its hue. How a part looks says what it does: a button is raised, a chip
-   you can tap is flat with a border, a chip that only tells is flat without one. */
+   you can tap is flat with a border, a chip that only tells is flat without one, a link is underlined text. */
 
 /* A part takes a hue only from its own data-hue, never from a parent's. */
 :is(.j-button, .j-chip):not([data-hue]) {
@@ -192,6 +192,28 @@ label.j-chip:has(input:checked) {
   cursor: default;
 }
 
+/* Link: underlined text, for a small step aside (help, later, more). On an a or a button, with an icon before the
+   words if it helps. Ink, never a hue: the words say where it goes. */
+.j-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4em;
+  min-height: var(--target);
+  padding: 0;
+  border: 0;
+  background: none;
+  color: var(--ink);
+  font: var(--type-label);
+  text-decoration: underline;
+  text-decoration-thickness: 2px;
+  text-underline-offset: 3px;
+  cursor: pointer;
+}
+.j-link:disabled {
+  color: var(--muted);
+  cursor: default;
+}
+
 /* Field: where people type or pick. An input, select or textarea, or a box around an icon and an input (search).
    As tall as a button, so a field and its button line up in a row. */
 .j-field {
@@ -255,6 +277,7 @@ textarea.j-field {
 }
 
 .j-chip svg,
+.j-link svg,
 .j-field svg,
 .j-button svg {
   flex: none;
@@ -265,7 +288,7 @@ textarea.j-field {
   width: 24px;
   height: 24px;
 }
-:is(.j-button, .j-chip, .j-field):focus-visible,
+:is(.j-button, .j-chip, .j-link, .j-field):focus-visible,
 .j-field:not(input, select, textarea):focus-within {
   outline: 3px solid var(--ink);
   outline-offset: 3px;

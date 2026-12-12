@@ -28,8 +28,9 @@ Values live in [ui.yml](ui.yml) and become CSS variables in `tokens.css`. The pa
 | raised, on a floor              | does something when tapped | button (`.j-button`)        |
 | flat, a border in its own color | a choice, or opens a tip   | chip you tap (`.j-chip`)    |
 | flat, a soft fill and no border | only tells                 | chip that tells (`.j-chip`) |
+| underlined text                 | a small step aside         | link (`.j-link`)            |
 
-Each comes as text, an icon and text, or an icon only. An icon only is round (`.j-round`) and has its name in `aria-label`.
+Buttons and chips come as text, an icon and text, or an icon only. An icon only is round (`.j-round`) and has its name in `aria-label`. A link always has words.
 
 ## Buttons
 
@@ -50,6 +51,12 @@ Each comes as text, an icon and text, or an icon only. An icon only is round (`.
 - A chip takes the hue of what it means (`data-hue`), the same wherever that meaning shows: on the plant card, on a picture, in a filter.
 - A chosen chip fills with its color, so the choice shows without color too. Chips never use a dropdown: all options show at once.
 - Where a meaning matters for safety, shape tells it too, not only color.
+
+## Links
+
+- A link is underlined ink text with the full tap height (`.j-link`), on an `a` or a `button`: help, Later, Show more. It never does the screen's main thing: that is a button.
+- An icon before the words is fine when it helps; the words are always there.
+- Links stay ink in every hue, so they never read as a choice or a state.
 
 ## Fields and hints
 

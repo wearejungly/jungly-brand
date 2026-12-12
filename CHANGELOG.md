@@ -2,6 +2,10 @@
 
 Changes to the `@wearejungly/brand` package. Versions follow [semver](https://semver.org): removing or renaming a token, part or export is a major change.
 
+## 1.1.0
+
+- New `.j-link`: underlined ink text with the full tap height, for a small step aside (help, later, more), on an `a` or a `button`.
+
 ## 1.0.0
 
 How a part looks now says what it does: a button is raised, a chip you can tap is flat with a border, a chip that only tells is flat without one.
