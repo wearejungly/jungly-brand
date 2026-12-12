@@ -3,6 +3,7 @@
 // READMEs next to each part stay the source of truth.
 import '../../../foundations/tokens.css';
 import '../../../foundations/type/fonts.css';
+import '../../../foundations/ui/ui.css';
 import ofl from '../../../foundations/type/fonts/OFL.txt?url';
 import Character from '../Character.astro';
 import {
@@ -20,12 +21,16 @@ import {
   STEPS,
   T,
   TYPE_SAMPLE,
+  UI_BUTTONS,
+  UI_CHIPS,
+  UI_TAGS,
   WATERINGS,
   accessoryExample,
   bullets,
   logo,
   chipStyle,
   faceFor,
+  icon,
   intro,
   part,
   source,
@@ -40,7 +45,8 @@ const STYLE = 'characters/style/README.md',
   COLORS_MD = 'foundations/colors/README.md';
 const TYPE_MD = 'foundations/type/README.md',
   LOGO_MD = 'foundations/logo/README.md',
-  ACC_MD = 'characters/accessories/README.md';
+  ACC_MD = 'characters/accessories/README.md',
+  UI_MD = 'foundations/ui/README.md';
 const media = (k: string) => `${C[k].media.slice(0, 3).join(', ')}${C[k].media.length > 3 ? ' and more' : ''}`;
 ---
 
@@ -74,6 +80,7 @@ const media = (k: string) => `${C[k].media.slice(0, 3).join(', ')}${C[k].media.l
         <a href="#characters">Characters</a>
         <a href="#colors">Colors</a>
         <a href="#type">Type</a>
+        <a href="#ui">UI</a>
         <a href="#in-use">In use</a>
       </div>
     </nav>
@@ -397,7 +404,74 @@ const media = (k: string) => `${C[k].media.slice(0, 3).join(', ')}${C[k].media.l
         </div>
       </section>
 
-      <section class="band alt" id="in-use">
+      <section class="band alt" id="ui">
+        <div class="in">
+          <h2>UI</h2>
+          <p class="lede">{intro(UI_MD).map((p: Piece) => (p.bold ? <b>{p.text}</b> : p.text))}</p>
+          <div class="uses">
+            {(['light', 'dark'] as const).map((scheme) => (
+              <figure class="use">
+                <div class="ui-panel" style={`color-scheme:${scheme}`}>
+                  <div class="j-blobs" aria-hidden="true">
+                    <i />
+                    <i />
+                    <i />
+                  </div>
+                  <div class="j-card j-glass">
+                    <div class="ui-pic">
+                      <Character plant="prayer" potHue="lilac" watering="dry" size={150} tile={scheme} />
+                      <span class="j-badge ui-left" data-hue="coral" set:html={icon('drop')} />
+                      <span class="j-badge ui-right" data-hue="red" set:html={icon('paw')} />
+                    </div>
+                    <div class="m-title">Calathea</div>
+                    <div class="j-quote">My soil is dry. A drink, please!</div>
+                    <div class="ui-row">
+                      {UI_TAGS.map(([h, i, text]) => (
+                        <span class="j-tag" data-hue={h}>
+                          <Fragment set:html={icon(i)} />
+                          {text}
+                        </span>
+                      ))}
+                    </div>
+                  </div>
+                  <div class="ui-row ui-btns">
+                    {UI_BUTTONS.map(([h, text]) => (
+                      <button type="button" class="j-button" data-hue={h}>
+                        {text}
+                      </button>
+                    ))}
+                  </div>
+                  <div class="ui-row">
+                    {UI_CHIPS.map((text, i) => (
+                      <button type="button" class="j-chip" aria-pressed={i === 0 ? 'true' : 'false'}>
+                        {text}
+                      </button>
+                    ))}
+                  </div>
+                </div>
+                <figcaption>
+                  <b>{scheme === 'light' ? 'Light' : 'Dark'}</b>
+                  <span>
+                    {scheme === 'light'
+                      ? 'Blobs on paper, a glass card, the quote, tags and badges, buttons on their floors, chips.'
+                      : 'The same parts on the plum night. Buttons keep their light fills and ink text.'}
+                  </span>
+                </figcaption>
+              </figure>
+            ))}
+          </div>
+          <ul class="cols">
+            {bullets(UI_MD, 'Layers', 'Buttons', "The plant's words", 'Tags, badges, chips').map((li) => (
+              <li>{li.map((p) => (p.bold ? <b>{p.text}</b> : p.text))}</li>
+            ))}
+          </ul>
+          <p class="src">
+            <a href={source(UI_MD)}>The UI rules</a>
+          </p>
+        </div>
+      </section>
+
+      <section class="band" id="in-use">
         <div class="in">
           <h2>In use</h2>
           <p class="lede">
@@ -406,7 +480,7 @@ const media = (k: string) => `${C[k].media.slice(0, 3).join(', ')}${C[k].media.l
           </p>
           <div class="uses">
             <figure class="use">
-              <div class="phone" style={`background:${L.paper};color:${L.ink}`}>
+              <div class="phone" style={`background:${L.paper};color:${L.ink};color-scheme:light`}>
                 <div class="m-display">My plants</div>
                 <div class="m-small" style={`color:${L.muted};margin:2px 0 14px`}>
                   4 plants, 1 needs water today
@@ -420,7 +494,7 @@ const media = (k: string) => `${C[k].media.slice(0, 3).join(', ')}${C[k].media.l
                         {spot}
                       </div>
                       <div class="chips">
-                        <span class="chip" style={chipStyle(hue, 'light')}>
+                        <span class="j-tag" data-hue={hue}>
                           {status}
                         </span>
                       </div>
@@ -431,13 +505,13 @@ const media = (k: string) => `${C[k].media.slice(0, 3).join(', ')}${C[k].media.l
               <figcaption>
                 <b>Plant list, light</b>
                 <span>
-                  Each container brings its own tile. Chips take the color of their meaning. Secondary lines are muted.
+                  Each container brings its own tile. Tags take the color of their meaning. Secondary lines are muted.
                 </span>
               </figcaption>
             </figure>
 
             <figure class="use">
-              <div class="phone" style={`background:${D.night};color:${D.text}`}>
+              <div class="phone" style={`background:${D.night};color:${D.text};color-scheme:dark`}>
                 <div class="center">
                   <Character plant="split" potHue="coral" light="high" size={200} tile="dark" />
                 </div>
@@ -446,10 +520,10 @@ const media = (k: string) => `${C[k].media.slice(0, 3).join(', ')}${C[k].media.l
                   Living room window
                 </div>
                 <div class="chips">
-                  <span class="chip" style={chipStyle('sun', 'dark')}>
+                  <span class="j-tag" data-hue="sun">
                     Too bright
                   </span>
-                  <span class="chip" style={chipStyle('sky', 'dark')}>
+                  <span class="j-tag" data-hue="sky">
                     Watered 3 days ago
                   </span>
                 </div>
@@ -460,18 +534,16 @@ const media = (k: string) => `${C[k].media.slice(0, 3).join(', ')}${C[k].media.l
                   </div>
                 </div>
                 <div class="m-btns">
-                  <span class="m-btn" style={`background:${H.sun.dark.deep};color:${D.night}`}>
+                  <span class="j-button" data-hue="sun">
                     Moved it
                   </span>
-                  <span class="m-btn" style={`border:2px solid ${D.edge};color:${D.text}`}>
-                    Later
-                  </span>
+                  <span class="j-button">Later</span>
                 </div>
               </div>
               <figcaption>
                 <b>Plant card, dark</b>
                 <span>
-                  The character keeps its colors and only the tile turns dark. The button fills with dark deep.
+                  The character keeps its colors and only the tile turns dark. Buttons keep their light fills.
                 </span>
               </figcaption>
             </figure>
@@ -1012,10 +1084,55 @@ const media = (k: string) => `${C[k].media.slice(0, 3).join(', ')}${C[k].media.l
     gap: 10px;
     margin-top: 14px;
   }
-  .m-btn {
-    font: 800 16px/1.3 Nunito;
-    padding: 12px 22px;
-    border-radius: 99px;
+  .ui-panel {
+    position: relative;
+    isolation: isolate;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-cards);
+    padding: 26px 20px;
+    border-radius: 36px;
+    background: var(--bg);
+    color: var(--ink);
+  }
+  /* The panel is phone-sized on any screen, so its blobs keep their phone places. */
+  .ui-panel .j-blobs {
+    position: absolute;
+  }
+  .ui-panel .j-blobs i:nth-child(1) {
+    right: -70px;
+  }
+  .ui-panel .j-blobs i:nth-child(2) {
+    right: -80px;
+  }
+  .ui-panel .j-blobs i:nth-child(3) {
+    left: -40px;
+  }
+  .ui-pic {
+    position: relative;
+    width: fit-content;
+    margin: 0 auto 8px;
+  }
+  .ui-pic .j-badge {
+    position: absolute;
+    bottom: 6px;
+  }
+  .ui-left {
+    left: 6px;
+  }
+  .ui-right {
+    right: 6px;
+  }
+  .ui-row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--space-chips);
+    margin-top: 14px;
+  }
+  .ui-btns {
+    gap: var(--space-buttons);
+    margin-top: 0;
   }
   .m-note {
     display: flex;

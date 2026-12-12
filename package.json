@@ -1,7 +1,7 @@
 {
   "name": "@wearejungly/brand",
-  "version": "0.3.0",
-  "description": "The Jungly brand: colors, type, logo and plant characters.",
+  "version": "0.4.0",
+  "description": "The Jungly brand: colors, type, logo, UI and plant characters.",
   "keywords": [
     "jungly",
     "brand",
@@ -26,6 +26,7 @@
     },
     "./tokens.css": "./foundations/tokens.css",
     "./fonts.css": "./foundations/type/fonts.css",
+    "./ui.css": "./foundations/ui/ui.css",
     "./foundations/*": "./foundations/*",
     "./characters/*": "./characters/*"
   },

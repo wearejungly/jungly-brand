@@ -4,6 +4,7 @@ import { containers } from './containers.ts';
 import { faces } from './faces.ts';
 import { plants } from './plants.ts';
 import { typeScale } from './type.ts';
+import { ui } from './ui.ts';
 
 export type Format = 'yaml' | 'json' | 'csv' | 'frontmatter';
 
@@ -16,4 +17,5 @@ export const entries: Entry[] = [
   { files: 'characters/faces/faces.yml', format: 'yaml', schema: faces },
   { files: 'characters/plants/plants.yml', format: 'yaml', schema: plants },
   { files: 'foundations/type/type.yml', format: 'yaml', schema: typeScale },
+  { files: 'foundations/ui/ui.yml', format: 'yaml', schema: ui },
 ];

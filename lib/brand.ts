@@ -16,6 +16,7 @@ export const BRAND: Brand = {
         "light": "#94dcb3",
         "bright": "#2fae6a",
         "rim": "#16804b",
+        "edge": "#16804b",
         "deep": "#0f4d3a",
         "dark": {
           "soft": "#1b412d",
@@ -28,6 +29,7 @@ export const BRAND: Brand = {
         "light": "#a9d4f6",
         "bright": "#5fb3f0",
         "rim": "#3f95d4",
+        "edge": "#3174a5",
         "deep": "#0f4a7a",
         "dark": {
           "soft": "#22344a",
@@ -40,6 +42,7 @@ export const BRAND: Brand = {
         "light": "#ffb39f",
         "bright": "#ff6b4a",
         "rim": "#e04f30",
+        "edge": "#c3452a",
         "deep": "#8a2410",
         "dark": {
           "soft": "#463024",
@@ -52,6 +55,7 @@ export const BRAND: Brand = {
         "light": "#ffdc85",
         "bright": "#ffc23c",
         "rim": "#e8a614",
+        "edge": "#92690d",
         "deep": "#6b4a00",
         "dark": {
           "soft": "#4a3d1c",
@@ -64,6 +68,7 @@ export const BRAND: Brand = {
         "light": "#d2c4ff",
         "bright": "#b59cff",
         "rim": "#957cf0",
+        "edge": "#7662be",
         "deep": "#4a2fa8",
         "dark": {
           "soft": "#342d52",
@@ -76,6 +81,7 @@ export const BRAND: Brand = {
         "light": "#ffbfd6",
         "bright": "#ff8fb8",
         "rim": "#e86e9c",
+        "edge": "#ae5275",
         "deep": "#8c1a4f",
         "dark": {
           "soft": "#4b2a42",
@@ -88,6 +94,7 @@ export const BRAND: Brand = {
         "light": "#d9b48c",
         "bright": "#b07a4f",
         "rim": "#8a5a3c",
+        "edge": "#8a5a3c",
         "deep": "#5a3418",
         "dark": {
           "soft": "#3f3226",
@@ -100,6 +107,7 @@ export const BRAND: Brand = {
         "light": "#ffa8ae",
         "bright": "#f2545b",
         "rim": "#cf3a42",
+        "edge": "#cd3941",
         "deep": "#7a1520",
         "dark": {
           "soft": "#472832",
@@ -202,6 +210,63 @@ export const BRAND: Brand = {
         "use": "Secondary text, the smallest size"
       }
     ]
+  },
+  "ui": {
+    "radius": {
+      "card": 26,
+      "bubble": 20
+    },
+    "space": {
+      "section": 36,
+      "cards": 24,
+      "card": 20,
+      "buttons": 14,
+      "rows": 12,
+      "chips": 10
+    },
+    "border": 2,
+    "floor": 4,
+    "target": 44,
+    "button": 52,
+    "shadow": {
+      "soft": {
+        "y": 2,
+        "blur": 10,
+        "light": "#5a320a12",
+        "dark": "#0000004d"
+      },
+      "float": {
+        "y": 10,
+        "blur": 30,
+        "light": "#5a320a1f",
+        "dark": "#00000066"
+      }
+    },
+    "glass": {
+      "light": 0.84,
+      "dark": 0.84,
+      "photo": 0.9,
+      "rim": {
+        "light": 0.8,
+        "dark": 0.16
+      },
+      "blur": 22
+    },
+    "blobs": [
+      {
+        "hue": "sun",
+        "light": "#ffdc85"
+      },
+      {
+        "hue": "jungle",
+        "light": "#a1e0bc"
+      },
+      {
+        "hue": "sky",
+        "light": "#aed7f7"
+      }
+    ],
+    "quote": "jungle"
   },
   "containers": {
     "pot": {

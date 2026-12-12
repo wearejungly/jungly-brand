@@ -12,15 +12,16 @@ In chips, icons and buttons, each hue means one thing. The meanings are in [colo
 
 ## Steps
 
-| Step   | Use                                  |
-| ------ | ------------------------------------ |
-| soft   | Tiles, chips, backgrounds            |
-| light  | Veins, highlights                    |
-| bright | Leaves, pots, fills                  |
-| rim    | Pot rims, darker parts               |
-| deep   | Text, icons, buttons with white text |
+| Step   | Use                             |
+| ------ | ------------------------------- |
+| soft   | Tiles, backgrounds              |
+| light  | Veins, highlights, button fills |
+| bright | Leaves, pots, fills             |
+| rim    | Pot rims, darker parts          |
+| edge   | Button edges and floors         |
+| deep   | Text, icons, tags               |
 
-Deep text passes AAA (7:1) on its own soft step and on paper. White text on deep passes too. The dark theme has its own soft and deep, below.
+Deep text passes AAA (7:1) on its own soft step and on paper. White text on deep passes too. Ink passes AAA on light, so buttons use ink text. Edge is 3:1 or more on paper, surface and sand. The dark theme has its own soft and deep, below.
 
 ## Neutrals
 
@@ -37,8 +38,7 @@ The dark theme keeps every hue and swaps only what sits behind and on top of tex
 - **Night** is the page, **surface** and **raised** are cards and sheets on it.
 - **Text** is for text and icons, **muted** for secondary text, **edge** for control borders (3:1 or more on night). Text and muted pass AAA on night, surface and raised.
 - Each hue has a **dark soft** for chips and tiles and a **dark deep** for text on it. Dark deep passes AAA on dark soft and on night.
-- Buttons fill with dark deep and use night for their text.
-- Light, bright and rim stay the same, so characters look the same in both themes.
+- Light, bright, rim and edge stay the same, so characters and buttons look the same in both themes.
 
 ## Pots and tiles
 

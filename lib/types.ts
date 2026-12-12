@@ -7,6 +7,7 @@ export type HueSteps = {
   light: string;
   bright: string;
   rim: string;
+  edge: string;
   deep: string;
   dark: { soft: string; deep: string };
 };
@@ -35,6 +36,22 @@ export type TypeScale = {
   scale: TypeStep[];
 };
 
+export type Shadow = { y: number; blur: number; light: string; dark: string };
+
+// Sizes are px at the default text size.
+export type UI = {
+  radius: { card: number; bubble: number };
+  space: { section: number; cards: number; card: number; buttons: number; rows: number; chips: number };
+  border: number;
+  floor: number;
+  target: number;
+  button: number;
+  shadow: { soft: Shadow; float: Shadow };
+  glass: { light: number; dark: number; photo: number; rim: { light: number; dark: number }; blur: number };
+  blobs: { hue: string; light: string }[];
+  quote: string;
+};
+
 export type Light = 'fine' | 'low' | 'high';
 export type Watering = 'fine' | 'dry' | 'watered';
 
@@ -52,6 +69,7 @@ export type Container = {
 export type Brand = {
   colors: Colors;
   type: TypeScale;
+  ui: UI;
   containers: Record<string, Container>;
   faces: {
     eyes: Record<string, string>;

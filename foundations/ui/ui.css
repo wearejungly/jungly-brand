@@ -1,0 +1,209 @@
+/*! Jungly · Copyright (c) 2026 Zarema Khalilova. Use unchanged to refer to Jungly; all other rights reserved. See LICENSE. */
+/* The Jungly UI parts, framework-free. Needs tokens.css. Rules are in README.md next to this file.
+   data-hue="<hue>" gives a button, tag, badge or chip its hue. */
+
+/* The ground: three soft blobs behind the page.
+   <div class="j-blobs" aria-hidden="true"><i></i><i></i><i></i></div> */
+.j-blobs {
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  overflow: hidden;
+  pointer-events: none;
+}
+.j-blobs i {
+  position: absolute;
+  display: block;
+}
+.j-blobs i:nth-child(1) {
+  right: -70px;
+  top: -60px;
+  width: 230px;
+  height: 230px;
+  border-radius: 50%;
+  background: var(--blob-1);
+}
+.j-blobs i:nth-child(2) {
+  right: -80px;
+  top: 62%;
+  width: 260px;
+  height: 250px;
+  border-radius: 60% 40% 55% 45% / 50% 60% 40% 50%;
+  background: var(--blob-2);
+}
+.j-blobs i:nth-child(3) {
+  left: -40px;
+  bottom: -60px;
+  width: 170px;
+  height: 170px;
+  border-radius: 50%;
+  background: var(--blob-3);
+}
+@media (min-width: 700px) {
+  .j-blobs i:nth-child(1) {
+    right: calc(50% - 400px);
+  }
+  .j-blobs i:nth-child(2) {
+    right: calc(50% - 420px);
+  }
+  .j-blobs i:nth-child(3) {
+    left: calc(50% - 360px);
+  }
+}
+
+/* Cards: solid surface with a quiet shadow. Add j-glass for the few cards that sit on the ground. */
+.j-card {
+  padding: var(--space-card);
+  border-radius: var(--radius-card);
+  background: var(--surface);
+  box-shadow: var(--shadow-soft);
+}
+/* Glass: frosted, for what floats and a few cards. Solid when transparency is turned off. */
+.j-glass {
+  border: 1px solid var(--glass-rim);
+  background: var(--glass);
+  -webkit-backdrop-filter: var(--glass-blur);
+  backdrop-filter: var(--glass-blur);
+}
+/* What floats over the page: tab bars, round icon buttons, sheets. */
+.j-float {
+  box-shadow: var(--shadow-float);
+}
+
+/* Buttons: a light fill, a darker edge and a floor the button drops onto when pressed. Without data-hue it is a
+   common action on sand. */
+.j-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.4em;
+  min-height: var(--button);
+  margin-bottom: var(--floor);
+  padding: 11px 18px;
+  border: var(--border) solid var(--hue-edge, var(--edge));
+  border-radius: 999px;
+  background: var(--hue-light, var(--raised));
+  box-shadow: 0 var(--floor) 0 var(--hue-edge, var(--edge));
+  color: var(--ink);
+  font: var(--type-label);
+  font-weight: 900;
+  text-align: center;
+  cursor: pointer;
+  transition:
+    transform 0.08s ease,
+    box-shadow 0.08s ease;
+}
+.j-button[data-hue] {
+  color: var(--on-fill);
+}
+.j-button:active:not(:disabled) {
+  transform: translateY(var(--floor));
+  box-shadow: 0 0 0 transparent;
+}
+.j-button:disabled {
+  opacity: 0.45;
+  cursor: default;
+}
+
+/* The plant's own words: a green bubble with its tail at the top left. Never editable. */
+.j-quote {
+  position: relative;
+  margin-top: 12px;
+  padding: 10px 14px;
+  border: var(--border) solid var(--quote-edge);
+  border-radius: var(--radius-bubble);
+  background: var(--quote);
+  color: var(--ink);
+  font: var(--type-body);
+  font-weight: 700;
+}
+.j-quote::before {
+  content: '';
+  position: absolute;
+  left: 24px;
+  top: -11px;
+  width: 16px;
+  height: 16px;
+  border: var(--border) solid var(--quote-edge);
+  border-right: 0;
+  border-bottom: 0;
+  border-radius: 3px 0 0 0;
+  background: var(--quote);
+  transform: rotate(45deg);
+}
+
+/* Tag: an icon and a word about the plant. White, with the hue on the word, the icon and the border. */
+.j-tag {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35em;
+  min-height: var(--target);
+  padding: 6px 14px 6px 10px;
+  border: var(--border) solid currentColor;
+  border-radius: 999px;
+  background: var(--surface);
+  color: var(--hue-deep, var(--ink));
+  font: var(--type-label);
+  font-weight: 900;
+  white-space: nowrap;
+}
+
+/* Badge: an icon only, in a round glass circle on a picture. */
+.j-badge {
+  display: inline-grid;
+  place-items: center;
+  width: 36px;
+  height: 36px;
+  border: var(--border) solid var(--surface);
+  border-radius: 50%;
+  background: var(--glass-photo);
+  box-shadow: 0 1px 6px rgb(0 0 0 / 0.16);
+  color: var(--hue-deep, var(--ink));
+}
+
+/* Chip: a choice you press. Chosen, it turns ink. With data-hue its word takes the hue. */
+.j-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35em;
+  min-width: var(--target);
+  min-height: var(--target);
+  padding: 8px 16px;
+  border: var(--border) solid var(--edge);
+  border-radius: 999px;
+  background: var(--surface);
+  color: var(--hue-deep, var(--ink));
+  font: var(--type-label);
+  cursor: pointer;
+}
+.j-chip[aria-pressed='true'],
+.j-chip[aria-checked='true'] {
+  border-color: var(--ink);
+  background: var(--ink);
+  color: var(--bg);
+}
+.j-chip:disabled {
+  opacity: 0.45;
+  cursor: default;
+}
+
+.j-tag svg,
+.j-chip svg,
+.j-button svg {
+  flex: none;
+  width: 18px;
+  height: 18px;
+}
+.j-badge svg {
+  width: 20px;
+  height: 20px;
+}
+:is(.j-button, .j-tag, .j-chip):focus-visible {
+  outline: 3px solid var(--ink);
+  outline-offset: 3px;
+}
+@media (prefers-reduced-motion: reduce) {
+  .j-button {
+    transition: none;
+  }
+}

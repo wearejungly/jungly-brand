@@ -1,5 +1,5 @@
 # The Jungly palette. Docs are in README.md next to this file.
-# Each hue has five steps: soft, light, bright, rim, deep. dark holds its soft and deep for the dark theme.
+# Each hue has six steps: soft, light, bright, rim, edge, deep. dark holds its soft and deep for the dark theme.
 hues:
   jungle:
     means: Brand color, healthy plants, leaves
@@ -7,6 +7,7 @@ hues:
     light: "#94dcb3"
     bright: "#2fae6a"
     rim: "#16804b"
+    edge: "#16804b"
     deep: "#0f4d3a"
     dark: { soft: "#1b412d", deep: "#94dcb3" }
   sky:
@@ -15,6 +16,7 @@ hues:
     light: "#a9d4f6"
     bright: "#5fb3f0"
     rim: "#3f95d4"
+    edge: "#3174a5"
     deep: "#0f4a7a"
     dark: { soft: "#22344a", deep: "#a9d4f6" }
   coral:
@@ -23,6 +25,7 @@ hues:
     light: "#ffb39f"
     bright: "#ff6b4a"
     rim: "#e04f30"
+    edge: "#c3452a"
     deep: "#8a2410"
     dark: { soft: "#463024", deep: "#ffb39f" }
   sun:
@@ -31,6 +34,7 @@ hues:
     light: "#ffdc85"
     bright: "#ffc23c"
     rim: "#e8a614"
+    edge: "#92690d"
     deep: "#6b4a00"
     dark: { soft: "#4a3d1c", deep: "#ffdc85" }
   lilac:
@@ -39,6 +43,7 @@ hues:
     light: "#d2c4ff"
     bright: "#b59cff"
     rim: "#957cf0"
+    edge: "#7662be"
     deep: "#4a2fa8"
     dark: { soft: "#342d52", deep: "#d2c4ff" }
   pink:
@@ -47,6 +52,7 @@ hues:
     light: "#ffbfd6"
     bright: "#ff8fb8"
     rim: "#e86e9c"
+    edge: "#ae5275"
     deep: "#8c1a4f"
     dark: { soft: "#4b2a42", deep: "#ffbfd6" }
   earth:
@@ -55,6 +61,7 @@ hues:
     light: "#d9b48c"
     bright: "#b07a4f"
     rim: "#8a5a3c"
+    edge: "#8a5a3c"
     deep: "#5a3418"
     dark: { soft: "#3f3226", deep: "#dfbf9d" }
   red:
@@ -63,6 +70,7 @@ hues:
     light: "#ffa8ae"
     bright: "#f2545b"
     rim: "#cf3a42"
+    edge: "#cd3941"
     deep: "#7a1520"
     dark: { soft: "#472832", deep: "#ffa8ae" }
 neutral:
