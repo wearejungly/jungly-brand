@@ -44,7 +44,9 @@ export const colors = z
     need(d.edge, d.night, 3, ['neutral_dark', 'edge'], 'edge on night');
     for (const [name, h] of Object.entries(p.hues)) {
       need(h.dark.deep, h.dark.soft, AAA, ['hues', name, 'dark', 'deep'], 'dark deep on dark soft');
-      need(h.dark.deep, d.night, AAA, ['hues', name, 'dark', 'deep'], 'dark deep on night');
+      // Night is the page, surface and raised hold tags and chips.
+      for (const k of ['night', 'surface', 'raised'] as const)
+        need(h.dark.deep, d[k], AAA, ['hues', name, 'dark', 'deep'], `dark deep on ${k}`);
       need(h.deep, h.soft, AAA, ['hues', name, 'deep'], 'deep on soft');
       need(h.deep, p.neutral.paper, AAA, ['hues', name, 'deep'], 'deep on paper');
       need('#ffffff', h.deep, AAA, ['hues', name, 'deep'], 'white on deep');

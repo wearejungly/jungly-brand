@@ -28,7 +28,6 @@ import {
   accessoryExample,
   bullets,
   logo,
-  chipStyle,
   faceFor,
   icon,
   intro,
@@ -286,22 +285,22 @@ const media = (k: string) => `${C[k].media.slice(0, 3).join(', ')}${C[k].media.l
           <h2>Colors</h2>
           <p class="lede">{intro(COLORS_MD).map((p: Piece) => (p.bold ? <b>{p.text}</b> : p.text))}</p>
           <div class="chips big">
-            <span class="chip" style={chipStyle('sky')}>
+            <span class="j-tag" data-hue="sky">
               Watered
             </span>
-            <span class="chip" style={chipStyle('coral')}>
+            <span class="j-tag" data-hue="coral">
               Dry
             </span>
-            <span class="chip" style={chipStyle('sun')}>
+            <span class="j-tag" data-hue="sun">
               Too bright
             </span>
-            <span class="chip" style={chipStyle('lilac')}>
+            <span class="j-tag" data-hue="lilac">
               Too dark
             </span>
-            <span class="chip" style={chipStyle('jungle')}>
+            <span class="j-tag" data-hue="jungle">
               Healthy
             </span>
-            <span class="chip" style={chipStyle('red')}>
+            <span class="j-tag" data-hue="red">
               Toxic to cats
             </span>
           </div>
@@ -857,17 +856,8 @@ const media = (k: string) => `${C[k].media.slice(0, 3).join(', ')}${C[k].media.l
     gap: 6px;
     margin-top: 6px;
   }
-  .chip {
-    font: 800 15px/1.3 Nunito;
-    padding: 4px 11px;
-    border-radius: 99px;
-  }
   .big {
     margin: 8px 0 22px;
-  }
-  .big .chip {
-    font-size: 16px;
-    padding: 6px 14px;
   }
   .hues {
     display: grid;

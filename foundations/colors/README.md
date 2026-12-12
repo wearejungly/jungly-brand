@@ -1,6 +1,6 @@
 # Colors
 
-Warm cream paper, dark brown ink, a deep jungle green for the brand, and bright hues that each mean one thing in chips, icons and buttons. Every text color passes WCAG AAA.
+Warm cream paper, dark brown ink, a deep jungle green for the brand, and bright hues that each mean one thing in tags, icons and buttons. Every text color passes WCAG AAA.
 
 ![The Jungly palette](palette.svg)
 
@@ -8,7 +8,7 @@ Values live in [colors.yml](colors.yml). `npm run palette` redraws the image. `n
 
 ## What each hue means
 
-In chips, icons and buttons, each hue means one thing. The meanings are in [colors.yml](colors.yml) and on the image above. An action takes the color of what it does, so "Watered" is sky.
+In tags, icons and buttons, each hue means one thing. The meanings are in [colors.yml](colors.yml) and on the image above. An action takes the color of what it does, so "Watered" is sky.
 
 ## Steps
 
@@ -37,7 +37,7 @@ The dark theme keeps every hue and swaps only what sits behind and on top of tex
 
 - **Night** is the page, **surface** and **raised** are cards and sheets on it.
 - **Text** is for text and icons, **muted** for secondary text, **edge** for control borders (3:1 or more on night). Text and muted pass AAA on night, surface and raised.
-- Each hue has a **dark soft** for chips and tiles and a **dark deep** for text on it. Dark deep passes AAA on dark soft and on night.
+- Each hue has a **dark soft** for tiles and a **dark deep** for text and tags. Dark deep passes AAA on dark soft, night, surface and raised.
 - Light, bright, rim and edge stay the same, so characters and buttons look the same in both themes.
 
 ## Pots and tiles

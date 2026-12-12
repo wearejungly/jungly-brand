@@ -29,20 +29,6 @@ export const CANVAS = read('characters/canvas/canvas.svg')
 
 export const HUES = Object.keys(P.hues) as Hue[];
 export const STEPS = ['soft', 'light', 'bright', 'rim', 'edge', 'deep'] as const;
-export type Theme = 'theme' | 'light' | 'dark';
-
-// A chip's colors: follow the page theme, or stay fixed inside a light or dark mockup.
-export function chipStyle(h: Hue, mode: Theme = 'theme') {
-  const x = P.hues[h];
-  const [bg, fg] =
-    mode === 'theme'
-      ? [`var(--${h}-soft)`, `var(--${h}-deep)`]
-      : mode === 'light'
-        ? [x.soft, x.deep]
-        : [x.dark.soft, x.dark.deep];
-  return `background:${bg};color:${fg}`;
-}
-
 // Content for the sections.
 export const LINEUP: CharacterProps[] = [
   { plant: 'split', potHue: 'coral', watering: 'watered' },

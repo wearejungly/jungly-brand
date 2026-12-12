@@ -2,6 +2,14 @@
 /* The Jungly UI parts, framework-free. Needs tokens.css. Rules are in README.md next to this file.
    data-hue="<hue>" gives a button, tag, badge or chip its hue. */
 
+/* A part takes a hue only from its own data-hue, never from a parent's. */
+:is(.j-button, .j-tag, .j-badge, .j-chip):not([data-hue]) {
+  --hue-soft: initial;
+  --hue-light: initial;
+  --hue-edge: initial;
+  --hue-deep: initial;
+}
+
 /* The ground: three soft blobs behind the page.
    <div class="j-blobs" aria-hidden="true"><i></i><i></i><i></i></div> */
 .j-blobs {

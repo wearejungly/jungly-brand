@@ -5,8 +5,10 @@ import { z } from 'zod';
 import { contrast } from '../contrast.ts';
 import { colors } from './colors.ts';
 
-const P = colors.parse(parse(readFileSync(new URL('../../foundations/colors/colors.yml', import.meta.url), 'utf8')));
-const HUES = Object.keys(P.hues);
+// colors.yml reports its own problems. When it has one, the contrast checks here wait for it to be fixed.
+const raw = parse(readFileSync(new URL('../../foundations/colors/colors.yml', import.meta.url), 'utf8'));
+const palette = colors.safeParse(raw);
+const HUES = Object.keys(raw?.hues ?? {});
 const AAA = 7;
 const px = z.number().int().positive();
 const hex = z.string().regex(/^#[0-9a-f]{6}$/, 'a lowercase #rrggbb color');
@@ -52,7 +54,9 @@ export const ui = z
       if (c < min) ctx.addIssue({ code: 'custom', path, message: `${what}: ${c.toFixed(2)}, needs ${min}` });
     };
     if (u.button < u.target) ctx.addIssue({ code: 'custom', path: ['button'], message: 'smaller than target' });
-    const L = P.neutral,
+    if (!palette.success) return;
+    const P = palette.data,
+      L = P.neutral,
       D = P.neutral_dark;
     // Glass floats over anything, so it is checked over black (light) and white (dark).
     const light = over('#ffffff', u.glass.light, '#000000'),
