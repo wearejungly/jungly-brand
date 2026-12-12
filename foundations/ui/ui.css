@@ -181,7 +181,8 @@
   padding: 0;
 }
 .j-chip[aria-pressed='true'],
-.j-chip[aria-checked='true'] {
+.j-chip[aria-checked='true'],
+label.j-chip:has(input:checked) {
   border-color: var(--hue-deep, var(--ink));
   background: var(--hue-deep, var(--ink));
   color: var(--bg);
