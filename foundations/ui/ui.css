@@ -213,6 +213,12 @@ label.j-chip:has(input:checked) {
   color: var(--muted);
   cursor: default;
 }
+/* Inside a sentence: underlined words in the line, in the sentence's own type, with no extra height. */
+.j-link.j-inline {
+  display: inline;
+  min-height: 0;
+  font: inherit;
+}
 
 /* Field: where people type or pick. An input, select or textarea, or a box around an icon and an input (search).
    As tall as a button, so a field and its button line up in a row. */

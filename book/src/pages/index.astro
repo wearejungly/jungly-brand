@@ -481,7 +481,10 @@ const media = (k: string) => `${C[k].media.slice(0, 3).join(', ')}${C[k].media.l
                       aria-describedby={`ui-hint-${scheme}`}
                     />
                     <p class="j-hint" id={`ui-hint-${scheme}`}>
-                      Only you see it, on the card and in reminders.
+                      Only you see it, on the card and in reminders.{' '}
+                      <a class="j-link j-inline" href="#ui">
+                        Privacy
+                      </a>
                     </p>
                   </div>
                 </div>
@@ -489,7 +492,7 @@ const media = (k: string) => `${C[k].media.slice(0, 3).join(', ')}${C[k].media.l
                   <b>{scheme === 'light' ? 'Light' : 'Dark'}</b>
                   <span>
                     {scheme === 'light'
-                      ? 'Blobs on paper, a glass card, the quote, chips that tell, buttons on their floors, links, chips to choose, a field and its hint.'
+                      ? 'Blobs on paper, a glass card, the quote, chips that tell, buttons on their floors, links, chips to choose, a field and its hint with a link in it.'
                       : 'The same parts on the plum night. Buttons keep their light fills and ink text.'}
                   </span>
                 </figcaption>

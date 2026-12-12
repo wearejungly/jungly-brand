@@ -57,6 +57,7 @@ Buttons and chips come as text, an icon and text, or an icon only. An icon only 
 - A link is underlined ink text with the full tap height (`.j-link`), on an `a` or a `button`: help, Later, Show more. It never does the screen's main thing: that is a button.
 - An icon before the words is fine when it helps; the words are always there.
 - Links stay ink in every hue, so they never read as a choice or a state.
+- A link inside a sentence (`.j-link.j-inline`) stays in the line, in the sentence's type, with no extra height.
 
 ## Fields and hints
 

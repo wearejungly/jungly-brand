@@ -4,7 +4,7 @@ Changes to the `@wearejungly/brand` package. Versions follow [semver](https://se
 
 ## 1.1.0
 
-- New `.j-link`: underlined ink text with the full tap height, for a small step aside (help, later, more), on an `a` or a `button`.
+- New `.j-link`: underlined ink text with the full tap height, for a small step aside (help, later, more), on an `a` or a `button`. With `.j-inline` it sits inside a sentence, in its type, with no extra height.
 
 ## 1.0.0
 
