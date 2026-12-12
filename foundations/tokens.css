@@ -83,6 +83,9 @@
   --glass: light-dark(rgb(255 255 255 / 0.84), rgb(26 21 36 / 0.84));
   --glass-rim: light-dark(rgb(255 255 255 / 0.8), rgb(255 255 255 / 0.16));
   --glass-blur: blur(22px) saturate(1.8);
+  --glass-chip: light-dark(rgb(255 255 255 / 0.94), rgb(26 21 36 / 0.94));
+  --glass-fill-light: 70%;
+  --glass-fill-dark: 92%;
   --blob-1: light-dark(#ffdc85, #4a3d1c);
   --blob-2: light-dark(#a1e0bc, #1b412d);
   --blob-3: light-dark(#aed7f7, #22344a);
@@ -94,6 +97,9 @@
   :root {
     --glass: var(--surface);
     --glass-blur: none;
+    --glass-chip: var(--surface);
+    --glass-fill-light: 100%;
+    --glass-fill-dark: 100%;
   }
 }
 /* Character tiles from character() follow the theme. */

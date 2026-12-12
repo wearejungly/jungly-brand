@@ -14,6 +14,10 @@ shadow:
 # Glass opacity: white in the light theme, night in the dark. rim is the opacity
 # of the white edge on top, per theme. blur is px.
 glass: { light: 0.84, dark: 0.84, rim: { light: 0.8, dark: 0.16 }, blur: 22 }
+# How much of a glass button's own fill shows over the ground, per theme. The dark theme's is higher to keep AAA.
+glass_fill: { light: 0.7, dark: 0.92 }
+# A glass chip on a picture or a photo: more solid, so its colored text keeps AAA over black or white.
+glass_chip: 0.94
 # Three blobs behind the page. light is the light theme's color; the dark theme uses the hue's dark soft.
 blobs:
   - { hue: sun, light: "#ffdc85" }

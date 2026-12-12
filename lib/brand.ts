@@ -252,6 +252,11 @@ export const BRAND: Brand = {
       },
       "blur": 22
     },
+    "glass_fill": {
+      "light": 0.7,
+      "dark": 0.92
+    },
+    "glass_chip": 0.94,
     "blobs": [
       {
         "hue": "sun",

@@ -118,6 +118,15 @@
   width: var(--button);
   padding: 0;
 }
+/* Glass: a button on the ground lets the blobs show through its fill, blurred. Its edge and floor stay. Solid when
+   transparency is turned off. */
+.j-button.j-glass {
+  border: var(--border) solid var(--hue-edge, var(--edge));
+  background: light-dark(
+    color-mix(in srgb, var(--hue-light, var(--raised)) var(--glass-fill-light), transparent),
+    color-mix(in srgb, var(--hue-light, var(--raised)) var(--glass-fill-dark), transparent)
+  );
+}
 
 /* The plant's own words: a green bubble with its tail at the top left. Never editable. */
 .j-quote {
@@ -190,6 +199,16 @@ label.j-chip:has(input:checked) {
 .j-chip:disabled {
   opacity: 0.45;
   cursor: default;
+}
+/* Glass: a chip that tells, on a picture or a photo. White glass with the color on the icon and text, a thin rim and a
+   soft shadow, so it reads over anything. No blur: a grid holds dozens. */
+.j-chip.j-glass {
+  border: 1px solid var(--glass-rim);
+  background: var(--glass-chip);
+  box-shadow: var(--shadow-soft);
+  color: var(--hue-deep, var(--ink));
+  -webkit-backdrop-filter: none;
+  backdrop-filter: none;
 }
 
 /* Link: underlined text, for a small step aside (help, later, more). On an a or a button, with an icon before the

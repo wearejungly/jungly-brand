@@ -2,6 +2,11 @@
 
 Changes to the `@wearejungly/brand` package. Versions follow [semver](https://semver.org): removing or renaming a token, part or export is a major change.
 
+## 1.2.0
+
+- New `.j-button.j-glass`: a button on the ground lets the blobs show through its fill, blurred, and keeps its edge and floor. New tokens `--glass-fill-light` and `--glass-fill-dark` say how much of the fill shows.
+- New `.j-chip.j-glass`: a chip that tells on a picture or a photo, near-white glass with its color on the icon and text. New token `--glass-chip`.
+
 ## 1.1.0
 
 - New `.j-link`: underlined ink text with the full tap height, for a small step aside (help, later, more), on an `a` or a `button`. With `.j-inline` it sits inside a sentence, in its type, with no extra height.

@@ -48,6 +48,8 @@ export type UI = {
   button: number;
   shadow: { soft: Shadow; float: Shadow };
   glass: { light: number; dark: number; rim: { light: number; dark: number }; blur: number };
+  glass_fill: { light: number; dark: number };
+  glass_chip: number;
   blobs: { hue: string; light: string }[];
   quote: string;
 };

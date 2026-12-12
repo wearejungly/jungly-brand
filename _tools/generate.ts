@@ -109,6 +109,9 @@ const vars = [
   ['glass', ld(rgba('#ffffff', U.glass.light), rgba(D.night, U.glass.dark))],
   ['glass-rim', ld(rgba('#ffffff', U.glass.rim.light), rgba('#ffffff', U.glass.rim.dark))],
   ['glass-blur', `blur(${U.glass.blur}px) saturate(1.8)`],
+  ['glass-chip', ld(rgba('#ffffff', U.glass_chip), rgba(D.night, U.glass_chip))],
+  ['glass-fill-light', `${Math.round(U.glass_fill.light * 100)}%`],
+  ['glass-fill-dark', `${Math.round(U.glass_fill.dark * 100)}%`],
   ...U.blobs.map((b, i) => [`blob-${i + 1}`, ld(b.light, P.hues[b.hue].dark.soft)]),
   ['quote', `var(--${U.quote}-soft)`],
   ['quote-edge', ld(P.hues[U.quote].light, P.hues[U.quote].rim)],
@@ -124,6 +127,9 @@ ${vars.map(([k, v]) => `  --${k}: ${v};`).join('\n')}
   :root {
     --glass: var(--surface);
     --glass-blur: none;
+    --glass-chip: var(--surface);
+    --glass-fill-light: 100%;
+    --glass-fill-dark: 100%;
   }
 }
 /* Character tiles from character() follow the theme. */

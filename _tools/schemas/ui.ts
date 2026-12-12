@@ -43,6 +43,8 @@ export const ui = z
         blur: px,
       })
       .strict(),
+    glass_fill: z.object({ light: alpha, dark: alpha }).strict(),
+    glass_chip: alpha,
     blobs: z.array(z.object({ hue, light: hex }).strict()).length(3),
     quote: hue,
   })
@@ -62,6 +64,41 @@ export const ui = z
       dark = over(D.night, u.glass.dark, '#ffffff');
     for (const k of ['ink', 'muted'] as const) need(L[k], light, AAA, ['glass', 'light'], `${k} on glass over black`);
     for (const k of ['text', 'muted'] as const) need(D[k], dark, AAA, ['glass', 'dark'], `${k} on glass over white`);
+    // A glass chip's text and icon in its hue, over black (light) and white (dark).
+    const chipL = over('#ffffff', u.glass_chip, '#000000'),
+      chipD = over(D.night, u.glass_chip, '#ffffff');
+    for (const [h, x] of Object.entries(P.hues)) {
+      need(x.deep, chipL, AAA, ['glass_chip'], `${h} deep on a glass chip over black`);
+      need(x.dark.deep, chipD, AAA, ['glass_chip'], `dark ${h} deep on a glass chip over white`);
+    }
+    // A glass button sits on the ground: its fill over the paper or a blob, with the button's text on it.
+    const ground = {
+      light: [L.paper, ...u.blobs.map((b) => b.light)],
+      dark: [D.night, ...u.blobs.map((b) => P.hues[b.hue].dark.soft)],
+    };
+    const fills: [string, string, string][] = [
+      ...Object.entries(P.hues).map(([h, x]): [string, string, string] => [h, x.light, x.light]),
+      ['plain', L.sand, D.raised],
+    ];
+    for (const [h, fl, fd] of fills) {
+      for (const g of ground.light)
+        need(
+          L.ink,
+          over(fl, u.glass_fill.light, g),
+          AAA,
+          ['glass_fill', 'light'],
+          `ink on a ${h} glass button over ${g}`,
+        );
+      const text = h === 'plain' ? D.text : L.ink;
+      for (const g of ground.dark)
+        need(
+          text,
+          over(fd, u.glass_fill.dark, g),
+          AAA,
+          ['glass_fill', 'dark'],
+          `text on a dark ${h} glass button over ${g}`,
+        );
+    }
     u.blobs.forEach((b, i) => {
       for (const k of ['ink', 'muted'] as const) need(L[k], b.light, AAA, ['blobs', i, 'light'], `${k} on the blob`);
       for (const k of ['text', 'muted'] as const)
