@@ -2,6 +2,16 @@
 
 Changes to the `@wearejungly/brand` package. Versions follow [semver](https://semver.org): removing or renaming a token, part or export is a major change.
 
+## 1.0.0
+
+How a part looks now says what it does: a button is raised, a chip you can tap is flat with a border, a chip that only tells is flat without one.
+
+- Removed `.j-tag` and `.j-badge`: use `.j-chip`. On a `span` it only tells (a soft fill, no border, smaller); on a `button`, link, `label` or a checkbox, radio or switch role it is a choice with a border in its own color.
+- New `.j-round` for an icon only: a round button as tall as a button (`.j-button.j-round`), or a round chip.
+- A chip's border is its own color instead of the neutral edge. A chosen chip with `data-hue` fills with that hue instead of ink.
+- Round icon buttons are chunky buttons now, not glass.
+- Removed `--glass-photo` and `glass.photo`: only badges used them.
+
 ## 0.5.0
 
 - New parts in `ui.css`: text fields (`.j-field`), labels (`.j-label`) and hints (`.j-hint`). Focus rings on fields are 3px ink, like the other parts.

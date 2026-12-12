@@ -107,7 +107,6 @@ const vars = [
   ...(['border', 'floor', 'target', 'button'] as const).map((k) => [k, `${U[k]}px`]),
   ...Object.entries(U.shadow).map(([k, v]) => [`shadow-${k}`, `0 ${v.y}px ${v.blur}px ${ld(v.light, v.dark)}`]),
   ['glass', ld(rgba('#ffffff', U.glass.light), rgba(D.night, U.glass.dark))],
-  ['glass-photo', ld(rgba('#ffffff', U.glass.photo), rgba(D.night, U.glass.photo))],
   ['glass-rim', ld(rgba('#ffffff', U.glass.rim.light), rgba('#ffffff', U.glass.rim.dark))],
   ['glass-blur', `blur(${U.glass.blur}px) saturate(1.8)`],
   ...U.blobs.map((b, i) => [`blob-${i + 1}`, ld(b.light, P.hues[b.hue].dark.soft)]),
@@ -124,7 +123,6 @@ ${vars.map(([k, v]) => `  --${k}: ${v};`).join('\n')}
 @media (prefers-reduced-transparency: reduce) {
   :root {
     --glass: var(--surface);
-    --glass-photo: var(--surface);
     --glass-blur: none;
   }
 }

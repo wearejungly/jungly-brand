@@ -11,9 +11,9 @@ button: 52
 shadow:
   soft: { y: 2, blur: 10, light: "#5a320a12", dark: "#0000004d" }
   float: { y: 10, blur: 30, light: "#5a320a1f", dark: "#00000066" }
-# Glass opacity: white in the light theme, night in the dark. photo is for badges on pictures. rim is the opacity
+# Glass opacity: white in the light theme, night in the dark. rim is the opacity
 # of the white edge on top, per theme. blur is px.
-glass: { light: 0.84, dark: 0.84, photo: 0.9, rim: { light: 0.8, dark: 0.16 }, blur: 22 }
+glass: { light: 0.84, dark: 0.84, rim: { light: 0.8, dark: 0.16 }, blur: 22 }
 # Three blobs behind the page. light is the light theme's color; the dark theme uses the hue's dark soft.
 blobs:
   - { hue: sun, light: "#ffdc85" }

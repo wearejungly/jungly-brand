@@ -14,5 +14,5 @@ These are examples, not a fixed set.
 - It is the top layer, in front of the plant.
 - It follows the [character style](../style/): ink outline 0.8, flat colors from the [palette](../../foundations/colors/).
 - Symbols like ? and ! are fine. Words and letters are not, so a sleeping plant gets a moon, not zZ.
-- It never repeats the plant's care state. Apps show that with tags and badges.
+- It never repeats the plant's care state. Apps show that with chips.
 - Below 96 px no accessory shows, because the box is too small to read.

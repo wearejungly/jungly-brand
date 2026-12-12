@@ -1,6 +1,6 @@
 # UI
 
-Playful and calm: a cream ground with three soft blobs, frosted glass on what floats, chunky buttons you press into a floor, and the plant's words in a green bubble. Text keeps AAA contrast on all of it.
+Playful and calm: a cream ground with three soft blobs, frosted glass on what floats, chunky buttons you press into a floor, flat chips, and the plant's words in a green bubble. Text keeps AAA contrast on all of it.
 
 Values live in [ui.yml](ui.yml) and become CSS variables in `tokens.css`. The parts are in [ui.css](ui.css), plain CSS classes for any framework. `npm run check` fails if text on glass or on a blob drops below AAA.
 
@@ -12,14 +12,24 @@ Values live in [ui.yml](ui.yml) and become CSS variables in `tokens.css`. The pa
 ## Layers
 
 - Long lists are solid surface cards with the quiet soft shadow (`.j-card`), so photos stand out and scrolling stays smooth.
-- Floating layers (tab bars, round icon buttons, sheets) are frosted glass with the float shadow (`.j-glass.j-float`). A few cards that sit on the ground can be glass too (`.j-card.j-glass`).
+- Floating layers (tab bars, sheets) are frosted glass with the float shadow (`.j-glass.j-float`). A few cards that sit on the ground can be glass too (`.j-card.j-glass`).
 - Glass is opaque enough for AAA text over anything, even a black or white photo. It turns solid for people who turn off transparency.
 
 ## Shape and space
 
-- One big radius for cards (`--radius-card`), a smaller one for bubbles, a small one for fields (`--radius-field`), and round pills for buttons, tags and chips.
+- One big radius for cards (`--radius-card`), a smaller one for bubbles, a small one for fields (`--radius-field`), and round pills for buttons and chips.
 - Generous space, so each card and control reads on its own: `--space-cards` between cards, `--space-card` inside one, `--space-buttons` between buttons, `--space-chips` between chips, `--space-rows` between rows, `--space-section` above a section heading.
 - Anything tapped is at least `--target` (44 px) in both directions.
+
+## What a part looks like says what it does
+
+| Look                            | What it does               | Part                        |
+| ------------------------------- | -------------------------- | --------------------------- |
+| raised, on a floor              | does something when tapped | button (`.j-button`)        |
+| flat, a border in its own color | a choice, or opens a tip   | chip you tap (`.j-chip`)    |
+| flat, a soft fill and no border | only tells                 | chip that tells (`.j-chip`) |
+
+Each comes as text, an icon and text, or an icon only. An icon only is round (`.j-round`) and has its name in `aria-label`.
 
 ## Buttons
 
@@ -27,22 +37,18 @@ Values live in [ui.yml](ui.yml) and become CSS variables in `tokens.css`. The pa
 - A common action is sand with the neutral edge. Any other takes the hue of what it does (`data-hue="sky"` for watering), with ink text in both themes. Danger is red.
 - Labels are one or two words on one line. A row of buttons wraps instead of breaking a label.
 - A button that doesn't apply now stays in place, greyed out (`disabled`).
+- An icon-only button is a circle as tall as a button: close, back, settings, add.
 
 ## The plant's words
 
 - What a plant says sits in a green bubble with a tail toward the plant (`.j-quote`).
 - The bubble is only for the plant's own words, never for anything people edit.
 
-## Tags, badges, chips
+## Chips
 
-| Part  | What it is                                   | Class      |
-| ----- | -------------------------------------------- | ---------- |
-| tag   | an icon and a word about the plant           | `.j-tag`   |
-| badge | an icon only, in a glass circle on a picture | `.j-badge` |
-| chip  | a choice you press                           | `.j-chip`  |
-
-- Each kind of tag takes the hue of what it means, the same on its tag, badge and filter chip. Tags are white with the hue on the word, the icon and the border.
-- A chosen chip turns ink, so the choice shows without color. Chips never use a dropdown: all options show at once.
+- A chip is flat. On a `button`, a link, a `label` or a checkbox, radio or switch role, it has a border in its own color and the full tap target. Anywhere else it only tells: a soft fill, no border and smaller.
+- A chip takes the hue of what it means (`data-hue`), the same wherever that meaning shows: on the plant card, on a picture, in a filter.
+- A chosen chip fills with its color, so the choice shows without color too. Chips never use a dropdown: all options show at once.
 - Where a meaning matters for safety, shape tells it too, not only color.
 
 ## Fields and hints
