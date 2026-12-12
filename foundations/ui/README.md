@@ -17,7 +17,7 @@ Values live in [ui.yml](ui.yml) and become CSS variables in `tokens.css`. The pa
 
 ## Shape and space
 
-- One big radius for cards (`--radius-card`), a smaller one for bubbles, and round pills for buttons, tags and chips.
+- One big radius for cards (`--radius-card`), a smaller one for bubbles, a small one for fields (`--radius-field`), and round pills for buttons, tags and chips.
 - Generous space, so each card and control reads on its own: `--space-cards` between cards, `--space-card` inside one, `--space-buttons` between buttons, `--space-chips` between chips, `--space-rows` between rows, `--space-section` above a section heading.
 - Anything tapped is at least `--target` (44 px) in both directions.
 
@@ -44,3 +44,17 @@ Values live in [ui.yml](ui.yml) and become CSS variables in `tokens.css`. The pa
 - Each kind of tag takes the hue of what it means, the same on its tag, badge and filter chip. Tags are white with the hue on the word, the icon and the border.
 - A chosen chip turns ink, so the choice shows without color. Chips never use a dropdown: all options show at once.
 - Where a meaning matters for safety, shape tells it too, not only color.
+
+## Fields and hints
+
+| Part  | What it is                                      | Class      |
+| ----- | ----------------------------------------------- | ---------- |
+| field | where people type or pick from a list           | `.j-field` |
+| label | a field's name, or the name of a group of chips | `.j-label` |
+| hint  | a short muted line under what it explains       | `.j-hint`  |
+
+- A field is as tall as a button, so a field and its button line up in a row. Put `.j-field` on the `input`, `select` or `textarea`, or on a box around an icon and an input, like a search.
+- Every field has a label above it, never only a placeholder. A field in a row with its own add button may keep the label for screen readers only.
+- A hint says why something is the way it is or what happens next, in one or two short sentences. Link it to its field or group with `aria-describedby`.
+- A hint sits right under what it explains. Its layout sets the space around it.
+- Placeholders and hints are muted, with AAA contrast like all text.

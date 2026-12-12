@@ -214,7 +214,8 @@ export const BRAND: Brand = {
   "ui": {
     "radius": {
       "card": 26,
-      "bubble": 20
+      "bubble": 20,
+      "field": 14
     },
     "space": {
       "section": 36,

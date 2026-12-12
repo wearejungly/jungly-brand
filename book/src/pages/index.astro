@@ -447,12 +447,26 @@ const media = (k: string) => `${C[k].media.slice(0, 3).join(', ')}${C[k].media.l
                       </button>
                     ))}
                   </div>
+                  <div>
+                    <label class="j-label" for={`ui-name-${scheme}`}>
+                      Name
+                    </label>
+                    <input
+                      class="j-field"
+                      id={`ui-name-${scheme}`}
+                      placeholder="For example, Fern"
+                      aria-describedby={`ui-hint-${scheme}`}
+                    />
+                    <p class="j-hint ui-hint" id={`ui-hint-${scheme}`}>
+                      Only you see it, on the card and in reminders.
+                    </p>
+                  </div>
                 </div>
                 <figcaption>
                   <b>{scheme === 'light' ? 'Light' : 'Dark'}</b>
                   <span>
                     {scheme === 'light'
-                      ? 'Blobs on paper, a glass card, the quote, tags and badges, buttons on their floors, chips.'
+                      ? 'Blobs on paper, a glass card, the quote, tags and badges, buttons on their floors, chips, a field and its hint.'
                       : 'The same parts on the plum night. Buttons keep their light fills and ink text.'}
                   </span>
                 </figcaption>
@@ -460,9 +474,11 @@ const media = (k: string) => `${C[k].media.slice(0, 3).join(', ')}${C[k].media.l
             ))}
           </div>
           <ul class="cols">
-            {bullets(UI_MD, 'Layers', 'Buttons', "The plant's words", 'Tags, badges, chips').map((li) => (
-              <li>{li.map((p) => (p.bold ? <b>{p.text}</b> : p.text))}</li>
-            ))}
+            {bullets(UI_MD, 'Layers', 'Buttons', "The plant's words", 'Tags, badges, chips', 'Fields and hints').map(
+              (li) => (
+                <li>{li.map((p) => (p.bold ? <b>{p.text}</b> : p.text))}</li>
+              ),
+            )}
           </ul>
           <p class="src">
             <a href={source(UI_MD)}>The UI rules</a>
@@ -1123,6 +1139,9 @@ const media = (k: string) => `${C[k].media.slice(0, 3).join(', ')}${C[k].media.l
   .ui-btns {
     gap: var(--space-buttons);
     margin-top: 0;
+  }
+  .ui-hint {
+    margin-top: 6px;
   }
   .m-note {
     display: flex;

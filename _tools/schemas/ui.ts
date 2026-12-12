@@ -28,7 +28,7 @@ const over = (fg: string, a: number, bg: string) =>
 
 export const ui = z
   .object({
-    radius: z.object({ card: px, bubble: px }).strict(),
+    radius: z.object({ card: px, bubble: px, field: px }).strict(),
     space: z.object({ section: px, cards: px, card: px, buttons: px, rows: px, chips: px }).strict(),
     border: px,
     floor: px,

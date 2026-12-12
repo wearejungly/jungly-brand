@@ -67,6 +67,7 @@
   --type-small: 600 0.882rem/1.45 var(--font);
   --radius-card: 26px;
   --radius-bubble: 20px;
+  --radius-field: 14px;
   --space-section: 36px;
   --space-cards: 24px;
   --space-card: 20px;
