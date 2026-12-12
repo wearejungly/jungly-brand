@@ -246,7 +246,6 @@ export const BRAND: Brand = {
     "glass": {
       "light": 0.84,
       "dark": 0.84,
-      "photo": 0.9,
       "rim": {
         "light": 0.8,
         "dark": 0.16

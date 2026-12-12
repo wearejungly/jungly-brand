@@ -1,6 +1,6 @@
 # Colors
 
-Warm cream paper, dark brown ink, a deep jungle green for the brand, and bright hues that each mean one thing in tags, icons and buttons. Every text color passes WCAG AAA.
+Warm cream paper, dark brown ink, a deep jungle green for the brand, and bright hues that each mean one thing in chips, icons and buttons. Every text color passes WCAG AAA.
 
 ![The Jungly palette](palette.svg)
 
@@ -8,7 +8,7 @@ Values live in [colors.yml](colors.yml). `npm run palette` redraws the image. `n
 
 ## What each hue means
 
-In tags, icons and buttons, each hue means one thing. The meanings are in [colors.yml](colors.yml) and on the image above. An action takes the color of what it does, so "Watered" is sky.
+In chips, icons and buttons, each hue means one thing. The meanings are in [colors.yml](colors.yml) and on the image above. An action takes the color of what it does, so "Watered" is sky.
 
 ## Steps
 
@@ -19,7 +19,7 @@ In tags, icons and buttons, each hue means one thing. The meanings are in [color
 | bright | Leaves, pots, fills             |
 | rim    | Pot rims, darker parts          |
 | edge   | Button edges and floors         |
-| deep   | Text, icons, tags               |
+| deep   | Text, icons, chips              |
 
 Deep text passes AAA (7:1) on its own soft step and on paper. White text on deep passes too. Ink passes AAA on light, so buttons use ink text. Edge is 3:1 or more on paper, surface and sand. The dark theme has its own soft and deep, below.
 
@@ -37,7 +37,7 @@ The dark theme keeps every hue and swaps only what sits behind and on top of tex
 
 - **Night** is the page, **surface** and **raised** are cards and sheets on it.
 - **Text** is for text and icons, **muted** for secondary text, **edge** for control borders (3:1 or more on night). Text and muted pass AAA on night, surface and raised.
-- Each hue has a **dark soft** for tiles and a **dark deep** for text and tags. Dark deep passes AAA on dark soft, night, surface and raised.
+- Each hue has a **dark soft** for tiles and a **dark deep** for text and chips. Dark deep passes AAA on dark soft, night, surface and raised.
 - Light, bright, rim and edge stay the same, so characters and buttons look the same in both themes.
 
 ## Pots and tiles

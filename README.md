@@ -19,7 +19,7 @@ npm install @wearejungly/brand
 ```js
 import "@wearejungly/brand/tokens.css"; // colors and type as CSS variables, light and dark
 import "@wearejungly/brand/fonts.css"; // Nunito
-import "@wearejungly/brand/ui.css"; // optional: buttons, glass, tags and the other UI parts
+import "@wearejungly/brand/ui.css"; // optional: buttons, chips, glass and the other UI parts
 import { character, colors, ui } from "@wearejungly/brand";
 
 el.innerHTML = character({ plant: "split", potHue: "coral", watering: "dry", size: 96 });

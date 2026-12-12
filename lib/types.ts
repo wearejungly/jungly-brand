@@ -47,7 +47,7 @@ export type UI = {
   target: number;
   button: number;
   shadow: { soft: Shadow; float: Shadow };
-  glass: { light: number; dark: number; photo: number; rim: { light: number; dark: number }; blur: number };
+  glass: { light: number; dark: number; rim: { light: number; dark: number }; blur: number };
   blobs: { hue: string; light: string }[];
   quote: string;
 };

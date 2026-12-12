@@ -81,7 +81,6 @@
   --shadow-soft: 0 2px 10px light-dark(#5a320a12, #0000004d);
   --shadow-float: 0 10px 30px light-dark(#5a320a1f, #00000066);
   --glass: light-dark(rgb(255 255 255 / 0.84), rgb(26 21 36 / 0.84));
-  --glass-photo: light-dark(rgb(255 255 255 / 0.9), rgb(26 21 36 / 0.9));
   --glass-rim: light-dark(rgb(255 255 255 / 0.8), rgb(255 255 255 / 0.16));
   --glass-blur: blur(22px) saturate(1.8);
   --blob-1: light-dark(#ffdc85, #4a3d1c);
@@ -94,7 +93,6 @@
 @media (prefers-reduced-transparency: reduce) {
   :root {
     --glass: var(--surface);
-    --glass-photo: var(--surface);
     --glass-blur: none;
   }
 }

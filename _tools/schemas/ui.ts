@@ -39,7 +39,6 @@ export const ui = z
       .object({
         light: alpha,
         dark: alpha,
-        photo: alpha,
         rim: z.object({ light: alpha, dark: alpha }).strict(),
         blur: px,
       })
@@ -63,17 +62,6 @@ export const ui = z
       dark = over(D.night, u.glass.dark, '#ffffff');
     for (const k of ['ink', 'muted'] as const) need(L[k], light, AAA, ['glass', 'light'], `${k} on glass over black`);
     for (const k of ['text', 'muted'] as const) need(D[k], dark, AAA, ['glass', 'dark'], `${k} on glass over white`);
-    // Badge icons on pictures: 3:1 for icons.
-    for (const [name, h] of Object.entries(P.hues)) {
-      need(h.deep, over('#ffffff', u.glass.photo, '#000000'), 3, ['glass', 'photo'], `${name} deep on photo glass`);
-      need(
-        h.dark.deep,
-        over(D.night, u.glass.photo, '#ffffff'),
-        3,
-        ['glass', 'photo'],
-        `${name} dark deep on photo glass`,
-      );
-    }
     u.blobs.forEach((b, i) => {
       for (const k of ['ink', 'muted'] as const) need(L[k], b.light, AAA, ['blobs', i, 'light'], `${k} on the blob`);
       for (const k of ['text', 'muted'] as const)

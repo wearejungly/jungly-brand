@@ -1,9 +1,10 @@
 /*! Jungly · Copyright (c) 2026 Zarema Khalilova. Use unchanged to refer to Jungly; all other rights reserved. See LICENSE. */
 /* The Jungly UI parts, framework-free. Needs tokens.css. Rules are in README.md next to this file.
-   data-hue="<hue>" gives a button, tag, badge or chip its hue. */
+   data-hue="<hue>" gives a button or chip its hue. How a part looks says what it does: a button is raised, a chip
+   you can tap is flat with a border, a chip that only tells is flat without one. */
 
 /* A part takes a hue only from its own data-hue, never from a parent's. */
-:is(.j-button, .j-tag, .j-badge, .j-chip):not([data-hue]) {
+:is(.j-button, .j-chip):not([data-hue]) {
   --hue-soft: initial;
   --hue-light: initial;
   --hue-edge: initial;
@@ -73,13 +74,13 @@
   -webkit-backdrop-filter: var(--glass-blur);
   backdrop-filter: var(--glass-blur);
 }
-/* What floats over the page: tab bars, round icon buttons, sheets. */
+/* What floats over the page: tab bars, sheets. */
 .j-float {
   box-shadow: var(--shadow-float);
 }
 
 /* Buttons: a light fill, a darker edge and a floor the button drops onto when pressed. Without data-hue it is a
-   common action on sand. */
+   common action on sand. Text, an icon and text, or an icon only with j-round. */
 .j-button {
   display: inline-flex;
   align-items: center;
@@ -112,6 +113,11 @@
   opacity: 0.45;
   cursor: default;
 }
+/* An icon only: a circle as tall as a button. Its name goes in aria-label. */
+.j-button.j-round {
+  width: var(--button);
+  padding: 0;
+}
 
 /* The plant's own words: a green bubble with its tail at the top left. Never editable. */
 .j-quote {
@@ -140,54 +146,45 @@
   transform: rotate(45deg);
 }
 
-/* Tag: an icon and a word about the plant. White, with the hue on the word, the icon and the border. */
-.j-tag {
-  display: inline-flex;
-  align-items: center;
-  gap: 0.35em;
-  min-height: var(--target);
-  padding: 6px 14px 6px 10px;
-  border: var(--border) solid currentColor;
-  border-radius: 999px;
-  background: var(--surface);
-  color: var(--hue-deep, var(--ink));
-  font: var(--type-label);
-  font-weight: 900;
-  white-space: nowrap;
-}
-
-/* Badge: an icon only, in a round glass circle on a picture. */
-.j-badge {
-  display: inline-grid;
-  place-items: center;
-  width: 36px;
-  height: 36px;
-  border: var(--border) solid var(--surface);
-  border-radius: 50%;
-  background: var(--glass-photo);
-  box-shadow: 0 1px 6px rgb(0 0 0 / 0.16);
-  color: var(--hue-deep, var(--ink));
-}
-
-/* Chip: a choice you press. Chosen, it turns ink. With data-hue its word takes the hue. */
+/* Chip: flat, a pill of text, an icon and text, or an icon only with j-round. With data-hue it takes the hue of
+   what it means. One that only tells is a soft fill with no border, and small: nothing to tap. */
 .j-chip {
   display: inline-flex;
   align-items: center;
+  justify-content: center;
   gap: 0.35em;
+  min-height: 32px;
+  padding: 4px 12px;
+  border-radius: 999px;
+  background: var(--hue-soft, var(--raised));
+  color: var(--hue-deep, var(--ink));
+  font: var(--type-label);
+  white-space: nowrap;
+}
+.j-chip.j-round {
+  width: 32px;
+  padding: 0;
+}
+/* One you can tap: a border in its own color, and a full tap target. Chosen, it fills with that color, so the choice
+   shows without color too. */
+.j-chip:is(button, a, label, [role='button'], [role='checkbox'], [role='radio'], [role='switch']) {
   min-width: var(--target);
   min-height: var(--target);
   padding: 8px 16px;
-  border: var(--border) solid var(--edge);
-  border-radius: 999px;
+  border: var(--border) solid currentColor;
   background: var(--surface);
-  color: var(--hue-deep, var(--ink));
-  font: var(--type-label);
+  text-decoration: none;
   cursor: pointer;
 }
+.j-chip.j-round:is(button, a, label, [role='button'], [role='checkbox'], [role='radio'], [role='switch']) {
+  width: var(--target);
+  padding: 0;
+}
 .j-chip[aria-pressed='true'],
-.j-chip[aria-checked='true'] {
-  border-color: var(--ink);
-  background: var(--ink);
+.j-chip[aria-checked='true'],
+label.j-chip:has(input:checked) {
+  border-color: var(--hue-deep, var(--ink));
+  background: var(--hue-deep, var(--ink));
   color: var(--bg);
 }
 .j-chip:disabled {
@@ -257,7 +254,6 @@ textarea.j-field {
   margin-top: 6px;
 }
 
-.j-tag svg,
 .j-chip svg,
 .j-field svg,
 .j-button svg {
@@ -265,11 +261,11 @@ textarea.j-field {
   width: 18px;
   height: 18px;
 }
-.j-badge svg {
-  width: 20px;
-  height: 20px;
+.j-button.j-round svg {
+  width: 24px;
+  height: 24px;
 }
-:is(.j-button, .j-tag, .j-chip, .j-field):focus-visible,
+:is(.j-button, .j-chip, .j-field):focus-visible,
 .j-field:not(input, select, textarea):focus-within {
   outline: 3px solid var(--ink);
   outline-offset: 3px;

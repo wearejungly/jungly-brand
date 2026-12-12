@@ -285,22 +285,22 @@ const media = (k: string) => `${C[k].media.slice(0, 3).join(', ')}${C[k].media.l
           <h2>Colors</h2>
           <p class="lede">{intro(COLORS_MD).map((p: Piece) => (p.bold ? <b>{p.text}</b> : p.text))}</p>
           <div class="chips big">
-            <span class="j-tag" data-hue="sky">
+            <span class="j-chip" data-hue="sky">
               Watered
             </span>
-            <span class="j-tag" data-hue="coral">
+            <span class="j-chip" data-hue="coral">
               Dry
             </span>
-            <span class="j-tag" data-hue="sun">
+            <span class="j-chip" data-hue="sun">
               Too bright
             </span>
-            <span class="j-tag" data-hue="lilac">
+            <span class="j-chip" data-hue="lilac">
               Too dark
             </span>
-            <span class="j-tag" data-hue="jungle">
+            <span class="j-chip" data-hue="jungle">
               Healthy
             </span>
-            <span class="j-tag" data-hue="red">
+            <span class="j-chip" data-hue="red">
               Toxic to cats
             </span>
           </div>
@@ -419,14 +419,26 @@ const media = (k: string) => `${C[k].media.slice(0, 3).join(', ')}${C[k].media.l
                   <div class="j-card j-glass">
                     <div class="ui-pic">
                       <Character plant="prayer" potHue="lilac" watering="dry" size={150} tile={scheme} />
-                      <span class="j-badge ui-left" data-hue="coral" set:html={icon('drop')} />
-                      <span class="j-badge ui-right" data-hue="red" set:html={icon('paw')} />
+                      <span
+                        class="j-chip j-round ui-left"
+                        data-hue="coral"
+                        role="img"
+                        aria-label="Dry"
+                        set:html={icon('drop')}
+                      />
+                      <span
+                        class="j-chip j-round ui-right"
+                        data-hue="red"
+                        role="img"
+                        aria-label="Toxic to cats"
+                        set:html={icon('paw')}
+                      />
                     </div>
                     <div class="m-title">Calathea</div>
                     <div class="j-quote">My soil is dry. A drink, please!</div>
                     <div class="ui-row">
                       {UI_TAGS.map(([h, i, text]) => (
-                        <span class="j-tag" data-hue={h}>
+                        <span class="j-chip" data-hue={h}>
                           <Fragment set:html={icon(i)} />
                           {text}
                         </span>
@@ -439,6 +451,7 @@ const media = (k: string) => `${C[k].media.slice(0, 3).join(', ')}${C[k].media.l
                         {text}
                       </button>
                     ))}
+                    <button type="button" class="j-button j-round" aria-label="Close" set:html={icon('close')} />
                   </div>
                   <div class="ui-row">
                     {UI_CHIPS.map((text, i) => (
@@ -466,7 +479,7 @@ const media = (k: string) => `${C[k].media.slice(0, 3).join(', ')}${C[k].media.l
                   <b>{scheme === 'light' ? 'Light' : 'Dark'}</b>
                   <span>
                     {scheme === 'light'
-                      ? 'Blobs on paper, a glass card, the quote, tags and badges, buttons on their floors, chips, a field and its hint.'
+                      ? 'Blobs on paper, a glass card, the quote, chips that tell, buttons on their floors, chips to choose, a field and its hint.'
                       : 'The same parts on the plum night. Buttons keep their light fills and ink text.'}
                   </span>
                 </figcaption>
@@ -474,11 +487,9 @@ const media = (k: string) => `${C[k].media.slice(0, 3).join(', ')}${C[k].media.l
             ))}
           </div>
           <ul class="cols">
-            {bullets(UI_MD, 'Layers', 'Buttons', "The plant's words", 'Tags, badges, chips', 'Fields and hints').map(
-              (li) => (
-                <li>{li.map((p) => (p.bold ? <b>{p.text}</b> : p.text))}</li>
-              ),
-            )}
+            {bullets(UI_MD, 'Layers', 'Buttons', "The plant's words", 'Chips', 'Fields and hints').map((li) => (
+              <li>{li.map((p) => (p.bold ? <b>{p.text}</b> : p.text))}</li>
+            ))}
           </ul>
           <p class="src">
             <a href={source(UI_MD)}>The UI rules</a>
@@ -509,7 +520,7 @@ const media = (k: string) => `${C[k].media.slice(0, 3).join(', ')}${C[k].media.l
                         {spot}
                       </div>
                       <div class="chips">
-                        <span class="j-tag" data-hue={hue}>
+                        <span class="j-chip" data-hue={hue}>
                           {status}
                         </span>
                       </div>
@@ -520,7 +531,7 @@ const media = (k: string) => `${C[k].media.slice(0, 3).join(', ')}${C[k].media.l
               <figcaption>
                 <b>Plant list, light</b>
                 <span>
-                  Each container brings its own tile. Tags take the color of their meaning. Secondary lines are muted.
+                  Each container brings its own tile. Chips take the color of their meaning. Secondary lines are muted.
                 </span>
               </figcaption>
             </figure>
@@ -535,10 +546,10 @@ const media = (k: string) => `${C[k].media.slice(0, 3).join(', ')}${C[k].media.l
                   Living room window
                 </div>
                 <div class="chips">
-                  <span class="j-tag" data-hue="sun">
+                  <span class="j-chip" data-hue="sun">
                     Too bright
                   </span>
-                  <span class="j-tag" data-hue="sky">
+                  <span class="j-chip" data-hue="sky">
                     Watered 3 days ago
                   </span>
                 </div>
@@ -1120,7 +1131,7 @@ const media = (k: string) => `${C[k].media.slice(0, 3).join(', ')}${C[k].media.l
     width: fit-content;
     margin: 0 auto 8px;
   }
-  .ui-pic .j-badge {
+  .ui-pic .j-chip {
     position: absolute;
     bottom: 6px;
   }
