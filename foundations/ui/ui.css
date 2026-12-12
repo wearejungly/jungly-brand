@@ -199,6 +199,7 @@
    As tall as a button, so a field and its button line up in a row. */
 .j-field {
   box-sizing: border-box;
+  display: block;
   width: 100%;
   min-width: 0;
   min-height: var(--button);
@@ -216,6 +217,7 @@ textarea.j-field {
   display: flex;
   align-items: center;
   gap: 8px;
+  padding-block: 0;
   color: var(--muted);
 }
 .j-field:not(input, select, textarea) input {
