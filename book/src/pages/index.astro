@@ -453,6 +453,16 @@ const media = (k: string) => `${C[k].media.slice(0, 3).join(', ')}${C[k].media.l
                     ))}
                     <button type="button" class="j-button j-round" aria-label="Close" set:html={icon('close')} />
                   </div>
+                  <div class="ui-row ui-links">
+                    <button type="button" class="j-link">
+                      <Fragment set:html={icon('help')} />
+                      How?
+                    </button>
+                    <button type="button" class="j-link">
+                      <Fragment set:html={icon('skip')} />
+                      Tomorrow
+                    </button>
+                  </div>
                   <div class="ui-row">
                     {UI_CHIPS.map((text, i) => (
                       <button type="button" class="j-chip" aria-pressed={i === 0 ? 'true' : 'false'}>
@@ -471,7 +481,10 @@ const media = (k: string) => `${C[k].media.slice(0, 3).join(', ')}${C[k].media.l
                       aria-describedby={`ui-hint-${scheme}`}
                     />
                     <p class="j-hint" id={`ui-hint-${scheme}`}>
-                      Only you see it, on the card and in reminders.
+                      Only you see it, on the card and in reminders.{' '}
+                      <a class="j-link j-inline" href="#ui">
+                        Privacy
+                      </a>
                     </p>
                   </div>
                 </div>
@@ -479,7 +492,7 @@ const media = (k: string) => `${C[k].media.slice(0, 3).join(', ')}${C[k].media.l
                   <b>{scheme === 'light' ? 'Light' : 'Dark'}</b>
                   <span>
                     {scheme === 'light'
-                      ? 'Blobs on paper, a glass card, the quote, chips that tell, buttons on their floors, chips to choose, a field and its hint.'
+                      ? 'Blobs on paper, a glass card, the quote, chips that tell, buttons on their floors, links, chips to choose, a field and its hint with a link in it.'
                       : 'The same parts on the plum night. Buttons keep their light fills and ink text.'}
                   </span>
                 </figcaption>
@@ -487,9 +500,11 @@ const media = (k: string) => `${C[k].media.slice(0, 3).join(', ')}${C[k].media.l
             ))}
           </div>
           <ul class="cols">
-            {bullets(UI_MD, 'Layers', 'Buttons', "The plant's words", 'Chips', 'Fields and hints').map((li) => (
-              <li>{li.map((p) => (p.bold ? <b>{p.text}</b> : p.text))}</li>
-            ))}
+            {bullets(UI_MD, 'Layers', 'Buttons', "The plant's words", 'Chips', 'Links', 'Fields and hints').map(
+              (li) => (
+                <li>{li.map((p) => (p.bold ? <b>{p.text}</b> : p.text))}</li>
+              ),
+            )}
           </ul>
           <p class="src">
             <a href={source(UI_MD)}>The UI rules</a>
@@ -1150,6 +1165,9 @@ const media = (k: string) => `${C[k].media.slice(0, 3).join(', ')}${C[k].media.l
   .ui-btns {
     gap: var(--space-buttons);
     margin-top: 0;
+  }
+  .ui-links {
+    gap: 1rem;
   }
   .m-note {
     display: flex;
