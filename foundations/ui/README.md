@@ -56,5 +56,5 @@ Values live in [ui.yml](ui.yml) and become CSS variables in `tokens.css`. The pa
 - A field is as tall as a button, so a field and its button line up in a row. Put `.j-field` on the `input`, `select` or `textarea`, or on a box around an icon and an input, like a search.
 - Every field has a label above it, never only a placeholder. A field in a row with its own add button may keep the label for screen readers only.
 - A hint says why something is the way it is or what happens next, in one or two short sentences. Link it to its field or group with `aria-describedby`.
-- A hint sits right under what it explains. Its layout sets the space around it.
+- A hint sits right under what it explains: as close to its field as the label is. Elsewhere its layout sets the space around it.
 - Placeholders and hints are muted, with AAA contrast like all text.

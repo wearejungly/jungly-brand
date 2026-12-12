@@ -457,7 +457,7 @@ const media = (k: string) => `${C[k].media.slice(0, 3).join(', ')}${C[k].media.l
                       placeholder="For example, Fern"
                       aria-describedby={`ui-hint-${scheme}`}
                     />
-                    <p class="j-hint ui-hint" id={`ui-hint-${scheme}`}>
+                    <p class="j-hint" id={`ui-hint-${scheme}`}>
                       Only you see it, on the card and in reminders.
                     </p>
                   </div>
@@ -1139,9 +1139,6 @@ const media = (k: string) => `${C[k].media.slice(0, 3).join(', ')}${C[k].media.l
   .ui-btns {
     gap: var(--space-buttons);
     margin-top: 0;
-  }
-  .ui-hint {
-    margin-top: 6px;
   }
   .m-note {
     display: flex;

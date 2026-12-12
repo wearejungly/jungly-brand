@@ -244,11 +244,15 @@ textarea.j-field {
   color: var(--ink);
   font: var(--type-label);
 }
-/* Hint: a short muted line under what it explains. Space around it comes from its layout. */
+/* Hint: a short muted line under what it explains. Right under a field it keeps a label's gap; elsewhere its
+   layout sets the space. */
 .j-hint {
   margin: 0;
   color: var(--muted);
   font: var(--type-small);
+}
+.j-field + .j-hint {
+  margin-top: 6px;
 }
 
 .j-tag svg,
