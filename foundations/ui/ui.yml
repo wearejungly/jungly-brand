@@ -1,0 +1,23 @@
+# The Jungly UI: shape, space, depth, glass and the ground. Docs are in README.md next to this file.
+# Sizes are px at the default text size.
+radius: { card: 26, bubble: 20 }
+space: { section: 36, cards: 24, card: 20, buttons: 14, rows: 12, chips: 10 }
+# Control borders, the button floor, the smallest tap target and a button's height.
+border: 2
+floor: 4
+target: 44
+button: 52
+# Shadow colors are #rrggbbaa, one per theme.
+shadow:
+  soft: { y: 2, blur: 10, light: "#5a320a12", dark: "#0000004d" }
+  float: { y: 10, blur: 30, light: "#5a320a1f", dark: "#00000066" }
+# Glass opacity: white in the light theme, night in the dark. photo is for badges on pictures. rim is the opacity
+# of the white edge on top, per theme. blur is px.
+glass: { light: 0.84, dark: 0.84, photo: 0.9, rim: { light: 0.8, dark: 0.16 }, blur: 22 }
+# Three blobs behind the page. light is the light theme's color; the dark theme uses the hue's dark soft.
+blobs:
+  - { hue: sun, light: "#ffdc85" }
+  - { hue: jungle, light: "#a1e0bc" }
+  - { hue: sky, light: "#aed7f7" }
+# The hue of the plant's own words.
+quote: jungle

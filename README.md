@@ -4,7 +4,7 @@ How Jungly looks. Apps, websites, stickers and content build their visuals from 
 
 | Path           | What                                                                 |
 | -------------- | -------------------------------------------------------------------- |
-| `foundations/` | Brand-wide basics: colors, type, logo                                |
+| `foundations/` | Brand-wide basics: colors, type, logo, UI                            |
 | `characters/`  | The plant characters: a constructor of parts, picked by plant data   |
 | `lib/`         | The package code: the character builder and the generated brand data |
 
@@ -19,13 +19,15 @@ npm install @wearejungly/brand
 ```js
 import "@wearejungly/brand/tokens.css"; // colors and type as CSS variables, light and dark
 import "@wearejungly/brand/fonts.css"; // Nunito
-import { character, colors } from "@wearejungly/brand";
+import "@wearejungly/brand/ui.css"; // optional: buttons, glass, tags and the other UI parts
+import { character, colors, ui } from "@wearejungly/brand";
 
 el.innerHTML = character({ plant: "split", potHue: "coral", watering: "dry", size: 96 });
 ```
 
 - `character()` returns an SVG string. Plant data picks the props: see [characters/](characters/). Its tile follows the theme when the page loads `tokens.css` and stays light elsewhere. `characterLayers()` returns the drawing without the `<svg>` element, to place it inside your own.
-- `tokens.css` sets `--bg`, `--surface`, `--raised`, `--ink`, `--muted`, `--edge`, each hue's `--<hue>-soft` and `--<hue>-deep` (both follow the theme) and `--<hue>-light`, `-bright`, `-rim`, plus `--font` and `--type-<step>` for `font:`.
+- `tokens.css` sets `--bg`, `--surface`, `--raised`, `--ink`, `--muted`, `--edge`, each hue's `--<hue>-soft` and `--<hue>-deep` (both follow the theme) and `--<hue>-light`, `-bright`, `-rim`, `-edge`, plus `--font` and `--type-<step>` for `font:`. The UI tokens (radius, space, shadows, glass, blobs) are listed in [foundations/ui/](foundations/ui/).
+- `ui.css` styles the UI parts with `j-` classes, for example `<button class="j-button" data-hue="sky">`.
 - Files are under `@wearejungly/brand/foundations/…` and `@wearejungly/brand/characters/…`, for example the logo at `foundations/logo/lockup-jungly.svg`.
 
 Releases are listed in [CHANGELOG.md](CHANGELOG.md). To release, raise the version in `package.json` and the changelog in a PR, then push the tag `v<version>` from `main`: the release workflow publishes it.

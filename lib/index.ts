@@ -8,3 +8,4 @@ export type * from './types.ts';
 
 export const colors = BRAND.colors;
 export const type = BRAND.type;
+export const ui = BRAND.ui;

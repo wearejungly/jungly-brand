@@ -1,4 +1,4 @@
-// Schema for foundations/colors/colors.yml, with hues in five steps, neutrals, and the dark theme. Text colors must
+// Schema for foundations/colors/colors.yml, with hues in six steps, neutrals, and the dark theme. Text colors must
 // pass WCAG AAA in both themes.
 import { z } from 'zod';
 import { contrast } from '../contrast.ts';
@@ -13,6 +13,7 @@ const hue = z
     light: hex,
     bright: hex,
     rim: hex,
+    edge: hex,
     deep: hex,
     dark: z.object({ soft: hex, deep: hex }).strict(),
   })
@@ -43,9 +44,15 @@ export const colors = z
     need(d.edge, d.night, 3, ['neutral_dark', 'edge'], 'edge on night');
     for (const [name, h] of Object.entries(p.hues)) {
       need(h.dark.deep, h.dark.soft, AAA, ['hues', name, 'dark', 'deep'], 'dark deep on dark soft');
-      need(h.dark.deep, d.night, AAA, ['hues', name, 'dark', 'deep'], 'dark deep on night');
+      // Night is the page, surface and raised hold tags and chips.
+      for (const k of ['night', 'surface', 'raised'] as const)
+        need(h.dark.deep, d[k], AAA, ['hues', name, 'dark', 'deep'], `dark deep on ${k}`);
       need(h.deep, h.soft, AAA, ['hues', name, 'deep'], 'deep on soft');
       need(h.deep, p.neutral.paper, AAA, ['hues', name, 'deep'], 'deep on paper');
       need('#ffffff', h.deep, AAA, ['hues', name, 'deep'], 'white on deep');
+      // Buttons: ink on the light fill, and an edge that shows on every light ground.
+      need(p.neutral.ink, h.light, AAA, ['hues', name, 'light'], 'ink on light');
+      for (const k of ['paper', 'surface', 'sand'] as const)
+        need(h.edge, p.neutral[k], 3, ['hues', name, 'edge'], `edge on ${k}`);
     }
   });

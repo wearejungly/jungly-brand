@@ -2,6 +2,13 @@
 
 Changes to the `@wearejungly/brand` package. Versions follow [semver](https://semver.org): removing or renaming a token, part or export is a major change.
 
+## 0.4.0
+
+- New UI foundations in `foundations/ui/`: radius, space, shadows, glass, the blobs behind the page and the plant's quote bubble, as CSS variables in `tokens.css`.
+- New `ui.css` (`@wearejungly/brand/ui.css`) with plain CSS parts: chunky buttons, cards, glass, the quote, tags, badges and chips. `data-hue` picks a part's hue.
+- Each hue has a new `edge` step (`--<hue>-edge`) for button edges and floors.
+- Buttons are a hue's light step with ink text, instead of deep with white text.
+
 ## 0.3.0
 
 - The neutrals are warmer: cream paper, brown ink, beige sand and stone, and a plum night in the dark theme. Each hue's dark soft step is re-picked for the plum night. Character outlines, faces and the logo use the new ink. Token names are the same.

@@ -28,21 +28,7 @@ export const CANVAS = read('characters/canvas/canvas.svg')
   .replace(/width="\d+" height="\d+"/, 'class="canvas"');
 
 export const HUES = Object.keys(P.hues) as Hue[];
-export const STEPS = ['soft', 'light', 'bright', 'rim', 'deep'] as const;
-export type Theme = 'theme' | 'light' | 'dark';
-
-// A chip's colors: follow the page theme, or stay fixed inside a light or dark mockup.
-export function chipStyle(h: Hue, mode: Theme = 'theme') {
-  const x = P.hues[h];
-  const [bg, fg] =
-    mode === 'theme'
-      ? [`var(--${h}-soft)`, `var(--${h}-deep)`]
-      : mode === 'light'
-        ? [x.soft, x.deep]
-        : [x.dark.soft, x.dark.deep];
-  return `background:${bg};color:${fg}`;
-}
-
+export const STEPS = ['soft', 'light', 'bright', 'rim', 'edge', 'deep'] as const;
 // Content for the sections.
 export const LINEUP: CharacterProps[] = [
   { plant: 'split', potHue: 'coral', watering: 'watered' },
@@ -106,6 +92,29 @@ export const PLANT_LIST: [CharacterProps, string, string, Hue, string][] = [
   [{ plant: 'heart', container: 'jar', watering: 'watered' }, 'Pothos cutting', 'Kitchen', 'sky', 'Watered'],
   [{ plant: 'succulent', container: 'mount', light: 'low' }, 'Air plant', 'Hallway', 'lilac', 'Too dark'],
 ];
+
+// Line icons for the UI examples, drawn in the text color.
+const ICONS = {
+  drop: '<path d="M12 3c3.5 4.2 6 7.6 6 11a6 6 0 0 1-12 0c0-3.4 2.5-6.8 6-11z"/>',
+  sun: '<circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/>',
+  paw: '<circle cx="6.5" cy="10" r="1.8"/><circle cx="10" cy="5.5" r="1.8"/><circle cx="15" cy="5.5" r="1.8"/><circle cx="18.5" cy="10" r="1.8"/><path d="M8 18c0-3.5 2-6 4.5-6S17 14.5 17 18c0 2-2 2.5-4.5 2S8 20 8 18z"/>',
+  leaf: '<path d="M5 19C5 11 10 5 19 5c0 9-6 14-14 14z"/><path d="M5 19l8-8"/>',
+};
+export const icon = (name: keyof typeof ICONS) =>
+  `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${ICONS[name]}</svg>`;
+export const UI_TAGS: [Hue, keyof typeof ICONS, string][] = [
+  ['coral', 'drop', 'Dry'],
+  ['sun', 'sun', 'Too bright'],
+  ['red', 'paw', 'Toxic to cats'],
+];
+// A button's hue, or none for a common action.
+export const UI_BUTTONS: [Hue | undefined, string][] = [
+  ['sky', 'Watered'],
+  ['jungle', 'Done'],
+  [undefined, 'Change card'],
+  ['red', 'Remove'],
+];
+export const UI_CHIPS = ['Window', 'Shelf', 'Floor'];
 
 // Rule text comes straight from the READMEs, so the book never restates a rule in its own words.
 // A piece of text, bold or not. Links keep their words, code keeps its text.
