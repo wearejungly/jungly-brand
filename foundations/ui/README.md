@@ -13,6 +13,7 @@ Values live in [ui.yml](ui.yml) and become CSS variables in `tokens.css`. The pa
 
 - Long lists are solid surface cards with the quiet soft shadow (`.j-card`), so photos stand out and scrolling stays smooth.
 - Floating layers (tab bars, sheets) are frosted glass with the float shadow (`.j-glass.j-float`). A few cards that sit on the ground can be glass too (`.j-card.j-glass`).
+- Glass is for what sits on an interesting background: the ground with its blobs, a picture or a photo. A button on the ground can be glass (`.j-button.j-glass`), and so can a chip that tells on a picture (`.j-chip.j-glass`).
 - Glass is opaque enough for AAA text over anything, even a black or white photo. It turns solid for people who turn off transparency.
 
 ## Shape and space
@@ -39,6 +40,7 @@ Buttons and chips come as text, an icon and text, or an icon only. An icon only 
 - Labels are one or two words on one line. A row of buttons wraps instead of breaking a label.
 - A button that doesn't apply now stays in place, greyed out (`disabled`).
 - An icon-only button is a circle as tall as a button: close, back, settings, add.
+- A glass button (`.j-button.j-glass`) sits on the ground and lets the blobs show through its fill, blurred. It keeps its edge and floor, and its text keeps AAA over the paper and every blob.
 
 ## The plant's words
 
@@ -50,6 +52,7 @@ Buttons and chips come as text, an icon and text, or an icon only. An icon only 
 - A chip is flat. On a `button`, a link, a `label` or a checkbox, radio or switch role, it has a border in its own color and the full tap target. Anywhere else it only tells: a soft fill, no border and smaller.
 - A chip takes the hue of what it means (`data-hue`), the same wherever that meaning shows: on the plant card, on a picture, in a filter.
 - A chosen chip fills with its color, so the choice shows without color too. Chips never use a dropdown: all options show at once.
+- On a picture or a photo, a chip that tells is glass (`.j-chip.j-glass`): near-white with its color on the icon and text, a thin rim and a soft shadow. It has no blur, since a grid holds dozens.
 - Where a meaning matters for safety, shape tells it too, not only color.
 
 ## Links
