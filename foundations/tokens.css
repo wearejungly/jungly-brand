@@ -91,6 +91,7 @@
   --blob-3: light-dark(#aed7f7, #22344a);
   --quote: var(--jungle-soft);
   --quote-edge: light-dark(#94dcb3, #16804b);
+  --quote-mark: var(--jungle-bright);
 }
 /* Glass turns solid for people who turn off transparency. */
 @media (prefers-reduced-transparency: reduce) {
@@ -112,11 +113,11 @@
 [data-tile=earth] { fill: var(--earth-soft); }
 [data-tile=red] { fill: var(--red-soft); }
 /* data-hue gives a UI part its hue (ui.css). */
-[data-hue=jungle] { --hue-soft: var(--jungle-soft); --hue-light: var(--jungle-light); --hue-edge: var(--jungle-edge); --hue-deep: var(--jungle-deep); }
-[data-hue=sky] { --hue-soft: var(--sky-soft); --hue-light: var(--sky-light); --hue-edge: var(--sky-edge); --hue-deep: var(--sky-deep); }
-[data-hue=coral] { --hue-soft: var(--coral-soft); --hue-light: var(--coral-light); --hue-edge: var(--coral-edge); --hue-deep: var(--coral-deep); }
-[data-hue=sun] { --hue-soft: var(--sun-soft); --hue-light: var(--sun-light); --hue-edge: var(--sun-edge); --hue-deep: var(--sun-deep); }
-[data-hue=lilac] { --hue-soft: var(--lilac-soft); --hue-light: var(--lilac-light); --hue-edge: var(--lilac-edge); --hue-deep: var(--lilac-deep); }
-[data-hue=pink] { --hue-soft: var(--pink-soft); --hue-light: var(--pink-light); --hue-edge: var(--pink-edge); --hue-deep: var(--pink-deep); }
-[data-hue=earth] { --hue-soft: var(--earth-soft); --hue-light: var(--earth-light); --hue-edge: var(--earth-edge); --hue-deep: var(--earth-deep); }
-[data-hue=red] { --hue-soft: var(--red-soft); --hue-light: var(--red-light); --hue-edge: var(--red-edge); --hue-deep: var(--red-deep); }
+[data-hue=jungle] { --hue-soft: var(--jungle-soft); --hue-light: var(--jungle-light); --hue-bright: var(--jungle-bright); --hue-edge: var(--jungle-edge); --hue-deep: var(--jungle-deep); }
+[data-hue=sky] { --hue-soft: var(--sky-soft); --hue-light: var(--sky-light); --hue-bright: var(--sky-bright); --hue-edge: var(--sky-edge); --hue-deep: var(--sky-deep); }
+[data-hue=coral] { --hue-soft: var(--coral-soft); --hue-light: var(--coral-light); --hue-bright: var(--coral-bright); --hue-edge: var(--coral-edge); --hue-deep: var(--coral-deep); }
+[data-hue=sun] { --hue-soft: var(--sun-soft); --hue-light: var(--sun-light); --hue-bright: var(--sun-bright); --hue-edge: var(--sun-edge); --hue-deep: var(--sun-deep); }
+[data-hue=lilac] { --hue-soft: var(--lilac-soft); --hue-light: var(--lilac-light); --hue-bright: var(--lilac-bright); --hue-edge: var(--lilac-edge); --hue-deep: var(--lilac-deep); }
+[data-hue=pink] { --hue-soft: var(--pink-soft); --hue-light: var(--pink-light); --hue-bright: var(--pink-bright); --hue-edge: var(--pink-edge); --hue-deep: var(--pink-deep); }
+[data-hue=earth] { --hue-soft: var(--earth-soft); --hue-light: var(--earth-light); --hue-bright: var(--earth-bright); --hue-edge: var(--earth-edge); --hue-deep: var(--earth-deep); }
+[data-hue=red] { --hue-soft: var(--red-soft); --hue-light: var(--red-light); --hue-bright: var(--red-bright); --hue-edge: var(--red-edge); --hue-deep: var(--red-deep); }

@@ -44,7 +44,8 @@ Buttons and chips come as text, an icon and text, or an icon only. An icon only 
 
 ## The plant's words
 
-- What a plant says sits in a green bubble with a tail toward the plant (`.j-quote`).
+- What a plant says sits in a bubble in its tile color, with a big quote mark in its pot color, outlined like the character (`.j-quote`). `data-hue` gives the plant's hue; without it the bubble is green.
+- The text is ink, italic and regular weight: the plant's voice, quieter than the screen's labels. No border and no shadow.
 - The bubble is only for the plant's own words, never for anything people edit.
 
 ## Chips

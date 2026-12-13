@@ -435,7 +435,9 @@ const media = (k: string) => `${C[k].media.slice(0, 3).join(', ')}${C[k].media.l
                       />
                     </div>
                     <div class="m-title">Calathea</div>
-                    <div class="j-quote">My soil is dry. A drink, please!</div>
+                    <div class="j-quote" data-hue="lilac">
+                      My soil is dry. A drink, please!
+                    </div>
                     <div class="ui-row">
                       {UI_TAGS.map(([h, i, text]) => (
                         <span class="j-chip" data-hue={h}>

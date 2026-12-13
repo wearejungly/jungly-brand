@@ -2,6 +2,11 @@
 
 Changes to the `@wearejungly/brand` package. Versions follow [semver](https://semver.org): removing or renaming a token, part or export is a major change.
 
+## 1.3.0
+
+- `.j-quote` looks new: no border, a bubble in the plant's tile color, and a big quote mark in its pot color, outlined like the characters, in place of the tail. The text is italic and regular weight. `data-hue` gives the plant's hue; without it the bubble stays green.
+- `data-hue` also sets `--hue-bright`, a hue's pot color. New token `--quote-mark`, the quote mark's color without a hue. `.j-quote` no longer uses `--quote-edge`.
+
 ## 1.2.0
 
 - New `.j-button.j-glass`: a button on the ground lets the blobs show through its fill, blurred, and keeps its edge and floor. New tokens `--glass-fill-light` and `--glass-fill-dark` say how much of the fill shows.

@@ -128,31 +128,29 @@
   );
 }
 
-/* The plant's own words: a green bubble with its tail at the top left. Never editable. */
+/* The plant's own words: a bubble in the plant's tile color with a big quote mark in its pot color, drawn with the
+   characters' line. data-hue gives the plant's hue; green without it. Never editable. */
 .j-quote {
   position: relative;
-  margin-top: 12px;
-  padding: 10px 14px;
-  border: var(--border) solid var(--quote-edge);
+  margin-top: 10px;
+  padding: 10px 14px 10px 34px;
   border-radius: var(--radius-bubble);
-  background: var(--quote);
+  background: var(--hue-soft, var(--quote));
   color: var(--ink);
   font: var(--type-body);
-  font-weight: 700;
+  font-style: italic;
+  font-weight: 400;
 }
 .j-quote::before {
-  content: '';
+  content: '\201C' / '';
   position: absolute;
-  left: 24px;
-  top: -11px;
-  width: 16px;
-  height: 16px;
-  border: var(--border) solid var(--quote-edge);
-  border-right: 0;
-  border-bottom: 0;
-  border-radius: 3px 0 0 0;
-  background: var(--quote);
-  transform: rotate(45deg);
+  left: 10px;
+  top: -6px;
+  color: var(--hue-bright, var(--quote-mark));
+  font: 900 2.6rem/1 var(--font);
+  font-style: normal;
+  -webkit-text-stroke: 2.4px var(--on-fill);
+  paint-order: stroke fill;
 }
 
 /* Chip: flat, a pill of text, an icon and text, or an icon only with j-round. With data-hue it takes the hue of

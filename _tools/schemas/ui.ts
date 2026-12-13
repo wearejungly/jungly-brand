@@ -71,6 +71,11 @@ export const ui = z
       need(x.deep, chipL, AAA, ['glass_chip'], `${h} deep on a glass chip over black`);
       need(x.dark.deep, chipD, AAA, ['glass_chip'], `dark ${h} deep on a glass chip over white`);
     }
+    // The quote takes any plant's hue: its text on each hue's tile color.
+    for (const [h, x] of Object.entries(P.hues)) {
+      need(L.ink, x.soft, AAA, ['quote'], `ink on a ${h} quote`);
+      need(D.text, x.dark.soft, AAA, ['quote'], `dark text on a ${h} quote`);
+    }
     // A glass button sits on the ground: its fill over the paper or a blob, with the button's text on it.
     const ground = {
       light: [L.paper, ...u.blobs.map((b) => b.light)],
