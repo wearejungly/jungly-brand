@@ -128,13 +128,13 @@
   );
 }
 
-/* The plant's own words: a bubble in the plant's tile color with a big quote mark in its pot color, drawn with the
-   characters' line. data-hue gives the plant's hue; green without it. Never editable. */
+/* The plant's own words: a chat bubble in the plant's tile color, its small corner toward the plant, with a big quote
+   mark in its pot color drawn with the characters' line. data-hue gives the plant's hue; green without it. Never editable. */
 .j-quote {
   position: relative;
   margin-top: 10px;
   padding: 10px 14px 10px 34px;
-  border-radius: var(--radius-bubble);
+  border-radius: 4px var(--radius-bubble) var(--radius-bubble);
   background: var(--hue-soft, var(--quote));
   color: var(--ink);
   font: var(--type-body);
