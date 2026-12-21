@@ -1,0 +1,9 @@
+<!-- Jungly · Copyright (c) 2026 Zarema Khalilova. Use unchanged to refer to Jungly; all other rights reserved. See LICENSE. -->
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 64 64" role="img">
+  <title>Plant shape, amaryllis</title>
+  <path fill="#16804b" stroke="#2a2118" stroke-width=".8" stroke-linejoin="round" d="M33 42c8-2 15-8 19-16-7 1-14 7-19 16z"/>
+  <path fill="none" stroke="#2a2118" stroke-width="3.6" stroke-linecap="round" d="M32 42V20"/><path fill="none" stroke="#16804b" stroke-width="2" stroke-linecap="round" d="M32 42V20"/>
+  <circle fill="#ff8fb8" stroke="#2a2118" stroke-width=".8" stroke-linejoin="round" cx="25.5" cy="17" r="5.4"/><circle fill="#ff8fb8" stroke="#2a2118" stroke-width=".8" stroke-linejoin="round" cx="38.5" cy="15.5" r="5.8"/><circle fill="#ff8fb8" stroke="#2a2118" stroke-width=".8" stroke-linejoin="round" cx="32" cy="10" r="5"/>
+  <circle fill="#ffc23c" stroke="#2a2118" stroke-width=".8" stroke-linejoin="round" cx="25.5" cy="17" r="1.7"/><circle fill="#ffc23c" stroke="#2a2118" stroke-width=".8" stroke-linejoin="round" cx="38.5" cy="15.5" r="1.8"/><circle fill="#ffc23c" stroke="#2a2118" stroke-width=".8" stroke-linejoin="round" cx="32" cy="10" r="1.6"/>
+  <path fill="#2fae6a" stroke="#2a2118" stroke-width=".8" stroke-linejoin="round" d="M31 42c-8-1-16-6-21-13 7 0 15 5 21 13z"/>
+</svg>
