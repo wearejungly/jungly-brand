@@ -20,3 +20,5 @@ flytrap: { look: "Open traps on stalks" }
 sundew: { look: "Round sticky leaves on stalks, with drops" }
 pitcher: { look: "Leaves with pitchers hanging over the pot" }
 sprout: { look: "A seedling with two leaves" }
+holiday-cactus: { look: "Chains of flat oval segments arching over the pot, with pink flowers at the tips" }
+amaryllis: { look: "A tall bare stalk with big round flowers on top, and two strap leaves" }

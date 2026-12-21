@@ -2,6 +2,10 @@
 
 Changes to the `@wearejungly/brand` package. Versions follow [semver](https://semver.org): removing or renaming a token, part or export is a major change.
 
+## 1.4.0
+
+- New plant shapes `amaryllis` (a tall bare stalk with big round flowers on top) and `holiday-cactus` (chains of flat oval segments arching over the pot, with pink flowers at the tips), for Christmas cactus and its relatives.
+
 ## 1.3.0
 
 - `.j-quote` looks new: no border, a chat bubble in the plant's tile color with one small corner toward the plant, and a big quote mark in its pot color, outlined like the characters, in place of the tail. The text is italic and regular weight. `data-hue` gives the plant's hue; without it the bubble stays green.
