@@ -5,7 +5,7 @@ import type { Brand } from './types.ts';
 export type Hue = 'jungle' | 'sky' | 'coral' | 'sun' | 'lilac' | 'pink' | 'earth' | 'red';
 export type PlantShape = 'leafy' | 'trailing' | 'split' | 'heart' | 'arrow' | 'upright' | 'tree' | 'palm' | 'dracaena' | 'prayer' | 'coleus' | 'succulent' | 'cactus' | 'orchid' | 'flowering' | 'herbs' | 'flytrap' | 'sundew' | 'pitcher' | 'sprout' | 'holiday-cactus' | 'amaryllis';
 export type ContainerName = 'pot' | 'jar' | 'mount' | 'terrarium' | 'aquarium';
-export type Accessory = 'hearts' | 'question' | 'watering-can';
+export type Accessory = 'bottle' | 'hearts' | 'idea' | 'magnifier' | 'question' | 'scissors' | 'spot' | 'watering-can';
 
 export const BRAND: Brand = {
   "colors": {
@@ -442,96 +442,189 @@ export const BRAND: Brand = {
   "plants": {
     "leafy": {
       "look": "Leaves on long stalks fanning out from the base",
+      "base": [
+        32,
+        44
+      ],
       "svg": "<path fill=\"none\" stroke=\"#2a2118\" stroke-width=\"3.6\" stroke-linecap=\"round\" d=\"M32 44C31 37 27 30 22 25M32 44c1-8 5-15 11-20M32 44V22\"/><path fill=\"none\" stroke=\"#16804b\" stroke-width=\"2\" stroke-linecap=\"round\" d=\"M32 44C31 37 27 30 22 25M32 44c1-8 5-15 11-20M32 44V22\"/>\n  <path fill=\"#16804b\" stroke=\"#2a2118\" stroke-width=\".8\" stroke-linejoin=\"round\" transform=\"translate(1 5)\" d=\"M21 20C11 18 6 9 10 3c8 1 14 7 13 15z\"/><path fill=\"#2fae6a\" stroke=\"#2a2118\" stroke-width=\".8\" stroke-linejoin=\"round\" transform=\"translate(-1 5)\" d=\"M44 19c9-3 14-11 11-17-8 0-14 6-13 14z\"/>\n  <path fill=\"#2fae6a\" stroke=\"#2a2118\" stroke-width=\".8\" stroke-linejoin=\"round\" d=\"M32 24c-8-4-10-13-5-19 3 2 5 4 5 4s2-2 5-4c5 6 3 15-5 19z\"/>"
     },
     "trailing": {
       "look": "A small tuft with vines hanging over both sides of the pot",
+      "base": [
+        32,
+        42
+      ],
       "svg": "<path fill=\"none\" stroke=\"#2a2118\" stroke-width=\"3.6\" stroke-linecap=\"round\" d=\"M24 42c-6 2-10 7-11 16M40 42c6 2 9 6 10 13M32 42c0-8 2-14 6-18\"/><path fill=\"none\" stroke=\"#16804b\" stroke-width=\"2\" stroke-linecap=\"round\" d=\"M24 42c-6 2-10 7-11 16M40 42c6 2 9 6 10 13M32 42c0-8 2-14 6-18\"/>\n  <ellipse fill=\"#2fae6a\" stroke=\"#2a2118\" stroke-width=\".8\" stroke-linejoin=\"round\" cx=\"14\" cy=\"49\" rx=\"4.5\" ry=\"3.2\" transform=\"rotate(-50 14 49)\"/><ellipse fill=\"#16804b\" stroke=\"#2a2118\" stroke-width=\".8\" stroke-linejoin=\"round\" cx=\"12\" cy=\"58\" rx=\"4.5\" ry=\"3.2\" transform=\"rotate(40 12 58)\"/>\n  <ellipse fill=\"#2fae6a\" stroke=\"#2a2118\" stroke-width=\".8\" stroke-linejoin=\"round\" cx=\"50\" cy=\"48\" rx=\"4.5\" ry=\"3.2\" transform=\"rotate(50 50 48)\"/><ellipse fill=\"#16804b\" stroke=\"#2a2118\" stroke-width=\".8\" stroke-linejoin=\"round\" cx=\"51\" cy=\"57\" rx=\"4.5\" ry=\"3.2\" transform=\"rotate(-40 51 57)\"/>\n  <ellipse fill=\"#2fae6a\" stroke=\"#2a2118\" stroke-width=\".8\" stroke-linejoin=\"round\" cx=\"38\" cy=\"25\" rx=\"7\" ry=\"5\" transform=\"rotate(-35 38 25)\"/><ellipse fill=\"#16804b\" stroke=\"#2a2118\" stroke-width=\".8\" stroke-linejoin=\"round\" cx=\"27\" cy=\"31\" rx=\"7\" ry=\"5\" transform=\"rotate(35 27 31)\"/>\n  <ellipse fill=\"#94dcb3\" cx=\"34\" cy=\"37\" rx=\"6\" ry=\"4\"/>"
     },
     "split": {
       "look": "Big round leaves with splits",
+      "base": [
+        32,
+        44
+      ],
       "svg": "<path fill=\"none\" stroke=\"#2a2118\" stroke-width=\"3.6\" stroke-linecap=\"round\" d=\"M30 44c-1-8-3-12-6-15M34 44c2-6 5-9 9-11\"/><path fill=\"none\" stroke=\"#16804b\" stroke-width=\"2\" stroke-linecap=\"round\" d=\"M30 44c-1-8-3-12-6-15M34 44c2-6 5-9 9-11\"/>\n  <path fill=\"#2fae6a\" stroke=\"#2a2118\" stroke-width=\".8\" stroke-linejoin=\"round\" d=\"M24 4c11 0 18 8 17 17-1 8-8 12-15 12-9 0-16-6-16-15C10 10 16 4 24 4z\"/>\n  <path fill=\"#16804b\" stroke=\"#2a2118\" stroke-width=\".8\" stroke-linejoin=\"round\" d=\"M45 22c7 0 11 5 10 11-1 5-5 8-10 8-6 0-10-4-10-10 0-5 4-9 10-9z\"/>\n  <path fill=\"none\" stroke=\"#2a2118\" stroke-width=\".8\" stroke-linecap=\"round\" d=\"M12 14l7 3M11 22l8 0M15 29l6-4M37 10l-6 5M40 19l-7 1M43 26l4 2M54 29l-5 1M51 37l-4-3\"/>"
     },
     "heart": {
       "look": "Heart-shaped leaves with a light midrib",
+      "base": [
+        32,
+        44
+      ],
       "svg": "<path fill=\"none\" stroke=\"#2a2118\" stroke-width=\"3.6\" stroke-linecap=\"round\" d=\"M32 44C29 34 24 26 20 21M32 44V14M32 44c3-10 8-17 12-22\"/><path fill=\"none\" stroke=\"#16804b\" stroke-width=\"2\" stroke-linecap=\"round\" d=\"M32 44C29 34 24 26 20 21M32 44V14M32 44c3-10 8-17 12-22\"/>\n  <path fill=\"#16804b\" stroke=\"#2a2118\" stroke-width=\".8\" stroke-linejoin=\"round\" transform=\"translate(19 24) rotate(18) scale(1.25)\" d=\"M0 10C-9 4-11-6-5-9c3-1 5 1 5 3 0-2 2-4 5-3 6 3 4 13-5 19z\"/>\n  <path fill=\"#2fae6a\" stroke=\"#2a2118\" stroke-width=\".8\" stroke-linejoin=\"round\" transform=\"translate(32 18) scale(1.35)\" d=\"M0 10C-9 4-11-6-5-9c3-1 5 1 5 3 0-2 2-4 5-3 6 3 4 13-5 19z\"/>\n  <path fill=\"#16804b\" stroke=\"#2a2118\" stroke-width=\".8\" stroke-linejoin=\"round\" transform=\"translate(45 25) rotate(-18) scale(1.25)\" d=\"M0 10C-9 4-11-6-5-9c3-1 5 1 5 3 0-2 2-4 5-3 6 3 4 13-5 19z\"/>"
     },
     "arrow": {
       "look": "Arrow-shaped leaves with light veins",
+      "base": [
+        32,
+        44
+      ],
       "svg": "<path fill=\"none\" stroke=\"#2a2118\" stroke-width=\"3.6\" stroke-linecap=\"round\" d=\"M32 44C30.5 37 26 31.5 21 28.5M32 44V24M32 44c1.5-7 6-12.5 11-15.5\"/><path fill=\"none\" stroke=\"#16804b\" stroke-width=\"2\" stroke-linecap=\"round\" d=\"M32 44C30.5 37 26 31.5 21 28.5M32 44V24M32 44c1.5-7 6-12.5 11-15.5\"/>\n  <g transform=\"translate(18 24) rotate(-32) scale(1.1)\"><path fill=\"#16804b\" stroke=\"#2a2118\" stroke-width=\".8\" stroke-linejoin=\"round\" d=\"M0-12c7 6 8 16 6 21L0 5l-6 4c-2-5-1-15 6-21z\"/><path fill=\"none\" stroke=\"#94dcb3\" stroke-linecap=\"round\" stroke-width=\"1\" d=\"M0 4.5V-8.5\"/></g>\n  <g transform=\"translate(46 24) rotate(32) scale(1.1)\"><path fill=\"#16804b\" stroke=\"#2a2118\" stroke-width=\".8\" stroke-linejoin=\"round\" d=\"M0-12c7 6 8 16 6 21L0 5l-6 4c-2-5-1-15 6-21z\"/><path fill=\"none\" stroke=\"#94dcb3\" stroke-linecap=\"round\" stroke-width=\"1\" d=\"M0 4.5V-8.5\"/></g>\n  <g transform=\"translate(32 18) scale(1.2)\"><path fill=\"#2fae6a\" stroke=\"#2a2118\" stroke-width=\".8\" stroke-linejoin=\"round\" d=\"M0-12c7 6 8 16 6 21L0 5l-6 4c-2-5-1-15 6-21z\"/><path fill=\"none\" stroke=\"#94dcb3\" stroke-linecap=\"round\" stroke-width=\"1\" d=\"M0 4.5V-8.5\"/></g>"
     },
     "upright": {
       "look": "Long oval leaves standing up from the base, with light marks",
+      "base": [
+        32,
+        35
+      ],
       "svg": "<g><ellipse fill=\"#16804b\" stroke=\"#2a2118\" stroke-width=\".8\" stroke-linejoin=\"round\" cx=\"32\" cy=\"22\" rx=\"5\" ry=\"13\" transform=\"rotate(-42 32 44)\"/><ellipse fill=\"#2fae6a\" stroke=\"#2a2118\" stroke-width=\".8\" stroke-linejoin=\"round\" cx=\"32\" cy=\"20\" rx=\"5.5\" ry=\"14\" transform=\"rotate(-20 32 44)\"/>\n  <ellipse fill=\"#16804b\" stroke=\"#2a2118\" stroke-width=\".8\" stroke-linejoin=\"round\" cx=\"32\" cy=\"22\" rx=\"5\" ry=\"13\" transform=\"rotate(42 32 44)\"/><ellipse fill=\"#2fae6a\" stroke=\"#2a2118\" stroke-width=\".8\" stroke-linejoin=\"round\" cx=\"32\" cy=\"20\" rx=\"5.5\" ry=\"14\" transform=\"rotate(20 32 44)\"/>\n  <ellipse fill=\"#2fae6a\" stroke=\"#2a2118\" stroke-width=\".8\" stroke-linejoin=\"round\" cx=\"32\" cy=\"17\" rx=\"6\" ry=\"15\"/>\n  <ellipse fill=\"#94dcb3\" cx=\"32\" cy=\"18\" rx=\"2.2\" ry=\"10\"/><ellipse fill=\"#94dcb3\" cx=\"32\" cy=\"22\" rx=\"2\" ry=\"8\" transform=\"rotate(-20 32 44)\"/><ellipse fill=\"#94dcb3\" cx=\"32\" cy=\"22\" rx=\"2\" ry=\"8\" transform=\"rotate(20 32 44)\"/></g>"
     },
     "tree": {
       "look": "A trunk with a round crown of leaves",
+      "base": [
+        32,
+        44
+      ],
       "svg": "<path fill=\"#b07a4f\" stroke=\"#2a2118\" stroke-width=\".8\" stroke-linejoin=\"round\" d=\"M30 44V28h4v16z\"/><path fill=\"none\" stroke=\"#2a2118\" stroke-width=\"3.6\" stroke-linecap=\"round\" d=\"M32 30l-6-5M32 27l6-5\"/><path fill=\"none\" stroke=\"#16804b\" stroke-width=\"2\" stroke-linecap=\"round\" d=\"M32 30l-6-5M32 27l6-5\"/>\n  <circle fill=\"#16804b\" stroke=\"#2a2118\" stroke-width=\".8\" stroke-linejoin=\"round\" cx=\"22\" cy=\"20\" r=\"9\"/><circle fill=\"#16804b\" stroke=\"#2a2118\" stroke-width=\".8\" stroke-linejoin=\"round\" cx=\"43\" cy=\"19\" r=\"9\"/><circle fill=\"#2fae6a\" stroke=\"#2a2118\" stroke-width=\".8\" stroke-linejoin=\"round\" cx=\"32\" cy=\"12\" r=\"10\"/>\n  <circle fill=\"#2fae6a\" stroke=\"#2a2118\" stroke-width=\".8\" stroke-linejoin=\"round\" cx=\"26\" cy=\"25\" r=\"7\"/><circle fill=\"#2fae6a\" stroke=\"#2a2118\" stroke-width=\".8\" stroke-linejoin=\"round\" cx=\"39\" cy=\"25\" r=\"7\"/><circle fill=\"#94dcb3\" cx=\"29\" cy=\"9\" r=\"3\"/><circle fill=\"#94dcb3\" cx=\"41\" cy=\"16\" r=\"2.5\"/>"
     },
     "palm": {
       "look": "Arching fronds with narrow leaflets along both sides",
+      "base": [
+        32,
+        44
+      ],
       "svg": "<path fill=\"none\" stroke=\"#2a2118\" stroke-width=\"3.6\" stroke-linecap=\"round\" d=\"M32 44Q34 37 38.5 32M32 44Q30 37 25.5 32M32 44Q33 32 35.5 24M32 44Q31 32 28.5 24\"/><path fill=\"none\" stroke=\"#16804b\" stroke-width=\"2\" stroke-linecap=\"round\" d=\"M32 44Q34 37 38.5 32M32 44Q30 37 25.5 32M32 44Q33 32 35.5 24M32 44Q31 32 28.5 24\"/>\n  <path fill=\"#16804b\" stroke=\"#2a2118\" stroke-width=\".8\" stroke-linejoin=\"round\" transform=\"translate(38.5 32) rotate(-12)\" d=\"M0 0C7-5 15-6 22-2.5L23.4 2.6 18.7-1.3 19.5 5.1 14-1.7 14.5 6.4 9.4-1.3 9.4 6 4.3-.4 3.8 4.3Z\"/>\n  <path fill=\"#16804b\" stroke=\"#2a2118\" stroke-width=\".8\" stroke-linejoin=\"round\" transform=\"translate(25.5 32) scale(-1 1) rotate(-12)\" d=\"M0 0C7-5 15-6 22-2.5L23.4 2.6 18.7-1.3 19.5 5.1 14-1.7 14.5 6.4 9.4-1.3 9.4 6 4.3-.4 3.8 4.3Z\"/>\n  <path fill=\"#2fae6a\" stroke=\"#2a2118\" stroke-width=\".8\" stroke-linejoin=\"round\" transform=\"translate(35.5 24) rotate(-48)\" d=\"M0 0C7-5 15-6 22-2.5L23.4 2.6 18.7-1.3 19.5 5.1 14-1.7 14.5 6.4 9.4-1.3 9.4 6 4.3-.4 3.8 4.3Z\"/>\n  <path fill=\"#2fae6a\" stroke=\"#2a2118\" stroke-width=\".8\" stroke-linejoin=\"round\" transform=\"translate(28.5 24) scale(-1 1) rotate(-48)\" d=\"M0 0C7-5 15-6 22-2.5L23.4 2.6 18.7-1.3 19.5 5.1 14-1.7 14.5 6.4 9.4-1.3 9.4 6 4.3-.4 3.8 4.3Z\"/>"
     },
     "dracaena": {
       "look": "Long strap leaves arching out from a short stem",
+      "base": [
+        32,
+        42
+      ],
       "svg": "<path fill=\"none\" stroke=\"#2a2118\" stroke-width=\"3.6\" stroke-linecap=\"round\" d=\"M32 42V20M32 42C28 30 22 22 12 18M32 42c4-12 10-20 20-24\"/><path fill=\"none\" stroke=\"#16804b\" stroke-width=\"2\" stroke-linecap=\"round\" d=\"M32 42V20M32 42C28 30 22 22 12 18M32 42c4-12 10-20 20-24\"/>\n  <path fill=\"#2fae6a\" stroke=\"#2a2118\" stroke-width=\".8\" stroke-linejoin=\"round\" d=\"M32 22c-2-8 0-15 4-20 3 7 1 14-4 20zM14 19c-7-4-10-10-9-15 6 1 10 6 9 15z\"/><path fill=\"#16804b\" stroke=\"#2a2118\" stroke-width=\".8\" stroke-linejoin=\"round\" d=\"M50 18c7-4 10-10 9-15-6 1-10 6-9 15zM22 26c-9 0-15-4-17-8 7-2 13 1 17 8zM42 26c9 0 15-4 17-8-7-2-13 1-17 8z\"/>"
     },
     "prayer": {
       "look": "Oval leaves with light side veins",
+      "base": [
+        32,
+        35
+      ],
       "svg": "<ellipse fill=\"#16804b\" stroke=\"#2a2118\" stroke-width=\".8\" stroke-linejoin=\"round\" cx=\"32\" cy=\"22\" rx=\"7\" ry=\"13\" transform=\"rotate(-38 32 44)\"/><ellipse fill=\"#16804b\" stroke=\"#2a2118\" stroke-width=\".8\" stroke-linejoin=\"round\" cx=\"32\" cy=\"22\" rx=\"7\" ry=\"13\" transform=\"rotate(38 32 44)\"/>\n  <ellipse fill=\"#2fae6a\" stroke=\"#2a2118\" stroke-width=\".8\" stroke-linejoin=\"round\" cx=\"32\" cy=\"18\" rx=\"8\" ry=\"15\"/>\n  <path fill=\"none\" stroke=\"#94dcb3\" stroke-width=\"1.2\" stroke-linecap=\"round\" d=\"M32 4v28M32 10l-5 3M32 10l5 3M32 17l-6 3M32 17l6 3M32 24l-5 3M32 24l5 3\"/>\n  <path fill=\"none\" stroke=\"#94dcb3\" stroke-width=\"1.2\" stroke-linecap=\"round\" transform=\"rotate(-38 32 44)\" d=\"M32 11v22\"/><path fill=\"none\" stroke=\"#94dcb3\" stroke-width=\"1.2\" stroke-linecap=\"round\" transform=\"rotate(38 32 44)\" d=\"M32 11v22\"/>"
     },
     "coleus": {
       "look": "Colored leaves on a branching stem",
+      "base": [
+        32,
+        44
+      ],
       "svg": "<path fill=\"none\" stroke=\"#2a2118\" stroke-width=\"3.6\" stroke-linecap=\"round\" d=\"M32 44V22M32 36l-8-5M32 31l8-6\"/><path fill=\"none\" stroke=\"#16804b\" stroke-width=\"2\" stroke-linecap=\"round\" d=\"M32 44V22M32 36l-8-5M32 31l8-6\"/>\n  <ellipse fill=\"#e86e9c\" stroke=\"#2a2118\" stroke-width=\".8\" stroke-linejoin=\"round\" cx=\"18\" cy=\"27.3\" rx=\"8\" ry=\"6\" transform=\"rotate(32 18 27.3)\"/><ellipse fill=\"#e86e9c\" stroke=\"#2a2118\" stroke-width=\".8\" stroke-linejoin=\"round\" cx=\"45.6\" cy=\"20.8\" rx=\"8\" ry=\"6\" transform=\"rotate(-37 45.6 20.8)\"/>\n  <ellipse fill=\"#e86e9c\" stroke=\"#2a2118\" stroke-width=\".8\" stroke-linejoin=\"round\" cx=\"32\" cy=\"14\" rx=\"6.5\" ry=\"8.5\"/>"
     },
     "succulent": {
       "look": "A low rosette of fleshy pointed leaves",
+      "base": [
+        32,
+        41
+      ],
       "svg": "<path fill=\"#16804b\" stroke=\"#2a2118\" stroke-width=\".8\" stroke-linejoin=\"round\" d=\"M32 41c-10 0-18-4-21-10 7-1 14 2 19 7zM32 41c10 0 18-4 21-10-7-1-14 2-19 7z\"/>\n  <path fill=\"#2fae6a\" stroke=\"#2a2118\" stroke-width=\".8\" stroke-linejoin=\"round\" d=\"M32 41c-7-3-12-10-12-18 6 3 10 9 12 15zM32 41c7-3 12-10 12-18-6 3-10 9-12 15z\"/>\n  <path fill=\"#94dcb3\" d=\"M32 41c-4-5-5-12-2-19 1-1 3-1 4 0 3 7 2 14-2 19z\"/>"
     },
     "cactus": {
       "look": "A column with arms and a flower on top",
+      "base": [
+        32,
+        41
+      ],
       "svg": "<path fill=\"#2fae6a\" stroke=\"#2a2118\" stroke-width=\".8\" stroke-linejoin=\"round\" d=\"M27.5 41V18a4.5 4.5 0 0 1 9 0v23z\"/><path fill=\"#16804b\" stroke=\"#2a2118\" stroke-width=\".8\" stroke-linejoin=\"round\" d=\"M27.5 32h-4.5a3.5 3.5 0 0 1-3.5-3.5v-6.5a2.6 2.6 0 0 1 5.2 0v5h2.8zM36.5 28h3.5v-6a2.6 2.6 0 0 1 5.2 0v7a3.5 3.5 0 0 1-3.5 3.5h-5.2z\"/>\n  <circle fill=\"#ff8fb8\" stroke=\"#2a2118\" stroke-width=\".8\" stroke-linejoin=\"round\" cx=\"32\" cy=\"13.5\" r=\"2.7\"/>"
     },
     "orchid": {
       "look": "Wide low leaves and a flower spike",
+      "base": [
+        32,
+        41
+      ],
       "svg": "<path fill=\"#2fae6a\" stroke=\"#2a2118\" stroke-width=\".8\" stroke-linejoin=\"round\" d=\"M32 41c-9 1-17-2-20-7 7-2 14 0 18 5zM32 41c9 1 17-2 20-7-7-2-14 0-18 5z\"/>\n  <path fill=\"none\" stroke=\"#2a2118\" stroke-width=\"3.6\" stroke-linecap=\"round\" d=\"M33 40c0-14 3-26 14-32\"/><path fill=\"none\" stroke=\"#16804b\" stroke-width=\"2\" stroke-linecap=\"round\" d=\"M33 40c0-14 3-26 14-32\"/><circle fill=\"#ff8fb8\" stroke=\"#2a2118\" stroke-width=\".8\" stroke-linejoin=\"round\" cx=\"40\" cy=\"15\" r=\"5\"/><circle fill=\"#ff8fb8\" stroke=\"#2a2118\" stroke-width=\".8\" stroke-linejoin=\"round\" cx=\"47\" cy=\"9\" r=\"4.2\"/><circle fill=\"#ff8fb8\" stroke=\"#2a2118\" stroke-width=\".8\" stroke-linejoin=\"round\" cx=\"35\" cy=\"24\" r=\"4.6\"/>\n  <circle fill=\"#94dcb3\" cx=\"40\" cy=\"15\" r=\"1.6\"/><circle fill=\"#94dcb3\" cx=\"35\" cy=\"24\" r=\"1.4\"/>"
     },
     "flowering": {
       "look": "A mound of leaves with flowers on top",
+      "base": [
+        32,
+        41
+      ],
       "svg": "<ellipse fill=\"#16804b\" stroke=\"#2a2118\" stroke-width=\".8\" stroke-linejoin=\"round\" cx=\"20\" cy=\"37\" rx=\"9\" ry=\"5\" transform=\"rotate(-20 20 37)\"/><ellipse fill=\"#16804b\" stroke=\"#2a2118\" stroke-width=\".8\" stroke-linejoin=\"round\" cx=\"44\" cy=\"37\" rx=\"9\" ry=\"5\" transform=\"rotate(20 44 37)\"/>\n  <ellipse fill=\"#2fae6a\" stroke=\"#2a2118\" stroke-width=\".8\" stroke-linejoin=\"round\" cx=\"32\" cy=\"33\" rx=\"10\" ry=\"7\"/><circle fill=\"#ff8fb8\" stroke=\"#2a2118\" stroke-width=\".8\" stroke-linejoin=\"round\" cx=\"32\" cy=\"22.5\" r=\"5\"/><circle fill=\"#ff8fb8\" stroke=\"#2a2118\" stroke-width=\".8\" stroke-linejoin=\"round\" cx=\"24\" cy=\"28\" r=\"4.6\"/><circle fill=\"#ff8fb8\" stroke=\"#2a2118\" stroke-width=\".8\" stroke-linejoin=\"round\" cx=\"40\" cy=\"28\" r=\"4.6\"/>\n  <circle fill=\"#ffc23c\" stroke=\"#2a2118\" stroke-width=\".8\" stroke-linejoin=\"round\" cx=\"32\" cy=\"22.5\" r=\"1.8\"/><circle fill=\"#ffc23c\" stroke=\"#2a2118\" stroke-width=\".8\" stroke-linejoin=\"round\" cx=\"24\" cy=\"28\" r=\"1.6\"/><circle fill=\"#ffc23c\" stroke=\"#2a2118\" stroke-width=\".8\" stroke-linejoin=\"round\" cx=\"40\" cy=\"28\" r=\"1.6\"/>"
     },
     "herbs": {
       "look": "Small round leaves on several thin stems",
+      "base": [
+        32,
+        42
+      ],
       "svg": "<path fill=\"none\" stroke=\"#2a2118\" stroke-width=\"3.6\" stroke-linecap=\"round\" d=\"M24 42c0-8-2-14-6-19M32 42V18M40 42c0-8 2-14 6-19\"/><path fill=\"none\" stroke=\"#16804b\" stroke-width=\"2\" stroke-linecap=\"round\" d=\"M24 42c0-8-2-14-6-19M32 42V18M40 42c0-8 2-14 6-19\"/>\n  <ellipse fill=\"#2fae6a\" stroke=\"#2a2118\" stroke-width=\".8\" stroke-linejoin=\"round\" cx=\"18\" cy=\"22\" rx=\"5\" ry=\"6.5\" transform=\"rotate(-25 18 22)\"/><ellipse fill=\"#16804b\" stroke=\"#2a2118\" stroke-width=\".8\" stroke-linejoin=\"round\" cx=\"32\" cy=\"14\" rx=\"5\" ry=\"7\"/><ellipse fill=\"#2fae6a\" stroke=\"#2a2118\" stroke-width=\".8\" stroke-linejoin=\"round\" cx=\"46\" cy=\"22\" rx=\"5\" ry=\"6.5\" transform=\"rotate(25 46 22)\"/>"
     },
     "flytrap": {
       "look": "Open traps on stalks",
+      "base": [
+        32,
+        44
+      ],
       "svg": "<path fill=\"none\" stroke=\"#2a2118\" stroke-width=\"3.6\" stroke-linecap=\"round\" d=\"M32 44c-3-7-8-12-14-15M32 44c3-7 8-12 14-15M32 44V22\"/><path fill=\"none\" stroke=\"#16804b\" stroke-width=\"2\" stroke-linecap=\"round\" d=\"M32 44c-3-7-8-12-14-15M32 44c3-7 8-12 14-15M32 44V22\"/>\n  <g transform=\"translate(17 27) rotate(-35)\"><path fill=\"#2fae6a\" stroke=\"#2a2118\" stroke-width=\".8\" stroke-linejoin=\"round\" d=\"M-8-1a8 6 0 0 1 16 0z\"/><path fill=\"#e86e9c\" stroke=\"#2a2118\" stroke-width=\".8\" stroke-linejoin=\"round\" d=\"M-6-1a6 4 0 0 1 12 0z\"/><path fill=\"#2fae6a\" stroke=\"#2a2118\" stroke-width=\".8\" stroke-linejoin=\"round\" d=\"M-8 2a8 6 0 0 0 16 0z\"/><path fill=\"#e86e9c\" stroke=\"#2a2118\" stroke-width=\".8\" stroke-linejoin=\"round\" d=\"M-6 2a6 4 0 0 0 12 0z\"/></g><g transform=\"translate(47 27) rotate(35)\"><path fill=\"#2fae6a\" stroke=\"#2a2118\" stroke-width=\".8\" stroke-linejoin=\"round\" d=\"M-8-1a8 6 0 0 1 16 0z\"/><path fill=\"#e86e9c\" stroke=\"#2a2118\" stroke-width=\".8\" stroke-linejoin=\"round\" d=\"M-6-1a6 4 0 0 1 12 0z\"/><path fill=\"#2fae6a\" stroke=\"#2a2118\" stroke-width=\".8\" stroke-linejoin=\"round\" d=\"M-8 2a8 6 0 0 0 16 0z\"/><path fill=\"#e86e9c\" stroke=\"#2a2118\" stroke-width=\".8\" stroke-linejoin=\"round\" d=\"M-6 2a6 4 0 0 0 12 0z\"/></g><g transform=\"translate(32 16) rotate(0)\"><path fill=\"#2fae6a\" stroke=\"#2a2118\" stroke-width=\".8\" stroke-linejoin=\"round\" d=\"M-8-1a8 6 0 0 1 16 0z\"/><path fill=\"#e86e9c\" stroke=\"#2a2118\" stroke-width=\".8\" stroke-linejoin=\"round\" d=\"M-6-1a6 4 0 0 1 12 0z\"/><path fill=\"#2fae6a\" stroke=\"#2a2118\" stroke-width=\".8\" stroke-linejoin=\"round\" d=\"M-8 2a8 6 0 0 0 16 0z\"/><path fill=\"#e86e9c\" stroke=\"#2a2118\" stroke-width=\".8\" stroke-linejoin=\"round\" d=\"M-6 2a6 4 0 0 0 12 0z\"/></g>"
     },
     "sundew": {
       "look": "Round sticky leaves on stalks, with drops",
+      "base": [
+        32,
+        44
+      ],
       "svg": "<path fill=\"none\" stroke=\"#2a2118\" stroke-width=\"3.6\" stroke-linecap=\"round\" d=\"M32 44c-4-6-9-10-16-12M32 44c4-6 9-10 16-12M32 44c-1-8-4-15-8-21M32 44c1-8 4-15 8-21\"/><path fill=\"none\" stroke=\"#16804b\" stroke-width=\"2\" stroke-linecap=\"round\" d=\"M32 44c-4-6-9-10-16-12M32 44c4-6 9-10 16-12M32 44c-1-8-4-15-8-21M32 44c1-8 4-15 8-21\"/>\n  <ellipse fill=\"#e86e9c\" stroke=\"#2a2118\" stroke-width=\".8\" stroke-linejoin=\"round\" cx=\"14\" cy=\"31\" rx=\"5\" ry=\"3.4\" transform=\"rotate(-20 14 31)\"/><ellipse fill=\"#e86e9c\" stroke=\"#2a2118\" stroke-width=\".8\" stroke-linejoin=\"round\" cx=\"50\" cy=\"31\" rx=\"5\" ry=\"3.4\" transform=\"rotate(20 50 31)\"/>\n  <ellipse fill=\"#e86e9c\" stroke=\"#2a2118\" stroke-width=\".8\" stroke-linejoin=\"round\" cx=\"23\" cy=\"20\" rx=\"3.4\" ry=\"5\" transform=\"rotate(-25 23 20)\"/><ellipse fill=\"#e86e9c\" stroke=\"#2a2118\" stroke-width=\".8\" stroke-linejoin=\"round\" cx=\"41\" cy=\"20\" rx=\"3.4\" ry=\"5\" transform=\"rotate(25 41 20)\"/>\n  <circle fill=\"#fff4e2\" cx=\"12\" cy=\"28\" r=\"1.3\"/><circle fill=\"#fff4e2\" cx=\"17\" cy=\"29\" r=\"1.3\"/><circle fill=\"#fff4e2\" cx=\"52\" cy=\"28\" r=\"1.3\"/><circle fill=\"#fff4e2\" cx=\"47\" cy=\"29\" r=\"1.3\"/>\n  <circle fill=\"#fff4e2\" cx=\"21\" cy=\"16\" r=\"1.3\"/><circle fill=\"#fff4e2\" cx=\"25\" cy=\"17\" r=\"1.3\"/><circle fill=\"#fff4e2\" cx=\"43\" cy=\"16\" r=\"1.3\"/><circle fill=\"#fff4e2\" cx=\"39\" cy=\"17\" r=\"1.3\"/>"
     },
     "pitcher": {
       "look": "Leaves with pitchers hanging over the pot",
+      "base": [
+        32,
+        44
+      ],
       "svg": "<path fill=\"none\" stroke=\"#2a2118\" stroke-width=\"3.6\" stroke-linecap=\"round\" d=\"M32 44V28M14 32c-3 3-4 6-3 10M50 32c3 3 4 6 3 10\"/><path fill=\"none\" stroke=\"#16804b\" stroke-width=\"2\" stroke-linecap=\"round\" d=\"M32 44V28M14 32c-3 3-4 6-3 10M50 32c3 3 4 6 3 10\"/>\n  <ellipse fill=\"#2fae6a\" stroke=\"#2a2118\" stroke-width=\".8\" stroke-linejoin=\"round\" cx=\"22\" cy=\"29\" rx=\"11\" ry=\"4.2\" transform=\"rotate(-18 22 29)\"/><ellipse fill=\"#16804b\" stroke=\"#2a2118\" stroke-width=\".8\" stroke-linejoin=\"round\" cx=\"42\" cy=\"29\" rx=\"11\" ry=\"4.2\" transform=\"rotate(18 42 29)\"/>\n  <ellipse fill=\"#2fae6a\" stroke=\"#2a2118\" stroke-width=\".8\" stroke-linejoin=\"round\" cx=\"32\" cy=\"20\" rx=\"4\" ry=\"9\"/>\n  <path fill=\"#e86e9c\" stroke=\"#2a2118\" stroke-width=\".8\" stroke-linejoin=\"round\" d=\"M9 42c-2 5-1 11 3 13 4-2 5-8 3-13z\"/><ellipse fill=\"#16804b\" stroke=\"#2a2118\" stroke-width=\".8\" stroke-linejoin=\"round\" cx=\"12\" cy=\"41\" rx=\"4\" ry=\"1.6\"/>\n  <path fill=\"#e86e9c\" stroke=\"#2a2118\" stroke-width=\".8\" stroke-linejoin=\"round\" d=\"M49 42c-2 5-1 11 3 13 4-2 5-8 3-13z\"/><ellipse fill=\"#16804b\" stroke=\"#2a2118\" stroke-width=\".8\" stroke-linejoin=\"round\" cx=\"52\" cy=\"41\" rx=\"4\" ry=\"1.6\"/>"
     },
     "sprout": {
       "look": "A seedling with two leaves",
+      "base": [
+        32,
+        42
+      ],
       "svg": "<path fill=\"none\" stroke=\"#2a2118\" stroke-width=\"3.6\" stroke-linecap=\"round\" d=\"M32 42V28\"/><path fill=\"none\" stroke=\"#16804b\" stroke-width=\"2\" stroke-linecap=\"round\" d=\"M32 42V28\"/>\n  <path fill=\"#2fae6a\" stroke=\"#2a2118\" stroke-width=\".8\" stroke-linejoin=\"round\" d=\"M32 29c-3-7-10-10-17-7 2 7 10 10 17 7z\"/><path fill=\"#16804b\" stroke=\"#2a2118\" stroke-width=\".8\" stroke-linejoin=\"round\" d=\"M32 29c3-7 10-10 17-7-2 7-10 10-17 7z\"/>\n  <path fill=\"#b07a4f\" stroke=\"#2a2118\" stroke-width=\".8\" stroke-linejoin=\"round\" d=\"M45 20.5c1.5-2.5 4.5-3 6-1.5-.5 2.5-3.5 4-6 1.5z\"/>"
     },
     "holiday-cactus": {
       "look": "Chains of flat oval segments arching over the pot, with pink flowers at the tips",
+      "base": [
+        32,
+        41
+      ],
       "svg": "<ellipse fill=\"#16804b\" stroke=\"#2a2118\" stroke-width=\".8\" stroke-linejoin=\"round\" cx=\"29.5\" cy=\"37\" rx=\"4.2\" ry=\"3\" transform=\"rotate(-100 29.5 37)\"/><ellipse fill=\"#16804b\" stroke=\"#2a2118\" stroke-width=\".8\" stroke-linejoin=\"round\" cx=\"27.1\" cy=\"29.9\" rx=\"4.2\" ry=\"3\" transform=\"rotate(-120 27.1 29.9)\"/><ellipse fill=\"#ff8fb8\" stroke=\"#2a2118\" stroke-width=\".8\" stroke-linejoin=\"round\" cx=\"23.5\" cy=\"23.7\" rx=\"3.6\" ry=\"2.2\" transform=\"rotate(-120 23.5 23.7)\"/>\n  <ellipse fill=\"#16804b\" stroke=\"#2a2118\" stroke-width=\".8\" stroke-linejoin=\"round\" cx=\"34.5\" cy=\"37\" rx=\"4.2\" ry=\"3\" transform=\"rotate(-80 34.5 37)\"/><ellipse fill=\"#16804b\" stroke=\"#2a2118\" stroke-width=\".8\" stroke-linejoin=\"round\" cx=\"37.2\" cy=\"30\" rx=\"4.2\" ry=\"3\" transform=\"rotate(-55 37.2 30)\"/><ellipse fill=\"#ff8fb8\" stroke=\"#2a2118\" stroke-width=\".8\" stroke-linejoin=\"round\" cx=\"41.3\" cy=\"24.1\" rx=\"3.6\" ry=\"2.2\" transform=\"rotate(-55 41.3 24.1)\"/>\n  <ellipse fill=\"#2fae6a\" stroke=\"#2a2118\" stroke-width=\".8\" stroke-linejoin=\"round\" cx=\"22\" cy=\"37\" rx=\"4.2\" ry=\"3\" transform=\"rotate(200 22 37)\"/><ellipse fill=\"#2fae6a\" stroke=\"#2a2118\" stroke-width=\".8\" stroke-linejoin=\"round\" cx=\"14.8\" cy=\"36.8\" rx=\"4.2\" ry=\"3\" transform=\"rotate(160 14.8 36.8)\"/><ellipse fill=\"#ff8fb8\" stroke=\"#2a2118\" stroke-width=\".8\" stroke-linejoin=\"round\" cx=\"8.4\" cy=\"39.6\" rx=\"3.6\" ry=\"2.2\" transform=\"rotate(150 8.4 39.6)\"/>\n  <ellipse fill=\"#2fae6a\" stroke=\"#2a2118\" stroke-width=\".8\" stroke-linejoin=\"round\" cx=\"42\" cy=\"37\" rx=\"4.2\" ry=\"3\" transform=\"rotate(-20 42 37)\"/><ellipse fill=\"#2fae6a\" stroke=\"#2a2118\" stroke-width=\".8\" stroke-linejoin=\"round\" cx=\"49.2\" cy=\"36.8\" rx=\"4.2\" ry=\"3\" transform=\"rotate(20 49.2 36.8)\"/><ellipse fill=\"#ff8fb8\" stroke=\"#2a2118\" stroke-width=\".8\" stroke-linejoin=\"round\" cx=\"55.4\" cy=\"40\" rx=\"3.6\" ry=\"2.2\" transform=\"rotate(40 55.4 40)\"/>"
     },
     "amaryllis": {
       "look": "A tall bare stalk with big round flowers on top, and two strap leaves",
+      "base": [
+        32,
+        42
+      ],
       "svg": "<path fill=\"#16804b\" stroke=\"#2a2118\" stroke-width=\".8\" stroke-linejoin=\"round\" d=\"M33 42c8-2 15-8 19-16-7 1-14 7-19 16z\"/>\n  <path fill=\"none\" stroke=\"#2a2118\" stroke-width=\"3.6\" stroke-linecap=\"round\" d=\"M32 42V20\"/><path fill=\"none\" stroke=\"#16804b\" stroke-width=\"2\" stroke-linecap=\"round\" d=\"M32 42V20\"/>\n  <circle fill=\"#ff8fb8\" stroke=\"#2a2118\" stroke-width=\".8\" stroke-linejoin=\"round\" cx=\"25.5\" cy=\"17\" r=\"5.4\"/><circle fill=\"#ff8fb8\" stroke=\"#2a2118\" stroke-width=\".8\" stroke-linejoin=\"round\" cx=\"38.5\" cy=\"15.5\" r=\"5.8\"/><circle fill=\"#ff8fb8\" stroke=\"#2a2118\" stroke-width=\".8\" stroke-linejoin=\"round\" cx=\"32\" cy=\"10\" r=\"5\"/>\n  <circle fill=\"#ffc23c\" stroke=\"#2a2118\" stroke-width=\".8\" stroke-linejoin=\"round\" cx=\"25.5\" cy=\"17\" r=\"1.7\"/><circle fill=\"#ffc23c\" stroke=\"#2a2118\" stroke-width=\".8\" stroke-linejoin=\"round\" cx=\"38.5\" cy=\"15.5\" r=\"1.8\"/><circle fill=\"#ffc23c\" stroke=\"#2a2118\" stroke-width=\".8\" stroke-linejoin=\"round\" cx=\"32\" cy=\"10\" r=\"1.6\"/>\n  <path fill=\"#2fae6a\" stroke=\"#2a2118\" stroke-width=\".8\" stroke-linejoin=\"round\" d=\"M31 42c-8-1-16-6-21-13 7 0 15 5 21 13z\"/>"
     }
   },
   "accessories": {
+    "bottle": "<path d=\"M6 3h3v2H6z\" fill=\"#fff\" stroke=\"#2a2118\" stroke-width=\".8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"5.3\" y=\".8\" width=\"4.4\" height=\"2.6\" rx=\".7\" fill=\"#ffc23c\" stroke=\"#2a2118\" stroke-width=\".8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"2.8\" y=\"4.2\" width=\"9.4\" height=\"10\" rx=\"2.6\" fill=\"#2fae6a\" stroke=\"#2a2118\" stroke-width=\".8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"4.4\" y=\"6.6\" width=\"6.2\" height=\"5.2\" rx=\"1\" fill=\"#fff\" stroke=\"#2a2118\" stroke-width=\".8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M7.5 11c-1.7-.8-1.9-2.6 0-3.8 1.9 1.2 1.7 3 0 3.8z\" fill=\"#2fae6a\"/>",
     "hearts": "<path fill=\"#ff8fb8\" stroke=\"#2a2118\" stroke-width=\".8\" stroke-linejoin=\"round\" stroke-linecap=\"round\" transform=\"translate(6.2 8.4) scale(1.35)\" d=\"M0 2.5C-2.5.8-3.5-1-2.6-2.4c.8-1.2 2.2-.9 2.6.2.4-1.1 1.8-1.4 2.6-.2.9 1.4-.1 3.2-2.6 4.9z\"/><path fill=\"#ff8fb8\" stroke=\"#2a2118\" stroke-width=\".8\" stroke-linejoin=\"round\" stroke-linecap=\"round\" transform=\"translate(12 3.8) scale(.8)\" d=\"M0 2.5C-2.5.8-3.5-1-2.6-2.4c.8-1.2 2.2-.9 2.6.2.4-1.1 1.8-1.4 2.6-.2.9 1.4-.1 3.2-2.6 4.9z\"/>",
+    "idea": "<path d=\"M5.7 10.2h3.6v2.7a1.1 1.1 0 0 1-1.1 1.1H6.8a1.1 1.1 0 0 1-1.1-1.1z\" fill=\"#5fb3f0\" stroke=\"#2a2118\" stroke-width=\".8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M5.7 10.8c0-1.2-2.1-2-2.1-4.3a3.9 3.9 0 0 1 7.8 0c0 2.3-2.1 3.1-2.1 4.3z\" fill=\"#ffc23c\" stroke=\"#2a2118\" stroke-width=\".8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M7.5 10.4V7.8M6.2 6.6l1.3 1.2 1.3-1.2M7.5 1.3V.5M2.8 2.4l-.6-.6M12.2 2.4l.6-.6M1.4 6.6H.6M13.6 6.6h.8\" fill=\"none\" stroke=\"#2a2118\" stroke-width=\".8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+    "magnifier": "<path d=\"M9.4 9.4l3.6 3.6\" stroke=\"#2a2118\" stroke-width=\"3\" stroke-linecap=\"round\"/><path d=\"M9.4 9.4l3.6 3.6\" stroke=\"#ff6b4a\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><circle cx=\"6\" cy=\"6\" r=\"4.8\" fill=\"#fff\" stroke=\"#2a2118\" stroke-width=\".8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M3.4 5.4a2.8 2.8 0 0 1 1.8-2\" fill=\"none\" stroke=\"#a9d4f6\" stroke-width=\".9\" stroke-linecap=\"round\"/>",
     "question": "<path fill=\"none\" stroke=\"#2a2118\" stroke-width=\"3.4\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M5 4.6a2.6 2.6 0 1 1 3.7 2.3c-.9.4-1.2 1-1.2 1.9v.5\"/><path fill=\"none\" stroke=\"#b59cff\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M5 4.6a2.6 2.6 0 1 1 3.7 2.3c-.9.4-1.2 1-1.2 1.9v.5\"/><circle fill=\"#b59cff\" stroke=\"#2a2118\" stroke-width=\".8\" stroke-linejoin=\"round\" stroke-linecap=\"round\" cx=\"7.5\" cy=\"12.4\" r=\"1.2\"/>",
+    "scissors": "<path d=\"M6.6 6.9 14 3.4l-.3 1.5-6.4 3.4z\" fill=\"#dcedfb\" stroke=\"#2a2118\" stroke-width=\".8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M6.6 8.1 14 11.6l-.3-1.5-6.4-3.4z\" fill=\"#dcedfb\" stroke=\"#2a2118\" stroke-width=\".8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><g fill=\"none\"><circle cx=\"4\" cy=\"4.9\" r=\"2.2\" stroke=\"#2a2118\" stroke-width=\"2.6\"/><circle cx=\"4\" cy=\"10.1\" r=\"2.2\" stroke=\"#2a2118\" stroke-width=\"2.6\"/><circle cx=\"4\" cy=\"4.9\" r=\"2.2\" stroke=\"#ff6b4a\" stroke-width=\"1\"/><circle cx=\"4\" cy=\"10.1\" r=\"2.2\" stroke=\"#ff6b4a\" stroke-width=\"1\"/></g>",
+    "spot": "<path d=\"M7.5 14.2C5 11 2.7 8.6 2.7 6a4.8 4.8 0 0 1 9.6 0c0 2.6-2.3 5-4.8 8.2z\" fill=\"#ff6b4a\" stroke=\"#2a2118\" stroke-width=\".8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"7.5\" cy=\"6\" r=\"1.9\" fill=\"#fff\" stroke=\"#2a2118\" stroke-width=\".8\"/>",
     "watering-can": "<g transform=\"translate(9.4 6.4) rotate(-38) scale(0.5)\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M6-3q5 0 5 3.4T6 3.6\" fill=\"none\" stroke=\"#2a2118\" stroke-width=\"5.40\"/><path d=\"M-5 1.4-13-5\" fill=\"none\" stroke=\"#2a2118\" stroke-width=\"6.00\"/><rect x=\"-6\" y=\"-5\" width=\"12\" height=\"10\" rx=\"3\" fill=\"#5fb3f0\" stroke=\"#2a2118\" stroke-width=\"1.6\"/><path d=\"M-5 1.4-13-5\" fill=\"none\" stroke=\"#5fb3f0\" stroke-width=\"2.8\"/><path d=\"M6-3q5 0 5 3.4T6 3.6\" fill=\"none\" stroke=\"#5fb3f0\" stroke-width=\"2.2\"/></g>\n  <path fill=\"#a9d4f6\" stroke=\"#2a2118\" stroke-width=\"2.35\" stroke-linejoin=\"round\" transform=\"translate(3.04 10.93) scale(0.34)\" d=\"M0-3.4C1.6-1.2 2.4.2 2.4 1.2a2.4 2.4 0 0 1-4.8 0C-2.4.2-1.6-1.2 0-3.4z\"/><path fill=\"#a9d4f6\" stroke=\"#2a2118\" stroke-width=\"2.11\" stroke-linejoin=\"round\" transform=\"translate(2.54 13.03) scale(0.38)\" d=\"M0-3.4C1.6-1.2 2.4.2 2.4 1.2a2.4 2.4 0 0 1-4.8 0C-2.4.2-1.6-1.2 0-3.4z\"/>"
   }
 };

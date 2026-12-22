@@ -1,11 +1,15 @@
 // Schema for characters/plants/plants.yml. Every listed shape needs its SVG, and every SVG in the folder is listed.
 import { existsSync, readdirSync } from 'node:fs';
 import { z } from 'zod';
+import { point } from './containers.ts';
 
 const DIR = new URL('../../characters/plants/', import.meta.url);
 
 export const plants = z
-  .record(z.string().regex(/^[a-z]+(-[a-z]+)*$/), z.object({ look: z.string().min(1) }).strict())
+  .record(
+    z.string().regex(/^[a-z]+(-[a-z]+)*$/),
+    z.object({ look: z.string().min(1), base: point.default([32, 44]) }).strict(),
+  )
   .superRefine((all, ctx) => {
     for (const name of Object.keys(all)) {
       if (!existsSync(new URL(`${name}.svg`, DIR)))

@@ -2,6 +2,11 @@
 
 Changes to the `@wearejungly/brand` package. Versions follow [semver](https://semver.org): removing or renaming a token, part or export is a major change.
 
+## 1.5.0
+
+- Each plant has a base point, `BRAND.plants[…].base`, the point where it meets what it grows in. On the mount plants now stand in the middle of the cut top, in the terrarium and the aquarium they touch the soil, and in the jar they join the stem. Plants in a pot don't move.
+- New accessories `bottle` (fertilizer), `scissors` (pruning), `magnifier` (a closer look), `spot` (keep it in one place) and `idea` (a tip).
+
 ## 1.4.0
 
 - New plant shapes `amaryllis` (a tall bare stalk with big round flowers on top) and `holiday-cactus` (chains of flat oval segments arching over the pot, with pink flowers at the tips), for Christmas cactus and its relatives.

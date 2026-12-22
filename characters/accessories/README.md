@@ -2,9 +2,10 @@
 
 The accessory box is free space for a prop or a symbol that shows what the plant is doing or feeling in a moment, like a watering can in a reminder. Apps and content draw whatever the moment needs, following the rules below.
 
-| <img src="watering-can.svg" width="64" alt=""> | <img src="question.svg" width="64" alt=""> | <img src="hearts.svg" width="64" alt=""> |
-| ---------------------------------------------- | ------------------------------------------ | ---------------------------------------- |
-| watering-can                                   | question                                   | hearts                                   |
+|                                                                            |                                                                  |                                                                   |                                                                           |
+| -------------------------------------------------------------------------- | ---------------------------------------------------------------- | ----------------------------------------------------------------- | ------------------------------------------------------------------------- |
+| <img src="watering-can.svg" width="64" alt=""><br>watering-can<br>watering | <img src="bottle.svg" width="64" alt=""><br>bottle<br>fertilizer | <img src="scissors.svg" width="64" alt=""><br>scissors<br>pruning | <img src="magnifier.svg" width="64" alt=""><br>magnifier<br>a closer look |
+| <img src="spot.svg" width="64" alt=""><br>spot<br>keep it in one place     | <img src="idea.svg" width="64" alt=""><br>idea<br>a tip          | <img src="question.svg" width="64" alt=""><br>question            | <img src="hearts.svg" width="64" alt=""><br>hearts                        |
 
 These are examples, not a fixed set.
 

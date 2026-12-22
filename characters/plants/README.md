@@ -10,6 +10,16 @@ The plant slot holds one shape per plant, drawn by hand in the [character style]
 | <img src="flytrap.svg" width="96" alt=""><br>flytrap               | <img src="sundew.svg" width="96" alt=""><br>sundew       | <img src="pitcher.svg" width="96" alt=""><br>pitcher | <img src="sprout.svg" width="96" alt=""><br>sprout       | <img src="dracaena.svg" width="96" alt=""><br>dracaena |
 | <img src="holiday-cactus.svg" width="96" alt=""><br>holiday-cactus | <img src="amaryllis.svg" width="96" alt=""><br>amaryllis |                                                      |                                                          |                                                        |
 
-Each shape has its base at (32, 44), the pot's soil point, and is drawn for the pot at scale 1. [Containers](../containers/) set the scale for the others.
+Each shape is drawn for the pot at scale 1. [Containers](../containers/) set the scale for the others.
 
 New shapes follow the drawing rules in the [draw-plant skill](../../.claude/skills/draw-plant/SKILL.md).
+
+## Base point
+
+The base point is where the plant meets what it grows in. It sits on the container's soil point, so the plant stands in the middle of the mount's cut top and on the soil under glass. It is (32, 44) unless `base` in [plants.yml](plants.yml) says otherwise.
+
+- One stem or trunk, or several from one spot: the point where it ends.
+- Leaves with no stem that meet in one spot: that spot.
+- Leaves that don't meet: between the lowest and the highest leaf bottom, so the plant sits around the point.
+
+In the pot the rim hides the base, so every plant stays where it is drawn.
