@@ -27,3 +27,5 @@ amaryllis: { look: "A tall bare stalk with big round flowers on top, and two str
 rubber-plant: { look: "Two big oval leaves, round at the bottom, on a straight stem with a red new leaf on top" }
 poinsettia:
   { look: "A big star of pointed red bracts with small yellow flowers in the middle and green leaves between them" }
+cryptanthus:
+  { look: "A low star of narrow pointed pink leaves, each with a green stripe down the middle", base: [32, 41.5] }

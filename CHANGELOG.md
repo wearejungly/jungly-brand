@@ -2,6 +2,10 @@
 
 Changes to the `@wearejungly/brand` package. Versions follow [semver](https://semver.org): removing or renaming a token, part or export is a major change.
 
+## 1.8.0
+
+- New plant shape `cryptanthus` (a low star of narrow pointed pink leaves, each with a green stripe down the middle), for _Cryptanthus_.
+
 ## 1.7.0
 
 - New plant shape `poinsettia` (a big star of pointed red bracts with small yellow flowers in the middle and green leaves between them), for _Euphorbia pulcherrima_.
