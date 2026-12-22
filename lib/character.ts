@@ -52,7 +52,9 @@ export function characterLayers({
         .replace(/(<path[^>]*?fill=")#[0-9a-f]{6}/, `$1${pot.bright}`)
         .replace(/(<rect[^>]*?fill=")#[0-9a-f]{6}/, `$1${pot.rim}`)
     : c.svg;
-  const plantLayer = `<g transform="translate(${c.soil.join(' ')}) scale(${c.plant_scale}) translate(-32 -44)">${p.svg}</g>`;
+  // The pot's rim hides the plant's base, so there every plant stays where it is drawn.
+  const [bx, by] = container === 'pot' ? c.soil : p.base;
+  const plantLayer = `<g transform="translate(${c.soil.join(' ')}) scale(${c.plant_scale}) translate(${-bx} ${-by})">${p.svg}</g>`;
   const roots =
     container === 'jar'
       ? `<path fill="none" stroke="${INK}" stroke-width="3.6" stroke-linecap="round" d="M32 30V52"/>` +

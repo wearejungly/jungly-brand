@@ -8,7 +8,7 @@ const HUES = Object.keys(
   parse(readFileSync(new URL('../../foundations/colors/colors.yml', import.meta.url), 'utf8')).hues,
 );
 
-const point = z.tuple([z.number().min(0).max(64), z.number().min(0).max(64)]);
+export const point = z.tuple([z.number().min(0).max(64), z.number().min(0).max(64)]);
 
 const container = z
   .object({

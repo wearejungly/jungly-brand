@@ -1,24 +1,26 @@
 # Plant shapes. Each has an SVG next to this file. Docs are in README.md, drawing rules in .claude/skills/draw-plant/.
 # look says what the shape shows, so an app can pick the right one for a species.
+# base is the [x, y] point where the plant meets what it grows in. Left out, it is [32, 44].
 leafy: { look: "Leaves on long stalks fanning out from the base" }
-trailing: { look: "A small tuft with vines hanging over both sides of the pot" }
+trailing: { look: "A small tuft with vines hanging over both sides of the pot", base: [32, 42] }
 split: { look: "Big round leaves with splits" }
 heart: { look: "Heart-shaped leaves with a light midrib" }
 arrow: { look: "Arrow-shaped leaves with light veins" }
-upright: { look: "Long oval leaves standing up from the base, with light marks" }
+upright: { look: "Long oval leaves standing up from the base, with light marks", base: [32, 35] }
 tree: { look: "A trunk with a round crown of leaves" }
 palm: { look: "Arching fronds with narrow leaflets along both sides" }
-dracaena: { look: "Long strap leaves arching out from a short stem" }
-prayer: { look: "Oval leaves with light side veins" }
+dracaena: { look: "Long strap leaves arching out from a short stem", base: [32, 42] }
+prayer: { look: "Oval leaves with light side veins", base: [32, 35] }
 coleus: { look: "Colored leaves on a branching stem" }
-succulent: { look: "A low rosette of fleshy pointed leaves" }
-cactus: { look: "A column with arms and a flower on top" }
-orchid: { look: "Wide low leaves and a flower spike" }
-flowering: { look: "A mound of leaves with flowers on top" }
-herbs: { look: "Small round leaves on several thin stems" }
+succulent: { look: "A low rosette of fleshy pointed leaves", base: [32, 41] }
+cactus: { look: "A column with arms and a flower on top", base: [32, 41] }
+orchid: { look: "Wide low leaves and a flower spike", base: [32, 41] }
+flowering: { look: "A mound of leaves with flowers on top", base: [32, 41] }
+herbs: { look: "Small round leaves on several thin stems", base: [32, 42] }
 flytrap: { look: "Open traps on stalks" }
 sundew: { look: "Round sticky leaves on stalks, with drops" }
 pitcher: { look: "Leaves with pitchers hanging over the pot" }
-sprout: { look: "A seedling with two leaves" }
-holiday-cactus: { look: "Chains of flat oval segments arching over the pot, with pink flowers at the tips" }
-amaryllis: { look: "A tall bare stalk with big round flowers on top, and two strap leaves" }
+sprout: { look: "A seedling with two leaves", base: [32, 42] }
+holiday-cactus:
+  { look: "Chains of flat oval segments arching over the pot, with pink flowers at the tips", base: [32, 41] }
+amaryllis: { look: "A tall bare stalk with big round flowers on top, and two strap leaves", base: [32, 42] }

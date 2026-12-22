@@ -68,6 +68,11 @@ const ACCESSORY_PLANT: Record<string, CharacterProps> = {
   'watering-can': { plant: 'prayer', potHue: 'lilac', watering: 'dry' },
   question: { plant: 'leafy', potHue: 'sky' },
   hearts: { plant: 'heart', potHue: 'pink', watering: 'watered' },
+  bottle: { plant: 'flowering', potHue: 'sky' },
+  scissors: { plant: 'herbs', potHue: 'lilac' },
+  magnifier: { plant: 'split', potHue: 'sun' },
+  spot: { plant: 'cactus', potHue: 'coral' },
+  idea: { plant: 'sprout', potHue: 'sky' },
 };
 export const accessoryExample = (a: NonNullable<CharacterProps['accessory']>): CharacterProps => ({
   ...(ACCESSORY_PLANT[a] ?? { plant: 'leafy', potHue: 'sun' }),

@@ -78,6 +78,7 @@ export type Brand = {
     mouths: Record<string, string>;
     default: { light: Light; watering: Watering; eyes: string; mouth: string }[];
   };
-  plants: Record<string, { look: string; svg: string }>;
+  // base is the [x, y] point of the drawing that sits on a container's soil point.
+  plants: Record<string, { look: string; base: [number, number]; svg: string }>;
   accessories: Record<string, string>;
 };

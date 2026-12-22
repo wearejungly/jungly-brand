@@ -23,7 +23,7 @@ Write down 2 or 3 features that set it apart from the shapes next to it in the l
 
 ## 4. Draw
 
-**Grid.** 64 × 64. The plant's base is at (32, 44), the pot's soil point. Draw for the pot at scale 1; other containers scale the plant (see [containers](../../../characters/containers/)). Keep the plant inside the grid. Parts may hang over the pot's sides, but never into the face area, x 22 to 42 and y 46 to 58.
+**Grid.** 64 × 64. The plant's base is at (32, 44), the pot's soil point, or a little higher behind the rim. Draw for the pot at scale 1; other containers scale the plant (see [containers](../../../characters/containers/)). Keep the plant inside the grid. Parts may hang over the pot's sides, but never into the face area, x 22 to 42 and y 46 to 58.
 
 **Few, big pieces.**
 
@@ -68,4 +68,6 @@ Every SVG starts with the copyright header and has a `<title>`. No text in the d
 - Render the shape on the pot with the default face, at full size and at 56 px, next to the rest of the library.
 - At 56 px it must still read as its plant.
 - It must look like part of the set: the same line, the same weight, about the same amount of detail.
-- Add it to `plants.yml` with a `look` line, then run `npm run check`.
+- Add it to `plants.yml` with a `look` line. If the drawing doesn't end at (32, 44), add its [base point](../../../characters/plants/README.md#base-point) as `base`.
+- Render it on the mount, in the jar, in the terrarium and in the aquarium. It must stand in the middle of the cut top, join the jar's stem and touch the soil.
+- Run `npm run generate`, then `npm run check`.

@@ -14,7 +14,7 @@ Points, scales and the full list of media are in [containers.yml](containers.yml
 
 ## Plant scale
 
-Plants are drawn for the pot, at scale 1. On other containers the plant is scaled around the soil point, so its top stays inside the grid.
+Plants are drawn for the pot, at scale 1. On other containers the plant's [base point](../plants/#base-point) sits on the soil point and the plant is scaled around it, so its top stays inside the grid.
 
 ## Colors
 
