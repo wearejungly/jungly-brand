@@ -25,3 +25,5 @@ holiday-cactus:
   { look: "Chains of flat oval segments arching over the pot, with pink flowers at the tips", base: [32, 41] }
 amaryllis: { look: "A tall bare stalk with big round flowers on top, and two strap leaves", base: [32, 42] }
 rubber-plant: { look: "Two big oval leaves, round at the bottom, on a straight stem with a red new leaf on top" }
+poinsettia:
+  { look: "A big star of pointed red bracts with small yellow flowers in the middle and green leaves between them" }
