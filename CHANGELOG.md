@@ -2,6 +2,10 @@
 
 Changes to the `@wearejungly/brand` package. Versions follow [semver](https://semver.org): removing or renaming a token, part or export is a major change.
 
+## 1.7.0
+
+- New plant shape `poinsettia` (a big star of pointed red bracts with small yellow flowers in the middle and green leaves between them), for _Euphorbia pulcherrima_.
+
 ## 1.6.0
 
 - New plant shape `rubber-plant` (two big oval leaves on a straight stem, with a red new leaf on top), for _Ficus elastica_.

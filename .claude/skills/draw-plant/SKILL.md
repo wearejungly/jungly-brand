@@ -56,7 +56,7 @@ Write down 2 or 3 features that set it apart from the shapes next to it in the l
 
 - Leaves are jungle bright and jungle rim. Use the darker one for leaves further back.
 - Light marks are jungle light.
-- Colored leaves use a bright step: pink, coral, sun or lilac.
+- Colored leaves use a bright step: pink, coral, sun or lilac. Poinsettia's are red; elsewhere red means danger.
 - Flowers are pink or sun. Trunks are earth bright.
 
 **Layers.** The whole shape sits behind the container, so parts that hang down go beside the pot, not over it. List the parts back to front.
