@@ -3,7 +3,7 @@
 import type { Brand } from './types.ts';
 
 export type Hue = 'jungle' | 'sky' | 'coral' | 'sun' | 'lilac' | 'pink' | 'earth' | 'red';
-export type PlantShape = 'leafy' | 'trailing' | 'split' | 'heart' | 'arrow' | 'upright' | 'tree' | 'palm' | 'dracaena' | 'prayer' | 'coleus' | 'succulent' | 'cactus' | 'orchid' | 'flowering' | 'herbs' | 'flytrap' | 'sundew' | 'pitcher' | 'sprout' | 'holiday-cactus' | 'amaryllis';
+export type PlantShape = 'leafy' | 'trailing' | 'split' | 'heart' | 'arrow' | 'upright' | 'tree' | 'palm' | 'dracaena' | 'prayer' | 'coleus' | 'succulent' | 'cactus' | 'orchid' | 'flowering' | 'herbs' | 'flytrap' | 'sundew' | 'pitcher' | 'sprout' | 'holiday-cactus' | 'amaryllis' | 'rubber-plant';
 export type ContainerName = 'pot' | 'jar' | 'mount' | 'terrarium' | 'aquarium';
 export type Accessory = 'bottle' | 'hearts' | 'idea' | 'magnifier' | 'question' | 'scissors' | 'spot' | 'watering-can';
 
@@ -615,6 +615,14 @@ export const BRAND: Brand = {
         42
       ],
       "svg": "<path fill=\"#16804b\" stroke=\"#2a2118\" stroke-width=\".8\" stroke-linejoin=\"round\" d=\"M33 42c8-2 15-8 19-16-7 1-14 7-19 16z\"/>\n  <path fill=\"none\" stroke=\"#2a2118\" stroke-width=\"3.6\" stroke-linecap=\"round\" d=\"M32 42V20\"/><path fill=\"none\" stroke=\"#16804b\" stroke-width=\"2\" stroke-linecap=\"round\" d=\"M32 42V20\"/>\n  <circle fill=\"#ff8fb8\" stroke=\"#2a2118\" stroke-width=\".8\" stroke-linejoin=\"round\" cx=\"25.5\" cy=\"17\" r=\"5.4\"/><circle fill=\"#ff8fb8\" stroke=\"#2a2118\" stroke-width=\".8\" stroke-linejoin=\"round\" cx=\"38.5\" cy=\"15.5\" r=\"5.8\"/><circle fill=\"#ff8fb8\" stroke=\"#2a2118\" stroke-width=\".8\" stroke-linejoin=\"round\" cx=\"32\" cy=\"10\" r=\"5\"/>\n  <circle fill=\"#ffc23c\" stroke=\"#2a2118\" stroke-width=\".8\" stroke-linejoin=\"round\" cx=\"25.5\" cy=\"17\" r=\"1.7\"/><circle fill=\"#ffc23c\" stroke=\"#2a2118\" stroke-width=\".8\" stroke-linejoin=\"round\" cx=\"38.5\" cy=\"15.5\" r=\"1.8\"/><circle fill=\"#ffc23c\" stroke=\"#2a2118\" stroke-width=\".8\" stroke-linejoin=\"round\" cx=\"32\" cy=\"10\" r=\"1.6\"/>\n  <path fill=\"#2fae6a\" stroke=\"#2a2118\" stroke-width=\".8\" stroke-linejoin=\"round\" d=\"M31 42c-8-1-16-6-21-13 7 0 15 5 21 13z\"/>"
+    },
+    "rubber-plant": {
+      "look": "Two big oval leaves, round at the bottom, on a straight stem with a red new leaf on top",
+      "base": [
+        32,
+        44
+      ],
+      "svg": "<path fill=\"none\" stroke=\"#2a2118\" stroke-width=\"3.6\" stroke-linecap=\"round\" d=\"M32 44V21M32 37.5l-7.4-4.3M32 32l6.7-5.2\"/><path fill=\"none\" stroke=\"#16804b\" stroke-width=\"2\" stroke-linecap=\"round\" d=\"M32 44V21M32 37.5l-7.4-4.3M32 32l6.7-5.2\"/>\n  <path fill=\"#16804b\" stroke=\"#2a2118\" stroke-width=\".8\" stroke-linejoin=\"round\" d=\"M24.6 33.2C22.2 38.1 17.3 39.1 13.1 36.5C7.3 33 4.3 26.2 2.6 20.5C8.4 19.2 15.8 18.3 21.7 21.6C26 24 27.7 28.7 24.6 33.2z\"/><path fill=\"none\" stroke=\"#94dcb3\" stroke-width=\"1.2\" stroke-linecap=\"round\" d=\"M20.8 31L8.8 24.1\"/>\n  <path fill=\"#2fae6a\" stroke=\"#2a2118\" stroke-width=\".8\" stroke-linejoin=\"round\" d=\"M38.7 26.8C34.9 22.6 35.9 17.5 40 14.5C45.6 10.2 53.4 10 59.4 10.6C58.5 16.6 56.4 24.1 51 28.5C47 31.8 41.9 31.5 38.7 26.8z\"/><path fill=\"none\" stroke=\"#94dcb3\" stroke-width=\"1.2\" stroke-linecap=\"round\" d=\"M42.3 24L53.6 15.2\"/>\n  <path fill=\"#ff6b4a\" stroke=\"#2a2118\" stroke-width=\".8\" stroke-linejoin=\"round\" d=\"M32 22c-2.4-2-1.8-6 0-11 1.8 5 2.4 9 0 11z\"/>"
     }
   },
   "accessories": {

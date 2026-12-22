@@ -2,6 +2,10 @@
 
 Changes to the `@wearejungly/brand` package. Versions follow [semver](https://semver.org): removing or renaming a token, part or export is a major change.
 
+## 1.6.0
+
+- New plant shape `rubber-plant` (two big oval leaves on a straight stem, with a red new leaf on top), for _Ficus elastica_.
+
 ## 1.5.0
 
 - Each plant has a base point, `BRAND.plants[…].base`, the point where it meets what it grows in. On the mount plants now stand in the middle of the cut top, in the terrarium and the aquarium they touch the soil, and in the jar they join the stem. Plants in a pot don't move.
