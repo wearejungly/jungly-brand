@@ -2,6 +2,10 @@
 
 Changes to the `@wearejungly/brand` package. Versions follow [semver](https://semver.org): removing or renaming a token, part or export is a major change.
 
+## 1.9.0
+
+- New plant shape `calla` (one big pink funnel-shaped flower with a yellow spike inside, and two broad pointed leaves), for _Zantedeschia_.
+
 ## 1.8.0
 
 - New plant shape `cryptanthus` (a low star of narrow pointed pink leaves, each with a green stripe down the middle), for _Cryptanthus_.

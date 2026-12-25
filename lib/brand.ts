@@ -3,7 +3,7 @@
 import type { Brand } from './types.ts';
 
 export type Hue = 'jungle' | 'sky' | 'coral' | 'sun' | 'lilac' | 'pink' | 'earth' | 'red';
-export type PlantShape = 'leafy' | 'trailing' | 'split' | 'heart' | 'arrow' | 'upright' | 'tree' | 'palm' | 'dracaena' | 'prayer' | 'coleus' | 'succulent' | 'cactus' | 'orchid' | 'flowering' | 'herbs' | 'flytrap' | 'sundew' | 'pitcher' | 'sprout' | 'holiday-cactus' | 'amaryllis' | 'rubber-plant' | 'poinsettia' | 'cryptanthus';
+export type PlantShape = 'leafy' | 'trailing' | 'split' | 'heart' | 'arrow' | 'upright' | 'tree' | 'palm' | 'dracaena' | 'prayer' | 'coleus' | 'succulent' | 'cactus' | 'orchid' | 'flowering' | 'herbs' | 'flytrap' | 'sundew' | 'pitcher' | 'sprout' | 'holiday-cactus' | 'amaryllis' | 'rubber-plant' | 'poinsettia' | 'cryptanthus' | 'calla';
 export type ContainerName = 'pot' | 'jar' | 'mount' | 'terrarium' | 'aquarium';
 export type Accessory = 'bottle' | 'hearts' | 'idea' | 'magnifier' | 'question' | 'scissors' | 'spot' | 'watering-can';
 
@@ -639,6 +639,14 @@ export const BRAND: Brand = {
         41.5
       ],
       "svg": "<path fill=\"#e86e9c\" stroke=\"#2a2118\" stroke-width=\".8\" stroke-linejoin=\"round\" d=\"M32 41.5C27.5 41.6 22.5 39.4 18.7 35.8C14.8 32.3 13.1 28.1 11.6 25.2C15.3 25.9 20.4 26.5 24.9 29.4C29.2 32.4 31.9 37.1 32 41.5z\"/><path fill=\"#16804b\" d=\"M30.1 39.7C27.4 39.2 24 37.2 21.1 34.7C18.2 32.1 16.5 29.5 15.1 27.6C17.5 28.4 20.8 29.5 24 31.7C27.1 34 29.4 37.1 30.1 39.7z\"/><path fill=\"#e86e9c\" stroke=\"#2a2118\" stroke-width=\".8\" stroke-linejoin=\"round\" d=\"M32 41.5C32.1 36.8 34.9 31.4 39.4 27.5C44.2 23.9 49.6 22.4 53.6 21.3C52 24.6 50.2 29.3 46.1 33.6C42.1 37.9 36.7 41 32 41.5z\"/><path fill=\"#16804b\" d=\"M34 39.3C34.7 36.5 37.2 32.8 40.5 29.9C43.9 27.1 47.3 25.5 49.9 24.3C48.4 26.5 46.6 29.5 43.5 32.7C40.5 35.8 36.9 38.4 34 39.3z\"/>\n  <path fill=\"#ff8fb8\" stroke=\"#2a2118\" stroke-width=\".8\" stroke-linejoin=\"round\" d=\"M32 41.5C28.3 38.7 26.1 33.8 26.1 28.5C26.3 23.3 28.7 18.8 30.3 15.5C32 18.5 34.9 22.4 35.6 27.5C36.4 32.7 35 38 32 41.5z\"/><path fill=\"#2fae6a\" d=\"M31.7 38.9C30 36.8 28.8 33 28.7 29.2C28.7 25.3 29.8 22.1 30.4 19.7C31.3 21.9 32.7 24.9 33.1 28.7C33.6 32.5 33.1 36.5 31.7 38.9z\"/>\n  <path fill=\"#ff8fb8\" stroke=\"#2a2118\" stroke-width=\".8\" stroke-linejoin=\"round\" d=\"M32 41.5C28.1 44.1 22.3 45.2 16.7 44.6C11 44.3 6.9 42.2 3.6 41.1C7.4 39.1 12.4 36.3 18.2 35.7C23.9 35.6 29.2 37.9 32 41.5z\"/><path fill=\"#2fae6a\" d=\"M29.2 41.1C26.5 42.2 22.2 42.6 18.1 42.2C13.9 42 10.7 41.1 8.3 40.5C11 39.6 14.6 38.4 18.8 38.1C23 38.2 27 39.3 29.2 41.1z\"/><path fill=\"#ff8fb8\" stroke=\"#2a2118\" stroke-width=\".8\" stroke-linejoin=\"round\" d=\"M32 41.5C34.6 37.8 39.9 35.4 45.6 35.4C51.4 35.9 56.6 38.6 60.4 40.6C57.2 41.7 53.1 43.8 47.5 44.2C41.9 44.9 36 44 32 41.5z\"/><path fill=\"#2fae6a\" d=\"M34.7 41C36.9 39.2 40.9 37.9 45.1 37.8C49.4 38 53 39.2 55.7 40.1C53.3 40.6 50.1 41.6 46 41.9C41.8 42.3 37.5 42 34.7 41z\"/>"
+    },
+    "calla": {
+      "look": "One big pink funnel-shaped flower with a yellow spike inside, and two broad pointed leaves",
+      "base": [
+        32,
+        44
+      ],
+      "svg": "<path fill=\"none\" stroke=\"#2a2118\" stroke-width=\"3.6\" stroke-linecap=\"round\" d=\"M32 44V28\"/><path fill=\"none\" stroke=\"#16804b\" stroke-width=\"2\" stroke-linecap=\"round\" d=\"M32 44V28\"/>\n  <path fill=\"#ffbfd6\" stroke=\"#2a2118\" stroke-width=\".8\" stroke-linejoin=\"round\" d=\"M32.5 29C25 25 20 18 21 11.5C22 6 30 6.5 36 2C38.5 6 46 7.5 45.8 14C45.5 20.5 39 26 32.5 29z\"/>\n  <path fill=\"none\" stroke=\"#2a2118\" stroke-width=\"4.8\" stroke-linecap=\"round\" d=\"M33 19V11.5\"/><path fill=\"none\" stroke=\"#ffc23c\" stroke-width=\"3.2\" stroke-linecap=\"round\" d=\"M33 19V11.5\"/>\n  <path fill=\"#ff8fb8\" stroke=\"#2a2118\" stroke-width=\".8\" stroke-linejoin=\"round\" d=\"M21 11.5C25 19.5 40 21 45.8 13.5C46 21 39.5 27 32.5 31C26 26.5 20 19.5 21 11.5z\"/>\n  <path fill=\"#16804b\" stroke=\"#2a2118\" stroke-width=\".8\" stroke-linejoin=\"round\" d=\"M32 43.5C33 32 43 24 57 23C55 36 45 43.5 32 43.5z\"/><path fill=\"#2fae6a\" stroke=\"#2a2118\" stroke-width=\".8\" stroke-linejoin=\"round\" d=\"M32 43.5C21 44 11 38 7 25C20 24 30 31 32 43.5z\"/>"
     }
   },
   "accessories": {
