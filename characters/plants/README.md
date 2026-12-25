@@ -9,6 +9,7 @@ The plant slot holds one shape per plant, drawn by hand in the [character style]
 | <img src="succulent.svg" width="96" alt=""><br>succulent           | <img src="cactus.svg" width="96" alt=""><br>cactus       | <img src="orchid.svg" width="96" alt=""><br>orchid             | <img src="flowering.svg" width="96" alt=""><br>flowering   | <img src="herbs.svg" width="96" alt=""><br>herbs             |
 | <img src="flytrap.svg" width="96" alt=""><br>flytrap               | <img src="sundew.svg" width="96" alt=""><br>sundew       | <img src="pitcher.svg" width="96" alt=""><br>pitcher           | <img src="sprout.svg" width="96" alt=""><br>sprout         | <img src="dracaena.svg" width="96" alt=""><br>dracaena       |
 | <img src="holiday-cactus.svg" width="96" alt=""><br>holiday-cactus | <img src="amaryllis.svg" width="96" alt=""><br>amaryllis | <img src="rubber-plant.svg" width="96" alt=""><br>rubber-plant | <img src="poinsettia.svg" width="96" alt=""><br>poinsettia | <img src="cryptanthus.svg" width="96" alt=""><br>cryptanthus |
+| <img src="calla.svg" width="96" alt=""><br>calla                   |                                                          |                                                                |                                                            |                                                              |
 
 Each shape is drawn for the pot at scale 1. [Containers](../containers/) set the scale for the others.
 

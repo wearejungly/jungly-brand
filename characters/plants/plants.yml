@@ -29,3 +29,4 @@ poinsettia:
   { look: "A big star of pointed red bracts with small yellow flowers in the middle and green leaves between them" }
 cryptanthus:
   { look: "A low star of narrow pointed pink leaves, each with a green stripe down the middle", base: [32, 41.5] }
+calla: { look: "One big pink funnel-shaped flower with a yellow spike inside, and two broad pointed leaves" }
