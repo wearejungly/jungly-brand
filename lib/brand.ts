@@ -3,7 +3,7 @@
 import type { Brand } from './types.ts';
 
 export type Hue = 'jungle' | 'sky' | 'coral' | 'sun' | 'lilac' | 'pink' | 'earth' | 'red';
-export type PlantShape = 'leafy' | 'trailing' | 'split' | 'heart' | 'arrow' | 'upright' | 'tree' | 'palm' | 'dracaena' | 'prayer' | 'coleus' | 'succulent' | 'cactus' | 'orchid' | 'flowering' | 'herbs' | 'flytrap' | 'sundew' | 'pitcher' | 'sprout' | 'holiday-cactus' | 'amaryllis' | 'rubber-plant' | 'poinsettia' | 'cryptanthus' | 'calla';
+export type PlantShape = 'leafy' | 'trailing' | 'split' | 'heart' | 'arrow' | 'upright' | 'tree' | 'palm' | 'dracaena' | 'prayer' | 'coleus' | 'succulent' | 'cactus' | 'orchid' | 'flowering' | 'herbs' | 'flytrap' | 'sundew' | 'pitcher' | 'sprout' | 'holiday-cactus' | 'amaryllis' | 'rubber-plant' | 'poinsettia' | 'cryptanthus' | 'calla' | 'ribbon-plant';
 export type ContainerName = 'pot' | 'jar' | 'mount' | 'terrarium' | 'aquarium';
 export type Accessory = 'bottle' | 'hearts' | 'idea' | 'magnifier' | 'question' | 'scissors' | 'spot' | 'watering-can';
 
@@ -647,6 +647,14 @@ export const BRAND: Brand = {
         44
       ],
       "svg": "<path fill=\"none\" stroke=\"#2a2118\" stroke-width=\"3.6\" stroke-linecap=\"round\" d=\"M32 44V28\"/><path fill=\"none\" stroke=\"#16804b\" stroke-width=\"2\" stroke-linecap=\"round\" d=\"M32 44V28\"/>\n  <path fill=\"#ffbfd6\" stroke=\"#2a2118\" stroke-width=\".8\" stroke-linejoin=\"round\" d=\"M32.5 29C25 25 20 18 21 11.5C22 6 30 6.5 36 2C38.5 6 46 7.5 45.8 14C45.5 20.5 39 26 32.5 29z\"/>\n  <path fill=\"none\" stroke=\"#2a2118\" stroke-width=\"4.8\" stroke-linecap=\"round\" d=\"M33 19V11.5\"/><path fill=\"none\" stroke=\"#ffc23c\" stroke-width=\"3.2\" stroke-linecap=\"round\" d=\"M33 19V11.5\"/>\n  <path fill=\"#ff8fb8\" stroke=\"#2a2118\" stroke-width=\".8\" stroke-linejoin=\"round\" d=\"M21 11.5C25 19.5 40 21 45.8 13.5C46 21 39.5 27 32.5 31C26 26.5 20 19.5 21 11.5z\"/>\n  <path fill=\"#16804b\" stroke=\"#2a2118\" stroke-width=\".8\" stroke-linejoin=\"round\" d=\"M32 43.5C33 32 43 24 57 23C55 36 45 43.5 32 43.5z\"/><path fill=\"#2fae6a\" stroke=\"#2a2118\" stroke-width=\".8\" stroke-linejoin=\"round\" d=\"M32 43.5C21 44 11 38 7 25C20 24 30 31 32 43.5z\"/>"
+    },
+    "ribbon-plant": {
+      "look": "A star of five long pointed green leaves with cream edges on top of a bare stem",
+      "base": [
+        32,
+        44
+      ],
+      "svg": "<path fill=\"none\" stroke=\"#2a2118\" stroke-width=\"3.6\" stroke-linecap=\"round\" d=\"M32 44V30\"/><path fill=\"none\" stroke=\"#16804b\" stroke-width=\"2\" stroke-linecap=\"round\" d=\"M32 44V30\"/>\n  <path fill=\"#fff0c6\" stroke=\"#2a2118\" stroke-width=\".8\" stroke-linejoin=\"round\" d=\"M32 30.5C25.3 20.1 11.1 24.2 4 33.5C15.6 31.5 20 33.6 32 30.5z\"/><path fill=\"#16804b\" d=\"M29.2 29.5C23.3 23 13.6 25.6 7.6 31.5C16 30.6 20.7 31.9 29.2 29.5z\"/><path fill=\"#fff0c6\" stroke=\"#2a2118\" stroke-width=\".8\" stroke-linejoin=\"round\" d=\"M32 30.5C44.4 32.7 48.6 30.3 60 31.5C52.7 22.7 38.3 19.6 32 30.5z\"/><path fill=\"#16804b\" d=\"M34.8 29.3C43.6 31.1 48.1 29.4 56.4 29.8C50.2 24.3 40.4 22.4 34.8 29.3z\"/>\n  <path fill=\"#fff0c6\" stroke=\"#2a2118\" stroke-width=\".8\" stroke-linejoin=\"round\" d=\"M32 30C32.8 17.9 21.2 12.1 10.5 12.5C17.8 20.2 20.5 26.1 32 30z\"/><path fill=\"#2fae6a\" d=\"M30.3 27.7C29.8 19 21.7 14.7 13.9 14C19.2 19.8 22.1 24.7 30.3 27.7z\"/><path fill=\"#fff0c6\" stroke=\"#2a2118\" stroke-width=\".8\" stroke-linejoin=\"round\" d=\"M32 30C43.9 26.4 47.6 19.6 55 11C43.7 11.7 32.1 17.6 32 30z\"/><path fill=\"#2fae6a\" d=\"M33.9 27.7C42.4 24.8 46 19.3 51.4 12.9C43.2 14.4 35 18.7 33.9 27.7z\"/>\n  <path fill=\"#fff0c6\" stroke=\"#2a2118\" stroke-width=\".8\" stroke-linejoin=\"round\" d=\"M32 30.5C38.7 21.6 36.1 14.7 33.5 5.5C27.5 13 24 22.8 32 30.5z\"/><path fill=\"#2fae6a\" d=\"M31.8 28C36.3 21.3 34.7 15.6 32.9 8.8C29 14.7 26.7 21.8 31.8 28z\"/>"
     }
   },
   "accessories": {
