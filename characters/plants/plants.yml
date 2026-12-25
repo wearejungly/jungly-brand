@@ -30,3 +30,4 @@ poinsettia:
 cryptanthus:
   { look: "A low star of narrow pointed pink leaves, each with a green stripe down the middle", base: [32, 41.5] }
 calla: { look: "One big pink funnel-shaped flower with a yellow spike inside, and two broad pointed leaves" }
+ribbon-plant: { look: "A star of five long pointed green leaves with cream edges on top of a bare stem" }
