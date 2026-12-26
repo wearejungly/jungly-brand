@@ -3,7 +3,7 @@
 import type { Brand } from './types.ts';
 
 export type Hue = 'jungle' | 'sky' | 'coral' | 'sun' | 'lilac' | 'pink' | 'earth' | 'red';
-export type PlantShape = 'leafy' | 'trailing' | 'split' | 'heart' | 'arrow' | 'upright' | 'tree' | 'palm' | 'dracaena' | 'prayer' | 'coleus' | 'succulent' | 'cactus' | 'orchid' | 'flowering' | 'herbs' | 'flytrap' | 'sundew' | 'pitcher' | 'sprout' | 'holiday-cactus' | 'amaryllis' | 'rubber-plant' | 'poinsettia' | 'cryptanthus' | 'calla' | 'ribbon-plant';
+export type PlantShape = 'leafy' | 'trailing' | 'split' | 'heart' | 'arrow' | 'upright' | 'tree' | 'palm' | 'dracaena' | 'prayer' | 'coleus' | 'succulent' | 'cactus' | 'orchid' | 'flowering' | 'herbs' | 'flytrap' | 'sundew' | 'pitcher' | 'sprout' | 'holiday-cactus' | 'amaryllis' | 'rubber-plant' | 'poinsettia' | 'cryptanthus' | 'calla' | 'ribbon-plant' | 'spruce';
 export type ContainerName = 'pot' | 'jar' | 'mount' | 'terrarium' | 'aquarium';
 export type Accessory = 'bottle' | 'hearts' | 'idea' | 'magnifier' | 'question' | 'scissors' | 'spot' | 'watering-can';
 
@@ -655,6 +655,14 @@ export const BRAND: Brand = {
         44
       ],
       "svg": "<path fill=\"none\" stroke=\"#2a2118\" stroke-width=\"3.6\" stroke-linecap=\"round\" d=\"M32 44V30\"/><path fill=\"none\" stroke=\"#16804b\" stroke-width=\"2\" stroke-linecap=\"round\" d=\"M32 44V30\"/>\n  <path fill=\"#fff0c6\" stroke=\"#2a2118\" stroke-width=\".8\" stroke-linejoin=\"round\" d=\"M32 30.5C25.3 20.1 11.1 24.2 4 33.5C15.6 31.5 20 33.6 32 30.5z\"/><path fill=\"#16804b\" d=\"M29.2 29.5C23.3 23 13.6 25.6 7.6 31.5C16 30.6 20.7 31.9 29.2 29.5z\"/><path fill=\"#fff0c6\" stroke=\"#2a2118\" stroke-width=\".8\" stroke-linejoin=\"round\" d=\"M32 30.5C44.4 32.7 48.6 30.3 60 31.5C52.7 22.7 38.3 19.6 32 30.5z\"/><path fill=\"#16804b\" d=\"M34.8 29.3C43.6 31.1 48.1 29.4 56.4 29.8C50.2 24.3 40.4 22.4 34.8 29.3z\"/>\n  <path fill=\"#fff0c6\" stroke=\"#2a2118\" stroke-width=\".8\" stroke-linejoin=\"round\" d=\"M32 30C32.8 17.9 21.2 12.1 10.5 12.5C17.8 20.2 20.5 26.1 32 30z\"/><path fill=\"#2fae6a\" d=\"M30.3 27.7C29.8 19 21.7 14.7 13.9 14C19.2 19.8 22.1 24.7 30.3 27.7z\"/><path fill=\"#fff0c6\" stroke=\"#2a2118\" stroke-width=\".8\" stroke-linejoin=\"round\" d=\"M32 30C43.9 26.4 47.6 19.6 55 11C43.7 11.7 32.1 17.6 32 30z\"/><path fill=\"#2fae6a\" d=\"M33.9 27.7C42.4 24.8 46 19.3 51.4 12.9C43.2 14.4 35 18.7 33.9 27.7z\"/>\n  <path fill=\"#fff0c6\" stroke=\"#2a2118\" stroke-width=\".8\" stroke-linejoin=\"round\" d=\"M32 30.5C38.7 21.6 36.1 14.7 33.5 5.5C27.5 13 24 22.8 32 30.5z\"/><path fill=\"#2fae6a\" d=\"M31.8 28C36.3 21.3 34.7 15.6 32.9 8.8C29 14.7 26.7 21.8 31.8 28z\"/>"
+    },
+    "spruce": {
+      "look": "A small dense cone of three green tiers with scalloped edges and light needle marks",
+      "base": [
+        32,
+        44
+      ],
+      "svg": "<path fill=\"#b07a4f\" stroke=\"#2a2118\" stroke-width=\".8\" stroke-linejoin=\"round\" d=\"M30 44V38h4v6z\"/><path fill=\"#16804b\" stroke=\"#2a2118\" stroke-width=\".8\" stroke-linejoin=\"round\" d=\"M31.8 14C25 19.5 18.4 28 15.6 36.6C16.4 39.6 19.4 40.4 21.4 38.6C22.8 41.6 26.4 42 28.2 39.8C30 42.4 34 42.4 35.6 39.8C37.6 41.8 41 41.4 42.4 38.6C44.8 40 47.4 38.8 48 36C45 27.4 38.6 19.4 31.8 14z\"/><path fill=\"#2fae6a\" stroke=\"#2a2118\" stroke-width=\".8\" stroke-linejoin=\"round\" d=\"M32.2 8C26.4 12.6 20.8 20 18.8 27.4C19.8 30.2 22.6 30.6 24.4 28.8C25.8 31.8 29.2 32 31 29.6C32.8 32.2 36.4 32 38 29.2C40 31 43.2 30.2 44.4 27.2C42.4 19.8 37.8 12.8 32.2 8z\"/><path fill=\"#2fae6a\" stroke=\"#2a2118\" stroke-width=\".8\" stroke-linejoin=\"round\" d=\"M32 2C28 5.8 24.4 11.4 23.2 17C24.2 19.6 27 20 28.6 18C30 20.8 33.6 20.8 35 18.2C36.8 20 39.8 19.2 40.6 16.4C39.2 11 36 5.8 32 2z\"/>\n  <path fill=\"none\" stroke=\"#94dcb3\" stroke-width=\"1.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M28.8 9.8l1.4 2.4l2.2-1.8M33.6 13.2l1.4 2.2l2-1.8M23.4 22.6l1.6 2.4l2.2-1.8M33.4 23.4l1.6 2.4l2.2-1.8M21 32.4l1.6 2.4l2.2-1.8M30.4 34l1.6 2.4l2.2-1.8M39.4 32.2l1.6 2.2l2-1.8\"/>"
     }
   },
   "accessories": {

@@ -2,6 +2,10 @@
 
 Changes to the `@wearejungly/brand` package. Versions follow [semver](https://semver.org): removing or renaming a token, part or export is a major change.
 
+## 1.11.0
+
+- New plant shape `spruce` (a small dense cone of three green tiers with scalloped edges and light needle marks), for _Picea glauca_ 'Conica'.
+
 ## 1.10.0
 
 - New plant shape `ribbon-plant` (a star of five long pointed green leaves with cream edges on top of a bare stem), for _Dracaena sanderiana_, also sold as lucky bamboo.
