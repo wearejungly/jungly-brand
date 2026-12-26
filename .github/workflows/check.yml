@@ -1,9 +1,8 @@
 # Synced from jungly-template: change it there.
 name: check
 on:
+  # Not on main: PRs already ran it, and private repos share the free Actions minutes.
   pull_request:
-  push:
-    branches: [main]
 permissions:
   contents: read
 jobs:

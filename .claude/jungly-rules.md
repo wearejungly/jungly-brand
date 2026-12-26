@@ -24,6 +24,7 @@ Rules for every repo in the wearejungly org. They live in `.claude/jungly-rules.
 - Cleanups (worktrees, branches, sessions) stay inside the current repo.
 - Commit messages follow [Conventional Commits](https://www.conventionalcommits.org) in every repo: `type(scope): summary`, for example `feat(cards): add monstera watering card`. Types: `feat`, `fix`, `docs`, `content`, `refactor`, `chore`.
 - Run the repo's checks before opening a PR. They must report 0 problems.
+- Every push to a PR uses GitHub Actions minutes, and the free ones are limited. Commit locally as you go, and push when the work is ready for review and the checks pass locally. Send review fixes together in one push.
 - A PR that changes a behavior also updates the doc that describes it.
 - Claude opens PRs but merges one only after you say so in chat for that PR. Merges are squash merges, and the branch is deleted afterwards.
 - Improvement ideas go to GitHub issues with the `idea` label.
