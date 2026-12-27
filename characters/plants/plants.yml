@@ -32,3 +32,5 @@ cryptanthus:
 calla: { look: "One big pink funnel-shaped flower with a yellow spike inside, and two broad pointed leaves" }
 ribbon-plant: { look: "A star of five long pointed green leaves with cream edges on top of a bare stem" }
 spruce: { look: "A small dense cone of three green tiers with scalloped edges and light needle marks" }
+zz-plant: { look: "Three thick stems with pairs of small pointed oval leaves and one leaf at each tip" }
+money-tree: { look: "Two trunks twisted into a braid, each ending in a hand of five big pointed oval leaves" }

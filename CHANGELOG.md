@@ -2,6 +2,11 @@
 
 Changes to the `@wearejungly/brand` package. Versions follow [semver](https://semver.org): removing or renaming a token, part or export is a major change.
 
+## 1.12.0
+
+- New plant shape `zz-plant` (three thick stems with pairs of small pointed oval leaves and one leaf at each tip), for _Zamioculcas zamiifolia_.
+- New plant shape `money-tree` (two trunks twisted into a braid, each ending in a hand of five big pointed oval leaves), for _Pachira_.
+
 ## 1.11.0
 
 - New plant shape `spruce` (a small dense cone of three green tiers with scalloped edges and light needle marks), for _Picea glauca_ 'Conica'.
