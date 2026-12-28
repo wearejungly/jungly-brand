@@ -2,6 +2,12 @@
 
 Changes to the `@wearejungly/brand` package. Versions follow [semver](https://semver.org): removing or renaming a token, part or export is a major change.
 
+## 1.13.0
+
+- New plant shape `anthurium` (two red heart-shaped flowers with a yellow spike each, over two heart-shaped leaves), for _Anthurium_.
+- New plant shape `echeveria` (a round rosette of wide green leaves with short tips), for _Echeveria_.
+- `coleus` is redrawn: three pointed oval red leaves with green edges.
+
 ## 1.12.0
 
 - New plant shape `zz-plant` (three thick stems with pairs of small pointed oval leaves and one leaf at each tip), for _Zamioculcas zamiifolia_.

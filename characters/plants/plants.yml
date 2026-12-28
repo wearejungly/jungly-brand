@@ -11,7 +11,7 @@ tree: { look: "A trunk with a round crown of leaves" }
 palm: { look: "Arching fronds with narrow leaflets along both sides" }
 dracaena: { look: "Long strap leaves arching out from a short stem", base: [32, 42] }
 prayer: { look: "Oval leaves with light side veins", base: [32, 35] }
-coleus: { look: "Colored leaves on a branching stem" }
+coleus: { look: "Three pointed oval red leaves with green edges on a branching stem" }
 succulent: { look: "A low rosette of fleshy pointed leaves", base: [32, 41] }
 cactus: { look: "A column with arms and a flower on top", base: [32, 41] }
 orchid: { look: "Wide low leaves and a flower spike", base: [32, 41] }
@@ -34,3 +34,5 @@ ribbon-plant: { look: "A star of five long pointed green leaves with cream edges
 spruce: { look: "A small dense cone of three green tiers with scalloped edges and light needle marks" }
 zz-plant: { look: "Three thick stems with pairs of small pointed oval leaves and one leaf at each tip" }
 money-tree: { look: "Two trunks twisted into a braid, each ending in a hand of five big pointed oval leaves" }
+anthurium: { look: "Two red heart-shaped flowers with a yellow spike each, over two heart-shaped leaves" }
+echeveria: { look: "A round rosette of wide green leaves with short tips, lighter toward the middle", base: [32, 41] }
