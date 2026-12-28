@@ -1,7 +1,15 @@
 <!-- Jungly · Copyright (c) 2026 Zarema Khalilova. Use unchanged to refer to Jungly; all other rights reserved. See LICENSE. -->
 <svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 64 64" role="img">
   <title>Plant shape, coleus</title>
-  <path fill="none" stroke="#2a2118" stroke-width="3.6" stroke-linecap="round" d="M32 44V22M32 36l-8-5M32 31l8-6"/><path fill="none" stroke="#16804b" stroke-width="2" stroke-linecap="round" d="M32 44V22M32 36l-8-5M32 31l8-6"/>
-  <ellipse fill="#e86e9c" stroke="#2a2118" stroke-width=".8" stroke-linejoin="round" cx="18" cy="27.3" rx="8" ry="6" transform="rotate(32 18 27.3)"/><ellipse fill="#e86e9c" stroke="#2a2118" stroke-width=".8" stroke-linejoin="round" cx="45.6" cy="20.8" rx="8" ry="6" transform="rotate(-37 45.6 20.8)"/>
-  <ellipse fill="#e86e9c" stroke="#2a2118" stroke-width=".8" stroke-linejoin="round" cx="32" cy="14" rx="6.5" ry="8.5"/>
+  <path fill="none" stroke="#2a2118" stroke-width="3.6" stroke-linecap="round" d="M32 44V24M32 37L24.4 31.6M32 37L39.6 31.6"/>
+  <path fill="none" stroke="#16804b" stroke-width="2" stroke-linecap="round" d="M32 44V24M32 37L24.4 31.6M32 37L39.6 31.6"/>
+  <path fill="#2fae6a" stroke="#2a2118" stroke-width=".8" stroke-linejoin="round" d="M24.4 31.6C19.9 37 13.1 34.4 10.8 29.5C9.8 27.3 9.7 25.2 8.8 23.3C10.8 23 12.6 21.9 15.1 21.5C20.4 20.7 26.3 24.9 24.4 31.6z"/>
+  <path fill="#cf3a42" d="M22.5 30.6C19.2 34.1 14.3 32.2 12.6 28.8C11.9 27.2 11.8 25.8 11.2 24.6C12.5 24.4 13.7 23.7 15.5 23.4C19.2 22.9 23.6 25.9 22.5 30.6z"/>
+  <path fill="none" stroke="#ffb39f" stroke-width="1.2" stroke-linecap="round" d="M20.9 29.7L14.5 26.4"/>
+  <path fill="#2fae6a" stroke="#2a2118" stroke-width=".8" stroke-linejoin="round" d="M39.6 31.6C37.7 24.9 43.6 20.7 48.9 21.5C51.4 21.9 53.2 23 55.2 23.3C54.3 25.2 54.2 27.3 53.2 29.5C50.9 34.4 44.1 37 39.6 31.6z"/>
+  <path fill="#cf3a42" d="M41.5 30.6C40.4 25.9 44.8 22.9 48.5 23.4C50.3 23.7 51.5 24.4 52.8 24.6C52.2 25.8 52.1 27.2 51.4 28.8C49.7 32.2 44.8 34.1 41.5 30.6z"/>
+  <path fill="none" stroke="#ffb39f" stroke-width="1.2" stroke-linecap="round" d="M43.1 29.7L49.5 26.4"/>
+  <path fill="#2fae6a" stroke="#2a2118" stroke-width=".8" stroke-linejoin="round" d="M32 24C24.1 22.3 23.1 14 26.8 9C28.5 6.7 30.5 5.5 32 3.6C33.5 5.5 35.5 6.7 37.2 9C40.9 14 39.9 22.3 32 24z"/>
+  <path fill="#f2545b" d="M32 21.5C26.6 20 26 14 28.5 10.5C29.7 8.8 31.1 8 32 6.7C32.9 8 34.3 8.8 35.5 10.5C38 14 37.4 20 32 21.5z"/>
+  <path fill="none" stroke="#ffb39f" stroke-width="1.2" stroke-linecap="round" d="M32 19.4L32 11.1"/>
 </svg>

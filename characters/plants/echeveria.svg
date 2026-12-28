@@ -1,0 +1,13 @@
+<!-- Jungly · Copyright (c) 2026 Zarema Khalilova. Use unchanged to refer to Jungly; all other rights reserved. See LICENSE. -->
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 64 64" role="img">
+  <title>Plant shape, echeveria</title>
+  <path fill="#16804b" stroke="#2a2118" stroke-width=".8" stroke-linejoin="round" d="M32 38.6C27.4 44.4 17.6 44.5 13 39.5C11.7 37.8 11.5 36.1 10 34.9C12 34.2 13 32.7 15.2 31.6C21.8 28.5 30.7 31.8 32 38.6z"/>
+  <path fill="#16804b" stroke="#2a2118" stroke-width=".8" stroke-linejoin="round" d="M32 38.6C33.3 31.8 42.2 28.5 48.8 31.6C51 32.7 52 34.2 54 34.9C52.5 36.1 52.3 37.8 51 39.5C46.4 44.5 36.6 44.4 32 38.6z"/>
+  <path fill="#16804b" stroke="#2a2118" stroke-width=".8" stroke-linejoin="round" d="M32 38.6C23.9 40.9 16.1 36.1 16.3 30C16.6 28 17.8 26.5 17.5 24.8C19.6 25.3 21.6 24.6 24.1 24.8C31.7 25.6 36.3 32.6 32 38.6z"/>
+  <path fill="#16804b" stroke="#2a2118" stroke-width=".8" stroke-linejoin="round" d="M32 38.6C27.7 32.6 32.3 25.6 39.9 24.8C42.4 24.6 44.4 25.3 46.5 24.8C46.2 26.5 47.4 28 47.7 30C47.9 36.1 40.1 40.9 32 38.6z"/>
+  <path fill="#16804b" stroke="#2a2118" stroke-width=".8" stroke-linejoin="round" d="M32 38.6C23.9 36.2 21.8 28.5 26.9 24C28.7 22.5 30.8 22 32 20.6C33.2 22 35.3 22.5 37.1 24C42.2 28.5 40.1 36.2 32 38.6z"/>
+  <path fill="#2fae6a" stroke="#2a2118" stroke-width=".8" stroke-linejoin="round" d="M32 40C26.6 42.7 20.1 40.2 19.1 35.7C18.9 34.3 19.5 33.1 19 31.9C20.6 32 21.9 31.2 23.7 31C29.3 30.7 33.9 35.2 32 40z"/>
+  <path fill="#2fae6a" stroke="#2a2118" stroke-width=".8" stroke-linejoin="round" d="M32 40C30.1 35.2 34.7 30.7 40.3 31C42.1 31.2 43.4 32 45 31.9C44.5 33.1 45.1 34.3 44.9 35.7C43.9 40.2 37.4 42.7 32 40z"/>
+  <path fill="#2fae6a" stroke="#2a2118" stroke-width=".8" stroke-linejoin="round" d="M32 40C26.1 38.2 24.5 32.6 28.3 29.3C29.6 28.2 31.1 27.9 32 26.8C32.9 27.9 34.4 28.2 35.7 29.3C39.5 32.6 37.9 38.2 32 40z"/>
+  <path fill="#94dcb3" stroke="#2a2118" stroke-width=".8" stroke-linejoin="round" d="M32 41C28 39.8 27 36 29.5 33.8C30.4 33.1 31.4 32.8 32 32.1C32.6 32.8 33.6 33.1 34.5 33.8C37 36 36 39.8 32 41z"/>
+</svg>
